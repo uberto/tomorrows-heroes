@@ -164,7 +164,7 @@ A player can say: “Wait! I prepared for this earlier!” Then describe somethi
 | STRESS COST / ストレス | KIND OF PREPARATION / 準備の内容 |
 |---|---|
 | 0 | Natural: something the heroes would have done anyway. “We agreed on a secret signal.”<br>自然な準備。言わなくても、きっとしていたこと。「合図を決めておいたよ。」 |
-| 1 | A bit of a stretch: possible, but surprising.<br>少し無理がある準備。ありえるけれど、意外なこと。 |
+| 1 | A bit of a stretch: possible for this character, but a little too convenient. “I always keep a knife hidden in my boot, so I use it to cut the rope!”<br>少し無理がある準備。そのキャラクターならありえるけれど、ちょっと都合がよすぎること。「いつもブーツにナイフをかくしているんだ。それでロープを切るよ！」 |
 | 2 | Outlandish: “We hired a carriage to be waiting right here to save us!”<br>とっぴな準備。「ここで助けてくれるように、馬車をやとっておいたんだ！」 |
 
 A flashback adds something that was prepared earlier. It cannot undo something that has already happened in the story.
