@@ -10,7 +10,7 @@ Six beginner adventurers set out to become heroes. They each have a few talents,
 
 1. The GM describes the situation.
 2. A player says what their character tries to do.
-3. If it is something the character is naturally good at, it simply works. If not, and the outcome is uncertain and interesting, the GM chooses a stat and a difficulty.
+3. If it is something the character is naturally good at, it simply works. If not, and the outcome is uncertain and interesting, the GM chooses a stat, and its level tells you which die to roll.
 4. The player may use a special skill to roll a bigger die.
 5. Roll the die. After a bad result, the player may take stress to improve it.
 6. Describe what happens.
@@ -19,7 +19,7 @@ Six beginner adventurers set out to become heroes. They each have a few talents,
 
 1. GM（ゲームマスター）が状況を説明します。
 2. プレイヤーはキャラクターが何をするかを話します。
-3. そのキャラクターがもともと得意なことなら、ダイスなしで成功します。そうではなく、結果がわからず、面白い展開になりそうなら、GMが能力値と難易度を決めます。
+3. そのキャラクターがもともと得意なことなら、ダイスなしで成功します。そうではなく、結果がわからず、面白い展開になりそうなら、GMが能力値を選びます。そのレベルで、使うダイスが決まります。
 4. プレイヤーは特技を使って、ダイスを大きくできます。
 5. ダイスを振ります。結果が悪かったら、ストレスを受けて結果を良くすることができます。
 6. 何が起きたかを描写します。
@@ -90,30 +90,21 @@ Use an action roll when a character tries something uncertain and the result mat
 
 **もともと得意なことには、ダイスはいりません。** どのキャラクターも、自分が得意な基本の行動はダイスなしでできます。トロールはダイスなしで大きな岩を動かせますが、人間は判定が必要です。それを超える行動のときだけダイスを振ります。
 
-### DIFFICULTY / 難易度
-
-| DIFFICULTY / 難易度 | TARGET / 目標値 | EXAMPLE / 例 |
-|---|---|---|
-| Easy<br>かんたん | 3 | A simple task with little danger.<br>簡単で、危険も少ない行動。 |
-| Normal<br>ふつう | 5 | A normal challenge.<br>普通くらいの難しさ。 |
-| Hard<br>むずかしい | 7 | A tricky or risky task.<br>難しく、危険もある行動。 |
-| Very hard<br>とてもむずかしい | 9 | An especially difficult feat.<br>とても難しい挑戦。 |
-
 ### READ THE RESULT / 出目の読み方
 
-| ROLL RESULT / 出目 | OUTCOME / 結果 |
+The result is read the same way for every roll.
+
+結果の読み方は、どの判定でも同じです。
+
+| ROLL / 出目 | OUTCOME / 結果 |
 |---|---|
-| Target + 1 or more<br>目標値 + 1以上 | Full success: the character achieves the goal.<br>成功：目的を達成します。 |
-| Target or target - 1<br>目標値、または目標値 - 1 | Partial success: the character gets what they want, but there is a cost or complication.<br>部分成功：目的は達成しますが、代わりに代償や問題が起きます。 |
-| Target - 2 or less<br>目標値 - 2以下 | Failure: the character does not achieve the goal, and a complication makes the situation change.<br>失敗：目的は達成できず、何か問題が起きて状況が変わります。 |
+| 6 or more<br>6以上 | Full success: the character achieves the goal.<br>成功：目的を達成します。 |
+| 4–5 | Partial success: the character gets what they want, but there is a cost or complication.<br>部分成功：目的は達成しますが、代わりに代償や問題が起きます。 |
+| 1–3 | Failure: the character does not achieve the goal, and a complication makes the situation change.<br>失敗：目的は達成できず、何か問題が起きて状況が変わります。 |
 
-Example: the target is 7. A roll of 8 or more is a full success; 6 or 7 is a partial success; 5 or less is a failure.
+**A success is the best that is really possible.** The character’s skill decides the die, and the die says how well it goes. The GM decides what actually happens, considering what is possible. If a hero fights a dragon alone, even a full success is only a small cut. To do more, the heroes need a better plan and each other.
 
-例：目標値が7の場合、8以上は成功、6または7は部分成功、5以下は失敗です。
-
-**A success is the best that is really possible.** The die says how well it goes; the GM decides what that means in the story. If a hero fights a dragon alone, even a full success is only a small cut. To do more, the heroes need a better plan and each other.
-
-**成功とは、その場で本当にできることの中で、いちばんよい結果です。** どれだけうまくいくかはダイスが決め、それが物語の中で何を意味するかはGMが決めます。ひとりでドラゴンと戦ったら、完全に成功しても小さな傷をつけるのがやっとです。もっと大きなことをするには、よい作戦と仲間の力が必要です。
+**成功とは、その場で本当にできることの中で、いちばんよい結果です。** キャラクターの能力でダイスが決まり、どれだけうまくいくかはダイスが決めます。実際に何が起きるかは、何が可能かを考えてGMが決めます。ひとりでドラゴンと戦ったら、完全に成功しても小さな傷をつけるのがやっとです。もっと大きなことをするには、よい作戦と仲間の力が必要です。
 
 ## 3. Special skills / 3. 特技
 
@@ -123,9 +114,9 @@ Each character has three special skills. The player does not have to choose one 
 
 ## 4. Stress / 4. ストレス
 
-Each character has a stress track with five boxes. Stress never changes the die: it improves the result. After a failure or partial success, the player can always improve it by one step: failure → partial success, or partial success → full success. Then make a stress throw: roll a D6 to see how much stress the character gains. The difficulty of the task does not matter. Only one stress throw is allowed for each action roll, so a failure can never become a full success.
+Each character has a stress track with five boxes. Stress never changes the die: it improves the result. After a failure or partial success, the player can always improve it by one step: failure → partial success, or partial success → full success. Then make a stress throw: roll a D6 to see how much stress the character gains. Only one stress throw is allowed for each action roll, so a failure can never become a full success.
 
-各キャラクターには5マスのストレス欄があります。ストレスで変わるのはダイスではなく、結果です。失敗または部分成功のあと、いつでも結果を1段階上げられます。失敗→部分成功、部分成功→成功です。そのあとストレス判定をします。D6を振り、増えるストレスを決めます。行動の難易度は関係ありません。ストレス判定は、1回の行動判定につき1回だけです。失敗を一気に成功まで上げることはできません。
+各キャラクターには5マスのストレス欄があります。ストレスで変わるのはダイスではなく、結果です。失敗または部分成功のあと、いつでも結果を1段階上げられます。失敗→部分成功、部分成功→成功です。そのあとストレス判定をします。D6を振り、増えるストレスを決めます。ストレス判定は、1回の行動判定につき1回だけです。失敗を一気に成功まで上げることはできません。
 
 | STRESS THROW (D6) / ストレス判定（D6） | STRESS GAINED / 増えるストレス |
 |---|---|
@@ -231,13 +222,13 @@ The company reaches a wide river. The current is strong, and the old bridge has 
 
 ### WORKED EXAMPLE: THE ELF CROSSES ON A ROPE / 判定の例：エルフがロープで渡る
 
-The GM decides this is Hard (target 7). The elf has Dexterity 3, so the normal die is D8. The player uses Rope Walking, once per scenario, improving the die to D10. The player rolls 8: target +1, so it is a full success. The elf crosses safely. Mark Rope Walking as used.
+The GM chooses Dexterity. The elf has Dexterity 3, so the normal die is D8. The player uses Rope Walking, once per scenario, improving the die to D10. The player rolls 8: 6 or more, so it is a full success. The elf crosses safely. Mark Rope Walking as used.
 
-GMは難易度を「むずかしい」（目標値7）にします。エルフの器用さは3なので、通常のダイスはD8です。プレイヤーはシナリオ中1回だけ使える「ロープ渡り」を使い、ダイスをD10に上げます。出目は8。目標値より1大きいので成功です。エルフは安全に渡り切ります。「ロープ渡り」にチェックを入れます。
+GMは器用さを選びます。エルフの器用さは3なので、通常のダイスはD8です。プレイヤーはシナリオ中1回だけ使える「ロープ渡り」を使い、ダイスをD10に上げます。出目は8。6以上なので成功です。エルフは安全に渡り切ります。「ロープ渡り」にチェックを入れます。
 
-If the elf had rolled 6 or 7, it would be a partial success: perhaps the elf reaches the far bank but the rope starts to slip. On 5 or less, it is a failure: the elf does not get across, and the GM introduces a complication. The elf might end up hanging above the water and need help.
+If the elf had rolled 4 or 5, it would be a partial success: perhaps the elf reaches the far bank but the rope starts to slip. On 3 or less, it is a failure: the elf does not get across, and the GM introduces a complication. The elf might end up hanging above the water and need help.
 
-もし6または7が出たら部分成功です。たとえば、向こう岸には着きますが、ロープがずれ始めます。5以下なら失敗です。渡り切れず、GMが問題を起こします。たとえば、エルフが水の上でぶら下がり、助けが必要になるかもしれません。
+もし4または5が出たら部分成功です。たとえば、向こう岸には着きますが、ロープがずれ始めます。3以下なら失敗です。渡り切れず、GMが問題を起こします。たとえば、エルフが水の上でぶら下がり、助けが必要になるかもしれません。
 
 ## Remember / 覚えておこう
 

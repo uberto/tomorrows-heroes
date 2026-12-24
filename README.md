@@ -28,17 +28,16 @@ You also need pencils and dice: D4, D6, D8, D10 and D20.
 
 1. The Game Master (GM) describes the situation, and a player says what their character tries to do.
 2. If it is a basic thing the character is naturally good at, it just works: a troll needs no die to move a boulder, a human does.
-   Otherwise, if the outcome is uncertain and interesting, the GM picks a stat and a target:
-   Easy 3, Normal 5, Hard 7, Very hard 9.
+   Otherwise, if the outcome is uncertain and interesting, the GM picks a stat.
 3. Roll the die for that stat's level: 1 = D4, 2 = D6, 3 = D8, 4 = D10.
    A fitting special skill (each one once per scenario) makes the die one step bigger, up to D10.
-4. Read the result, then describe what happens:
+4. Read the result. The GM decides what actually happens, considering what is possible:
 
 | Roll | Result |
 |---|---|
-| Target + 1 or more | Full success |
-| Target, or target - 1 | Partial success: it works, but with a cost or complication |
-| Target - 2 or less | Failure: something goes wrong and the situation changes |
+| 6 or more | Full success |
+| 4–5 | Partial success: it works, but with a cost or complication |
+| 1–3 | Failure: something goes wrong and the situation changes |
 
 After a bad roll, a player can take stress to improve the result by one step. Too much stress means Burnout: the hero
 skips some turns and the others must protect them. The rulebook also covers luck rolls and flashbacks.
