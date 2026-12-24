@@ -1,0 +1,72 @@
+# Tomorrow's Heroes / 明日のヒーローたち
+
+A simple fantasy role-playing game to play with kids, in English and Japanese.
+子どもと遊ぶための、かんたんなファンタジー TRPG です（英語・日本語）。
+
+Six beginner adventurers set out to become heroes. They will make mistakes, get into trouble, and sometimes
+succeed by accident. The fun is seeing what happens when they work together.
+
+## What to print
+
+| File | For | Pages |
+|---|---|---|
+| [Rulebook](rules/rulebook_en_ja.pdf) | Everyone | 6, A4 |
+| [Character sheets](characters/character_sheets_en_ja.pdf) | One page per player | 6, A4 |
+| [Adventure 1: The Dragon of the Whispering Forest](scenarios/01-dragon-of-the-whispering-forest/gm_booklet_en_ja.pdf) | **Game Master only: spoilers!** | 13, A4 |
+
+You also need pencils and dice: D4, D6, D8, D10 and D20.
+
+## How to play, in short
+
+1. The Game Master (GM) describes the situation, and a player says what their character tries to do.
+2. If the outcome is uncertain and interesting, the GM picks a stat and a target:
+   Easy 3, Normal 5, Hard 7, Very hard 9.
+3. Roll the die for that stat's level: 1 = D4, 2 = D6, 3 = D8, 4 = D10.
+   A fitting special skill (each one once per scenario) makes the die one step bigger, up to D10.
+4. Read the result, then describe what happens:
+
+| Roll | Result |
+|---|---|
+| Target + 1 or more | Full success |
+| Target, or target - 1 | Partial success: it works, but with a cost or complication |
+| Target - 2 or less | Failure: something goes wrong and the situation changes |
+
+The rulebook also covers stress, luck rolls and flashbacks.
+
+## The heroes
+
+| Character | Special skills | Weakness |
+|---|---|---|
+| Thief / 盗賊 | Sneaking, Climbing, Bargaining | Greedy |
+| Human Knight / 人間の騎士 | Sword Fighting, Speed, Courage | Reckless and proud |
+| Dwarf Miner / ドワーフの鉱夫 | Mining, Stonecraft, Woodcutting | Slow |
+| Forest Elf / 森のエルフ | Archery, Plant Lore, Rope Walking | Physically weak |
+| Silicon Troll / シリコン・トロール | Crushing, Carrying, Illusion Sense | Stupid |
+| Wizard / 魔法使い | Spellcasting, Ancient History, Ice Magic | Cowardly |
+
+## Changing the game
+
+Edit the text, never the PDFs; then run `python3 tools/build.py` to make the PDFs again.
+It needs Python 3, Google Chrome and the Noto Serif and Noto Sans CJK JP fonts, nothing else.
+
+| To change | Edit |
+|---|---|
+| The rules | [rules/rulebook.md](rules/rulebook.md) |
+| A character's stats, skills or texts | [characters/characters.json](characters/characters.json) |
+| The layout of the character sheet | [characters/sheet.html](characters/sheet.html) |
+| Adventure 1 (**spoilers!**) | [gm_booklet.md](scenarios/01-dragon-of-the-whispering-forest/gm_booklet.md) |
+| Fonts, colours, spacing | [tools/style.css](tools/style.css) |
+
+The rulebook also lists the characters, so a change to a character goes in both places.
+
+To add a scenario, put its text in a new numbered folder such as `scenarios/02-short-name/`, add it at the end of
+`tools/build.py` and to the table above. Known problems are in [TODO.md](TODO.md).
+
+## Licence
+
+© 2026 Uberto Barbini. Everything here is under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/):
+you may copy, share, translate, change and even sell it, as long as you give credit, link to the licence and say what you changed.
+Full text in [LICENSE](LICENSE).
+
+Suggested credit: "Tomorrow's Heroes" by Uberto Barbini, CC BY 4.0.

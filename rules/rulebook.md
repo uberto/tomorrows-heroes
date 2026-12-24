@@ -1,0 +1,208 @@
+# THE ADVENTURING COMPANY / 冒険者のなかまたち
+
+**A SIMPLE FANTASY ROLE-PLAYING GAME / かんたんファンタジー TRPG**
+
+Six beginner adventurers set out to become heroes. They each have a few talents, but none of them is very experienced. They will make mistakes, get into trouble, and sometimes succeed by accident. The fun is seeing what happens when they work together.
+
+6人の見習い冒険者が、英雄になるために旅に出ます。それぞれ得意なことはありますが、まだ経験はほとんどありません。失敗したり、困ったことになったり、思いがけず成功したりします。仲間と力を合わせると何が起きるのか、それを楽しむゲームです。
+
+## How to play / ゲームの進め方
+
+1. The GM describes the situation.
+2. A player says what their character tries to do.
+3. If the outcome is uncertain and interesting, the GM chooses a stat and a difficulty.
+4. The player may use a special skill or spend stress.
+5. Roll the die, then describe what happens.
+
+<!-- -->
+
+1. GM（ゲームマスター）が状況を説明します。
+2. プレイヤーはキャラクターが何をするかを話します。
+3. 結果がわからず、面白い展開になりそうなら、GMが能力値と難易度を決めます。
+4. プレイヤーは特技を使ったり、ストレスを使ったりできます。
+5. ダイスを振り、何が起きたかを描写します。
+
+## A few good table rules / みんなで楽しむためのルール
+
+- Describe your idea. There is no single correct solution.
+- Do not roll for every little thing. Roll when there is uncertainty and a meaningful consequence.
+- Anyone can try anything. A special skill makes an action easier; it does not give exclusive permission.
+- A failed roll should make the story more interesting, not stop the adventure.
+
+<!-- -->
+
+- まず、やってみたいことを説明しよう。正解はひとつではありません。
+- 何でもダイスを振る必要はありません。結果がわからず、大事なことが起きそうなときに振ります。
+- どのキャラクターも、どんなことにも挑戦できます。特技は行動を得意にするもので、特技がないとできないという意味ではありません。
+- 失敗しても冒険を止めず、物語がもっと面白くなるようにします。
+
+## 1. Characters and stats / 1. キャラクターと能力値
+
+Every character has five stats. The number of filled squares is the stat level, and the level tells you which die to roll.
+
+それぞれのキャラクターには5つの能力値があります。黒く塗られたマスの数がレベルで、そのレベルによって使うダイスが決まります。
+
+| STAT / 能力値 | WHAT IT MEANS / 意味 |
+|---|---|
+| Strength<br>力 | Lifting, pushing, breaking, and physical force.<br>持ち上げる、押す、壊すなど、体の力。 |
+| Dexterity<br>器用さ | Aiming, climbing, balancing, sneaking, and quick movement.<br>狙う、登る、バランスを取る、隠れる、すばやく動く。 |
+| Stamina<br>体力 | Endurance, resisting exhaustion, and keeping going.<br>持久力、疲れにくさ、長く行動し続ける力。 |
+| Knowledge<br>知識 | Remembering, understanding, and recognising things.<br>覚えていること、理解すること、物事を見分ける力。 |
+| Willpower<br>意志の力 | Courage, concentration, and resisting fear or influence.<br>勇気、集中力、恐怖や心への影響に耐える力。 |
+
+### STAT LEVEL AND DIE / 能力値レベルとダイス
+
+| LEVEL / レベル | DIE / ダイス | DESCRIPTION / 説明 |
+|---|---|---|
+| 1 | D4 | Poor<br>苦手 |
+| 2 | D6 | Average<br>ふつう |
+| 3 | D8 | Good<br>得意 |
+| 4 | D10 | Excellent<br>かなり得意 |
+
+All characters start with a total of 10 stat points. No starting stat is higher than 3. A stat can later improve to 4, but never higher. Potions, magic, training, or rewards may improve a stat. The GM decides whether an improvement is temporary or lasting.
+
+全キャラクターの能力値の合計は、最初は10です。開始時に3を超える能力値はありません。あとから4まで上げることができますが、4より上にはなりません。薬、魔法、訓練、ごほうびなどで能力値が上がることがあります。一時的な効果か、ずっと続く成長かはGMが決めます。
+
+### THE ADVENTURING COMPANY / 冒険者のなかまたち
+
+Stats order: STR = Strength, DEX = Dexterity, STA = Stamina, KNOW = Knowledge, WILL = Willpower.
+
+略記：STR＝力、DEX＝器用さ、STA＝体力、KNOW＝知識、WILL＝意志の力。
+
+| CHARACTER & STATS / キャラクターと能力値 | SPECIAL SKILLS / 特技 | WEAPON & WEAKNESS / 武器と弱点 |
+|---|---|---|
+| Thief / 盗賊<br>STR 1 · DEX 3 · STA 2 · KNOW 2 · WILL 2 | Sneaking / 隠密 · Climbing / よじ登り · Bargaining / 交渉 | Throwing daggers / 投げナイフ<br>Greedy / 欲ばり |
+| Human Knight / 人間の騎士<br>STR 2 · DEX 2 · STA 2 · KNOW 1 · WILL 3 | Sword Fighting / 剣術 · Speed / すばやさ · Courage / 勇気 | Sword / 剣<br>Reckless and proud / 無鉄砲でプライドが高い |
+| Dwarf Miner / ドワーフの鉱夫<br>STR 3 · DEX 1 · STA 3 · KNOW 2 · WILL 1 | Mining / 採掘 · Stonecraft / 石の知識 · Woodcutting / 木を切る | Axe / オノ<br>Slow / 動きが遅い |
+| Forest Elf / 森のエルフ<br>STR 1 · DEX 3 · STA 2 · KNOW 2 · WILL 2 | Archery / 弓術 · Plant Lore / 植物の知識 · Rope Walking / ロープ渡り | Bow / 弓<br>Physically weak / 力が弱い |
+| Silicon Troll / シリコン・トロール<br>STR 3 · DEX 2 · STA 3 · KNOW 1 · WILL 1 | Crushing / 物をこわす · Carrying / 重い物を運ぶ · Illusion Sense / 幻術を見破る | Big club / 大きなこん棒<br>Stupid / おばか |
+| Wizard / 魔法使い<br>STR 1 · DEX 2 · STA 3 · KNOW 3 · WILL 1 | Spellcasting / 呪文 · Ancient History / 古代の歴史 · Ice Magic / 氷の魔法 | Magic wand / 魔法の杖<br>Cowardly / こわがり |
+
+## 2. Action rolls / 2. 行動判定
+
+Use an action roll when a character tries something uncertain and the result matters. The GM chooses the stat that best fits the action. Roll the die shown by that stat level.
+
+結果がわからず、その結果が大切なときに行動判定をします。GMは行動にいちばん合う能力値を選びます。そのレベルに対応するダイスを振ります。
+
+### DIFFICULTY / 難易度
+
+| DIFFICULTY / 難易度 | TARGET / 目標値 | EXAMPLE / 例 |
+|---|---|---|
+| Easy<br>かんたん | 3 | A simple task with little danger.<br>簡単で、危険も少ない行動。 |
+| Normal<br>ふつう | 5 | A normal challenge.<br>普通くらいの難しさ。 |
+| Hard<br>むずかしい | 7 | A tricky or risky task.<br>難しく、危険もある行動。 |
+| Very hard<br>とてもむずかしい | 9 | An especially difficult feat.<br>とても難しい挑戦。 |
+
+### READ THE RESULT / 出目の読み方
+
+| ROLL RESULT / 出目 | OUTCOME / 結果 |
+|---|---|
+| Target + 1 or more<br>目標値 + 1以上 | Full success: the character achieves the goal.<br>成功：目的を達成します。 |
+| Target or target - 1<br>目標値、または目標値 - 1 | Partial success: the character gets what they want, but there is a cost or complication.<br>部分成功：目的は達成しますが、代わりに代償や問題が起きます。 |
+| Target - 2 or less<br>目標値 - 2以下 | Failure: the character does not achieve the goal, and a complication makes the situation change.<br>失敗：目的は達成できず、何か問題が起きて状況が変わります。 |
+
+Example: the target is 7. A roll of 8 or more is a full success; 6 or 7 is a partial success; 5 or less is a failure.
+
+例：目標値が7の場合、8以上は成功、6または7は部分成功、5以下は失敗です。
+
+## 3. Special skills / 3. 特技
+
+Each character has three special skills. The player does not have to choose one in advance: they can use a relevant skill when it becomes useful. Using a skill improves the action die by one step (D4 → D6 → D8 → D10). Mark that skill when it is used. Each skill can be used once per scenario.
+
+それぞれのキャラクターには3つの特技があります。最初に使う特技を選んでおく必要はありません。必要になったとき、関係する特技を使えます。特技を使うと、その行動のダイスが1段階上がります（D4 → D6 → D8 → D10）。使った特技にチェックを入れます。各特技はシナリオ中1回だけ使えます。
+
+## 4. Stress / 4. ストレス
+
+Each character has a stress track with five boxes. Spend 1 stress to do one of these things:
+
+- Push yourself: improve the action die by one step.
+- Resist a consequence: reduce or avoid a bad consequence if the GM agrees.
+- Pay for a flashback: the cost is set by the GM.
+
+The die can never be higher than D10. When all five stress boxes are filled, the character is exhausted and cannot take further dangerous actions until they get rest or help. The GM decides how much stress is recovered.
+
+各キャラクターには5マスのストレス欄があります。ストレスを1つ使うと、次のどれかができます。
+
+- がんばる：行動判定のダイスを1段階上げます。
+- 悪い結果に耐える：GMが認めれば、悪い結果を軽くしたり、避けたりできます。
+- フラッシュバックに使う：必要なストレスの数はGMが決めます。
+
+ダイスはD10より大きくなりません。5マスすべてが埋まると疲れ切ってしまい、休むか助けてもらうまで危険な行動はできません。ストレスがどれだけ回復するかはGMが決めます。
+
+## 5. Luck rolls / 5. 運の判定
+
+Use a D20 when the outcome depends on pure chance, not on a character’s skill. The GM decides how likely the event is. Roll the D20: the event happens if the result is within the range shown below.
+
+キャラクターの能力ではなく、純粋に運で決まることにはD20を使います。GMが、その出来事が起きる確率を決めます。D20を振り、下の範囲の数字が出れば、その出来事が起こります。
+
+| CHANCE / 確率 | RESULT HAPPENS ON / この目なら起きる |
+|---|---|
+| 20% | 1–4 |
+| 40% | 1–8 |
+| 50% | 1–10 |
+| 60% | 1–12 |
+| 80% | 1–16 |
+| 95% | 1–19 |
+
+A natural 1 brings extraordinary bad luck. A natural 20 brings extraordinary good luck. The GM adds a fitting twist on top of the basic result.
+
+1が出たら、とても悪い運。20が出たら、とてもよい運です。GMは基本の結果に加えて、状況に合った特別な出来事を起こします。
+
+## 6. Flashbacks / 6. フラッシュバック
+
+A player can say: “Wait! I prepared for this earlier!” Then describe something their character did before the current scene. This lets players be clever without having to plan for every possibility in advance. The GM sets the stress cost:
+
+プレイヤーは「待って！前もって準備していたよ！」と言って、今の場面より前にキャラクターがしていたことを説明できます。これなら、すべてを前もって考えておかなくても、あとから気の利いた準備を思いつけます。必要なストレスの数はGMが決めます。
+
+| STRESS COST / ストレス | KIND OF PREPARATION / 準備の内容 |
+|---|---|
+| 0 | Simple and plausible; no special effort was needed.<br>簡単で自然な準備。特別な手間はかかっていない。 |
+| 1 | Useful preparation that took some thought, time, or a small resource.<br>少し考えたり、時間や簡単な道具を使ったりした準備。 |
+| 2 | An elaborate or unlikely preparation.<br>手の込んだ準備や、かなり意外な準備。 |
+
+A flashback adds something that was prepared earlier. It cannot undo something that has already happened in the story.
+
+フラッシュバックは、前もって準備していたことを付け加える仕組みです。すでに物語の中で起きたことを、なかったことにはできません。
+
+## 7. Weaknesses and items / 7. 弱点と持ち物
+
+A weakness is a role-playing prompt, not an automatic dice penalty. The greedy thief may be tempted by treasure; the proud knight may take a foolish risk; the slow dwarf may react too late; the weak elf may struggle with heavy work; the stupid troll may misunderstand; the cowardly wizard may hesitate. A player can also choose to act against a weakness.
+
+弱点は、演技や物語のきっかけであり、自動的にダイスが不利になるルールではありません。欲ばりな盗賊は宝に目がくらむかもしれません。プライドの高い騎士は無謀な挑戦をするかもしれません。動きの遅いドワーフは反応が遅れるかもしれません。力の弱いエルフは重労働が苦手かもしれません。おばかなトロールは勘違いをするかもしれません。こわがりな魔法使いはためらうかもしれません。プレイヤーは弱点に反して行動することもできます。
+
+Write down the items your character carries. Use them creatively. An item may make an action possible, easier, or safer; the GM decides whether a roll is needed.
+
+キャラクターが持っている道具を書いておきましょう。自由な発想で使ってください。道具によって、できるようになったり、簡単になったり、安全になったりします。ダイスを振る必要があるかはGMが決めます。
+
+## 8. Example scene: crossing the river / 8. 例：川を渡ろう
+
+The company reaches a wide river. The current is strong, and the old bridge has collapsed. Everyone - including their equipment - must get to the other bank. The GM describes the situation, but does not decide how the party must solve it. Let the players invent a plan.
+
+冒険者たちは、幅が広く流れの速い川に着きました。古い橋は壊れてしまっています。道具も含めて、全員が向こう岸へ渡らなければなりません。GMは状況を説明しますが、渡り方を決めておく必要はありません。プレイヤーに方法を考えてもらいましょう。
+
+### POSSIBLE IDEAS / 考えられる方法
+
+| CHARACTER / キャラクター | IDEA / アイデア | POSSIBLE ROLL / 判定の例 |
+|---|---|---|
+| Thief / 盗賊 | Jump from a tree to the far bank, or climb out if the jump goes wrong.<br>木から向こう岸へ飛び移る。失敗したら、木や枝につかまって登り直す。 | Dexterity 3 = D8. Climbing may improve the die by one step.<br>器用さ3＝D8。『よじ登り』を使えばダイスが1段階上がる。 |
+| Human Knight / 人間の騎士 | Bravely test the current or swim across with a rope to help the others.<br>勇気を出して流れを確かめたり、ロープを使って泳いで渡り、仲間を助けたりする。 | Stamina or Willpower may fit. Courage can improve the die by one step.<br>体力または意志の力を使う。『勇気』を使えばダイスが1段階上がる。 |
+| Dwarf Miner / ドワーフの鉱夫 | Cut down a tree to make a bridge, or build a small dam to create a ford.<br>木を切り倒して橋にする。または、小さな堰を作って浅瀬を作る。 | Strength 3 = D8. Woodcutting helps with the tree; Stonecraft may help with a dam.<br>力3＝D8。木を切るなら『木を切る』、堰を作るなら『石の知識』が役立つ。特技を使えばダイスが1段階上がる。 |
+| Forest Elf / 森のエルフ | Throw a rope to the other bank, secure it, and walk along it.<br>向こう岸へロープを投げて固定し、そのロープの上を歩いて渡る。 | Dexterity 3 = D8. Rope Walking can improve the die by one step.<br>器用さ3＝D8。『ロープ渡り』を使えばダイスが1段階上がる。 |
+| Silicon Troll / シリコン・トロール | Carry equipment or a companion through the water using brute strength.<br>力まかせに、道具や仲間を抱えて川を渡る。 | Strength 3 = D8. Carrying can improve the die by one step.<br>力3＝D8。『重い物を運ぶ』を使えばダイスが1段階上がる。 |
+| Wizard / 魔法使い | Freeze the water and make an ice path across the river.<br>水を凍らせて、川を渡るための氷の道を作る。 | Knowledge 3 = D8. Ice Magic can improve the die by one step.<br>知識3＝D8。『氷の魔法』を使えばダイスが1段階上がる。 |
+
+### WORKED EXAMPLE: THE ELF CROSSES ON A ROPE / 判定の例：エルフがロープで渡る
+
+The GM decides this is Hard (target 7). The elf has Dexterity 3, so the normal die is D8. The player uses Rope Walking, once per scenario, improving the die to D10. The player rolls 8: target +1, so it is a full success. The elf crosses safely. Mark Rope Walking as used.
+
+GMは難易度を「むずかしい」（目標値7）にします。エルフの器用さは3なので、通常のダイスはD8です。プレイヤーはシナリオ中1回だけ使える「ロープ渡り」を使い、ダイスをD10に上げます。出目は8。目標値より1大きいので成功です。エルフは安全に渡り切ります。「ロープ渡り」にチェックを入れます。
+
+If the elf had rolled 6 or 7, it would be a partial success: perhaps the elf reaches the far bank but the rope starts to slip. On 5 or less, it is a failure: the elf does not get across, and the GM introduces a complication. The elf might end up hanging above the water and need help.
+
+もし6または7が出たら部分成功です。たとえば、向こう岸には着きますが、ロープがずれ始めます。5以下なら失敗です。渡り切れず、GMが問題を起こします。たとえば、エルフが水の上でぶら下がり、助けが必要になるかもしれません。
+
+## Remember / 覚えておこう
+
+The river has no single correct solution. The players can combine ideas: the dwarf cuts a tree, the elf secures a rope, the troll carries supplies, and the wizard freezes a dangerous patch. Reward teamwork and imagination. Prepare the situation, not the solution.
+
+川を渡る方法に、正解はひとつではありません。みんなのアイデアを組み合わせてもかまいません。ドワーフが木を切り、エルフがロープを固定し、トロールが荷物を運び、魔法使いが危険な場所を凍らせることもできます。協力と想像力を大切にしましょう。GMは解決策ではなく、状況を準備します。
