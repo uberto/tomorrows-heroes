@@ -190,6 +190,8 @@ Write down the items your character carries. Use them creatively. An item may ma
 - **Say yes, then add a consequence.** “Yes, you can take the boat, but its owner is running after you!”
 - **Too easy? Complicate things.** The weather changes, a rival arrives, or the plan works a little too well.
 - **Stuck? Send help from outside.** A friendly creature, a new clue, or a lucky find gets the story moving again. Do not make the players guess your answer.
+- **A failure is not the end.** Encourage the heroes to try a different approach, and let them try again if it makes sense. Give a hint on how to do better: “You missed, but you noticed that the wind blows from the east.”
+- **Let luck help.** Roll the D20 (section 5) to see if something unexpected saves the heroes: “You are discovered, but a rabbit runs away and the guards follow it!”
 - **Give everyone a moment.** Ask the quieter players what their hero does, and use their ideas in the story.
 - **Keep it kind.** Characters do not die. When a roll fails, use slips, mud, tangled ropes, lost time, noisy distractions, or getting separated for a while.
 - **Reward** cooperation, curiosity, kindness, and imaginative plans.
@@ -199,6 +201,8 @@ Write down the items your character carries. Use them creatively. An item may ma
 - **まず「いいよ」と言い、それから結果をつける。** 「いいよ、その舟に乗れるよ。でも、持ち主が追いかけてきた！」
 - **簡単すぎるときは、ややこしくする。** 天気が変わる、ライバルが現れる、作戦がうまくいきすぎる、など。
 - **行き詰まったら、外から助けを出す。** 親切な生き物、新しい手がかり、幸運な発見などで、物語をまた動かします。GMの考えた答えを当てさせないでください。
+- **失敗しても終わりではない。** 別の方法を試すようにはげまし、無理がなければ、もう一度挑戦させてあげます。次にうまくいくヒントも出しましょう。「外れた！でも、東から風が吹いていることに気づいたよ。」
+- **運に助けてもらう。** D20（5章）を振り、思いがけない出来事がヒーローを助けてくれるか決めます。「見つかった！でも、ウサギが飛び出して、見張りはそれを追いかけていったよ！」
 - **全員に見せ場を作る。** おとなしいプレイヤーにも「きみのヒーローはどうする？」と聞き、そのアイデアを物語に取り入れます。
 - **やさしい冒険にする。** キャラクターは死にません。判定に失敗したら、滑る、泥だらけになる、ロープが絡まる、時間を失う、大きな音で注意を引く、しばらくはぐれる、といった結果にします。
 - 協力、好奇心、親切、想像力のある計画を**ほめて、ごほうびをあげる**。

@@ -14,6 +14,8 @@ body { margin: 0; color: #222; font: 10pt/1.5 "Noto Sans CJK JP", "Noto Sans JP"
 .doc h3 { color: var(--accent); font-size: 12pt; margin: 11pt 0 4pt; }
 .doc h4 { color: #b07a2c; font-size: 9pt; margin: 8pt 0 3pt; }
 .doc h2, .doc h3, .doc h4, .doc p:has(+ table), .doc p:has(+ p + table) { break-after: avoid; }
+.rulebook { line-height: 1.41; }
+.rulebook h2 { margin: 12pt 0 4pt; }
 .adventure h3 { margin: 8pt 0 3pt; }
 .adventure table { margin: 4pt 0 5pt; }
 .adventure p { margin-bottom: 3.2pt; }
