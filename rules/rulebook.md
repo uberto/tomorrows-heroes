@@ -1,4 +1,4 @@
-# THE ADVENTURING COMPANY / 冒険者のなかまたち
+# TOMORROW'S HEROES / 明日のヒーローたち
 
 **A SIMPLE FANTASY ROLE-PLAYING GAME / かんたんファンタジー TRPG**
 
@@ -10,29 +10,31 @@ Six beginner adventurers set out to become heroes. They each have a few talents,
 
 1. The GM describes the situation.
 2. A player says what their character tries to do.
-3. If the outcome is uncertain and interesting, the GM chooses a stat and a difficulty.
-4. The player may use a special skill or spend stress.
-5. Roll the die, then describe what happens.
+3. If it is something the character is naturally good at, it simply works. If not, and the outcome is uncertain and interesting, the GM chooses a stat and a difficulty.
+4. The player may use a special skill to roll a bigger die.
+5. Roll the die. After a bad result, the player may take stress to improve it.
+6. Describe what happens.
 
 <!-- -->
 
 1. GM（ゲームマスター）が状況を説明します。
 2. プレイヤーはキャラクターが何をするかを話します。
-3. 結果がわからず、面白い展開になりそうなら、GMが能力値と難易度を決めます。
-4. プレイヤーは特技を使ったり、ストレスを使ったりできます。
-5. ダイスを振り、何が起きたかを描写します。
+3. そのキャラクターがもともと得意なことなら、ダイスなしで成功します。そうではなく、結果がわからず、面白い展開になりそうなら、GMが能力値と難易度を決めます。
+4. プレイヤーは特技を使って、ダイスを大きくできます。
+5. ダイスを振ります。結果が悪かったら、ストレスを受けて結果を良くすることができます。
+6. 何が起きたかを描写します。
 
 ## A few good table rules / みんなで楽しむためのルール
 
 - Describe your idea. There is no single correct solution.
-- Do not roll for every little thing. Roll when there is uncertainty and a meaningful consequence.
+- Do not roll for every little thing. Roll only for things outside what the character is naturally good at, when there is uncertainty and a meaningful consequence.
 - Anyone can try anything. A special skill makes an action easier; it does not give exclusive permission.
 - A failed roll should make the story more interesting, not stop the adventure.
 
 <!-- -->
 
 - まず、やってみたいことを説明しよう。正解はひとつではありません。
-- 何でもダイスを振る必要はありません。結果がわからず、大事なことが起きそうなときに振ります。
+- 何でもダイスを振る必要はありません。そのキャラクターがもともと得意なこと以外で、結果がわからず、大事なことが起きそうなときだけ振ります。
 - どのキャラクターも、どんなことにも挑戦できます。特技は行動を得意にするもので、特技がないとできないという意味ではありません。
 - 失敗しても冒険を止めず、物語がもっと面白くなるようにします。
 
@@ -63,7 +65,7 @@ All characters start with a total of 10 stat points. No starting stat is higher 
 
 全キャラクターの能力値の合計は、最初は10です。開始時に3を超える能力値はありません。あとから4まで上げることができますが、4より上にはなりません。薬、魔法、訓練、ごほうびなどで能力値が上がることがあります。一時的な効果か、ずっと続く成長かはGMが決めます。
 
-### THE ADVENTURING COMPANY / 冒険者のなかまたち
+### THE HEROES / ヒーローたち
 
 Stats order: STR = Strength, DEX = Dexterity, STA = Stamina, KNOW = Knowledge, WILL = Willpower.
 
@@ -83,6 +85,10 @@ Stats order: STR = Strength, DEX = Dexterity, STA = Stamina, KNOW = Knowledge, W
 Use an action roll when a character tries something uncertain and the result matters. The GM chooses the stat that best fits the action. Roll the die shown by that stat level.
 
 結果がわからず、その結果が大切なときに行動判定をします。GMは行動にいちばん合う能力値を選びます。そのレベルに対応するダイスを振ります。
+
+**No roll for what comes naturally.** Each character can do the basic things they are good at without rolling. A troll moves a boulder without a die; a human has to roll. Roll only when the task goes beyond that.
+
+**もともと得意なことには、ダイスはいりません。** どのキャラクターも、自分が得意な基本の行動はダイスなしでできます。トロールはダイスなしで大きな岩を動かせますが、人間は判定が必要です。それを超える行動のときだけダイスを振ります。
 
 ### DIFFICULTY / 難易度
 
@@ -107,27 +113,28 @@ Example: the target is 7. A roll of 8 or more is a full success; 6 or 7 is a par
 
 ## 3. Special skills / 3. 特技
 
-Each character has three special skills. The player does not have to choose one in advance: they can use a relevant skill when it becomes useful. Using a skill improves the action die by one step (D4 → D6 → D8 → D10). Mark that skill when it is used. Each skill can be used once per scenario.
+Each character has three special skills. The player does not have to choose one in advance: they can use a relevant skill when it becomes useful. Using a skill improves the action die by one step (D4 → D6 → D8 → D10). Mark that skill when it is used. Each skill can be used once per scenario. The die can never be higher than D10.
 
-それぞれのキャラクターには3つの特技があります。最初に使う特技を選んでおく必要はありません。必要になったとき、関係する特技を使えます。特技を使うと、その行動のダイスが1段階上がります（D4 → D6 → D8 → D10）。使った特技にチェックを入れます。各特技はシナリオ中1回だけ使えます。
+それぞれのキャラクターには3つの特技があります。最初に使う特技を選んでおく必要はありません。必要になったとき、関係する特技を使えます。特技を使うと、その行動のダイスが1段階上がります（D4 → D6 → D8 → D10）。使った特技にチェックを入れます。各特技はシナリオ中1回だけ使えます。ダイスはD10より大きくなりません。
 
 ## 4. Stress / 4. ストレス
 
-Each character has a stress track with five boxes. Spend 1 stress to do one of these things:
+Each character has a stress track with five boxes. Stress never changes the die: it improves the result. After a failure or partial success, the player may push to improve it by one step: failure → partial, or partial → full. Then roll a D6 to see how much stress the character gains.
 
-- Push yourself: improve the action die by one step.
-- Resist a consequence: reduce or avoid a bad consequence if the GM agrees.
-- Pay for a flashback: the cost is set by the GM.
+各キャラクターには5マスのストレス欄があります。ストレスで変わるのはダイスではなく、結果です。失敗または部分成功のあと、無理をして結果を1段階上げられます。失敗→部分成功、部分成功→成功です。そのあとD6を振り、増えるストレスを決めます。
 
-The die can never be higher than D10. When all five stress boxes are filled, the character is exhausted and cannot take further dangerous actions until they get rest or help. The GM decides how much stress is recovered.
+| TASK DIFFICULTY<br>行動の難易度 | D6 STRESS COST<br>D6によるストレス |
+|---|---|
+| Easy or Normal<br>かんたん／ふつう | 1–3: +1 stress; 4–6: +0.<br>1～3：ストレス+1、4～6：+0。 |
+| Hard or Very hard<br>むずかしい／とてもむずかしい | 1–3: +2 stress; 4–6: +1.<br>1～3：ストレス+2、4～6：+1。 |
 
-各キャラクターには5マスのストレス欄があります。ストレスを1つ使うと、次のどれかができます。
+Stress also pays for flashbacks (section 6).
 
-- がんばる：行動判定のダイスを1段階上げます。
-- 悪い結果に耐える：GMが認めれば、悪い結果を軽くしたり、避けたりできます。
-- フラッシュバックに使う：必要なストレスの数はGMが決めます。
+ストレスはフラッシュバックにも使います（6章）。
 
-ダイスはD10より大きくなりません。5マスすべてが埋まると疲れ切ってしまい、休むか助けてもらうまで危険な行動はできません。ストレスがどれだけ回復するかはGMが決めます。
+**Burnout.** If stress rises above 5, the character has Burnout: they skip some turns and cannot make decisions, and the others need to protect them. The GM decides how many turns. Rest or help from friends lowers stress; the GM decides how much.
+
+**燃え尽き。** ストレスが5を超えたら「燃え尽き」です。何回か自分の番を休み、そのあいだは行動を決められません。仲間が守ってあげましょう。何回休むかはGMが決めます。休んだり、仲間に助けてもらったりするとストレスが減ります。どれだけ減るかはGMが決めます。
 
 ## 5. Luck rolls / 5. 運の判定
 
@@ -176,9 +183,9 @@ Write down the items your character carries. Use them creatively. An item may ma
 
 ## 8. Example scene: crossing the river / 8. 例：川を渡ろう
 
-The company reaches a wide river. The current is strong, and the old bridge has collapsed. Everyone - including their equipment - must get to the other bank. The GM describes the situation, but does not decide how the party must solve it. Let the players invent a plan.
+The company reaches a wide river. The current is strong, and the old bridge has collapsed. Everyone - including their equipment - must get to the other bank. The GM describes the situation, but does not decide how the party must solve it. Let the players invent a plan. This river is so wide and fast that even the experts must roll.
 
-冒険者たちは、幅が広く流れの速い川に着きました。古い橋は壊れてしまっています。道具も含めて、全員が向こう岸へ渡らなければなりません。GMは状況を説明しますが、渡り方を決めておく必要はありません。プレイヤーに方法を考えてもらいましょう。
+冒険者たちは、幅が広く流れの速い川に着きました。古い橋は壊れてしまっています。道具も含めて、全員が向こう岸へ渡らなければなりません。GMは状況を説明しますが、渡り方を決めておく必要はありません。プレイヤーに方法を考えてもらいましょう。この川はとても広くて流れも速いので、得意なキャラクターでも判定が必要です。
 
 ### POSSIBLE IDEAS / 考えられる方法
 

@@ -423,9 +423,9 @@ Each adventurer may choose one small object: a gemstone, a magical coin, a silve
 
 ### Action rolls / 行動判定
 
-Roll when an uncertain action has a meaningful consequence. Choose the most relevant stat: level 1 = D4, 2 = D6, 3 = D8, 4 = D10.
+No roll for the basic things a character is naturally good at: a troll moves a boulder without a die, a human has to roll. Otherwise, roll when an uncertain action has a meaningful consequence. Choose the most relevant stat: level 1 = D4, 2 = D6, 3 = D8, 4 = D10.
 
-結果が分からず、大切な結果につながる行動で判定します。最も合う能力値を選びます。レベル1＝D4、2＝D6、3＝D8、4＝D10。
+キャラクターがもともと得意な基本の行動には、判定はいりません。トロールはダイスなしで大きな岩を動かせますが、人間は判定が必要です。それ以外で、結果が分からず、大切な結果につながる行動で判定します。最も合う能力値を選びます。レベル1＝D4、2＝D6、3＝D8、4＝D10。
 
 | DIFFICULTY<br>難易度 | TARGET<br>目標値 | OUTCOME<br>結果 |
 |---|---|---|
@@ -449,9 +449,9 @@ After a failure or partial success, the player may push to improve it by one ste
 | Easy or Normal<br>かんたん／普通 | 1–3: +1 stress; 4–6: +0.<br>1～3：ストレス+1、4～6：+0。 |
 | Hard or Very hard<br>難しい／とても難しい | 1–3: +2 stress; 4–6: +1.<br>1～3：ストレス+2、4～6：+1。 |
 
-Each character has five stress boxes. If stress rises above 5, mark Burnout: the character cannot assist others for a while. Let them recover after rest or help.
+Each character has five stress boxes. If stress rises above 5, the character has Burnout: they skip some turns and cannot make decisions, and the others need to protect them. The GM decides how many turns. Let them recover after rest or help.
 
-各キャラクターのストレス欄は5マスです。ストレスが5を超えたら「燃え尽き」と記録します。しばらく仲間を助けられません。休息や仲間の助けで回復させます。
+各キャラクターのストレス欄は5マスです。ストレスが5を超えたら「燃え尽き」です。何回か自分の番を休み、そのあいだは行動を決められません。仲間が守ってあげましょう。何回休むかはGMが決めます。休息や仲間の助けで回復させます。
 
 ### Luck, flashbacks, and weaknesses / 運、フラッシュバック、弱点
 

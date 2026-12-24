@@ -10,7 +10,7 @@ succeed by accident. The fun is seeing what happens when they work together.
 
 | File | For | Pages |
 |---|---|---|
-| [Rulebook](rules/rulebook_en_ja.pdf) | Everyone | 6, A4 |
+| [Rulebook](rules/rulebook_en_ja.pdf) | Everyone | 7, A4 |
 | [Character sheets](characters/character_sheets_en_ja.pdf) | One page per player | 6, A4 |
 | [Adventure 1: The Dragon of the Whispering Forest](scenarios/01-dragon-of-the-whispering-forest/gm_booklet_en_ja.pdf) | **Game Master only: spoilers!** | 13, A4 |
 
@@ -19,7 +19,8 @@ You also need pencils and dice: D4, D6, D8, D10 and D20.
 ## How to play, in short
 
 1. The Game Master (GM) describes the situation, and a player says what their character tries to do.
-2. If the outcome is uncertain and interesting, the GM picks a stat and a target:
+2. If it is a basic thing the character is naturally good at, it just works: a troll needs no die to move a boulder, a human does.
+   Otherwise, if the outcome is uncertain and interesting, the GM picks a stat and a target:
    Easy 3, Normal 5, Hard 7, Very hard 9.
 3. Roll the die for that stat's level: 1 = D4, 2 = D6, 3 = D8, 4 = D10.
    A fitting special skill (each one once per scenario) makes the die one step bigger, up to D10.
@@ -31,7 +32,8 @@ You also need pencils and dice: D4, D6, D8, D10 and D20.
 | Target, or target - 1 | Partial success: it works, but with a cost or complication |
 | Target - 2 or less | Failure: something goes wrong and the situation changes |
 
-The rulebook also covers stress, luck rolls and flashbacks.
+After a bad roll, a player can take stress to improve the result by one step. Too much stress means Burnout: the hero
+skips some turns and the others must protect them. The rulebook also covers luck rolls and flashbacks.
 
 ## The heroes
 
@@ -60,7 +62,7 @@ It needs Python 3, Google Chrome and the Noto Serif and Noto Sans CJK JP fonts, 
 The rulebook also lists the characters, so a change to a character goes in both places.
 
 To add a scenario, put its text in a new numbered folder such as `scenarios/02-short-name/`, add it at the end of
-`tools/build.py` and to the table above. Known problems are in [TODO.md](TODO.md).
+`tools/build.py` and to the table above.
 
 ## Licence
 

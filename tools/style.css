@@ -4,7 +4,7 @@ body { margin: 0; color: #222; font: 10pt/1.5 "Noto Sans CJK JP", "Noto Sans JP"
 /* Rulebook and adventures (made from Markdown) */
 .doc { --main: #2f5864; --accent: #2f5864; --tint: #eef4f5; }
 .doc { font-size: 9.6pt; line-height: 1.45; }
-.adventure { font-size: 8.9pt; line-height: 1.42; --main: #1f3352; --accent: #32604a; --tint: #eef3f1; font-family: "Noto Serif", "Noto Sans CJK JP", "Noto Sans JP", serif; }
+.adventure { font-size: 8.8pt; line-height: 1.38; --main: #1f3352; --accent: #32604a; --tint: #eef3f1; font-family: "Noto Serif", "Noto Sans CJK JP", "Noto Sans JP", serif; }
 .doc p, .doc ul, .doc ol { margin: 0 0 4pt; }
 .doc [lang=ja] { color: #444; font-size: .95em; }
 .doc h1 { text-align: center; color: var(--main); font-size: 25pt; line-height: 1.4; margin: 14pt 0 10pt; }
@@ -13,7 +13,10 @@ body { margin: 0; color: #222; font: 10pt/1.5 "Noto Sans CJK JP", "Noto Sans JP"
 .doc h2 { color: var(--main); font-size: 16pt; margin: 16pt 0 6pt; }
 .doc h3 { color: var(--accent); font-size: 12pt; margin: 11pt 0 4pt; }
 .doc h4 { color: #b07a2c; font-size: 9pt; margin: 8pt 0 3pt; }
-.doc h2, .doc h3, .doc h4 { break-after: avoid; }
+.doc h2, .doc h3, .doc h4, .doc p:has(+ table), .doc p:has(+ p + table) { break-after: avoid; }
+.adventure h3 { margin: 8pt 0 3pt; }
+.adventure table { margin: 4pt 0 5pt; }
+.adventure p { margin-bottom: 3.2pt; }
 .adventure h2 { break-before: page; margin-top: 0; }
 .doc blockquote { margin: 7pt 0 9pt; padding: 6pt 9pt 3pt; background: var(--tint); border-left: 3pt solid var(--accent); break-inside: avoid; }
 .doc blockquote p:first-child { color: var(--accent); font-size: 8.5pt; }

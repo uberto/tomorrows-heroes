@@ -74,7 +74,7 @@ def book(source, title, kind, running_head):
 def character_sheets():
     template = (ROOT / "characters/sheet.html").read_text(encoding="utf-8")
     characters = json.loads((ROOT / "characters/characters.json").read_text(encoding="utf-8"))
-    names = [("Strength", "力"), ("Dexterity", "器用さ"), ("Stamina", "体力"), ("Knowledge", "知識"), ("Willpower", "意志の強さ")]
+    names = [("Strength", "力"), ("Dexterity", "器用さ"), ("Stamina", "体力"), ("Knowledge", "知識"), ("Willpower", "意志の力")]
     sheets = []
     for n, c in enumerate(characters, 1):
         square = lambda on: f'<span class="sq{" on" if on else ""}"></span>'
@@ -113,7 +113,7 @@ def write_pdf(content, target):
 
 if __name__ == "__main__":
     write_pdf(book("rules/rulebook.md", "Tomorrow's Heroes: Rulebook", "rulebook",
-                   "THE ADVENTURING COMPANY | 冒険者のなかまたち"), "rules/rulebook_en_ja.pdf")
+                   "TOMORROW'S HEROES / 明日のヒーローたち"), "rules/rulebook_en_ja.pdf")
     write_pdf(character_sheets(), "characters/character_sheets_en_ja.pdf")
     folder = "scenarios/01-dragon-of-the-whispering-forest"
     write_pdf(book(f"{folder}/gm_booklet.md", "Tomorrow's Heroes: The Dragon of the Whispering Forest", "adventure",
