@@ -455,9 +455,9 @@ Each character has five stress boxes. If stress rises above 5, the character has
 
 ### Luck, flashbacks, and weaknesses / 運、フラッシュバック、弱点
 
-Luck: use D20 for pure chance; the GM sets the chance. Natural 1 = extraordinary bad luck; natural 20 = extraordinary good luck. Flashback: describe earlier preparation (stress cost: 0 simple, 1 useful, 2 elaborate/unlikely); it cannot undo past events. Weaknesses create role-playing complications, not automatic penalties.
+Luck: use D20 for pure chance; the GM sets the chance. Natural 1 = extraordinary bad luck; natural 20 = extraordinary good luck. Flashback: describe earlier preparation. Natural ones are free and need no die (“we agreed on a signal”); a stretch costs 1 stress, an outlandish one 2 (“we hired a carriage to wait here”); it cannot undo past events. Weaknesses create role-playing complications, not automatic penalties.
 
-運：純粋な偶然にはD20を使い、確率はGMが決めます。1は非常に悪い運、20は非常によい運です。フラッシュバック：前もって準備したことを説明できます（ストレスは簡単なら0、役立つ準備なら1、手の込んだ準備や意外な準備なら2）。過去の出来事は取り消せません。弱点は演技のきっかけであり、自動的なペナルティではありません。
+運：純粋な偶然にはD20を使い、確率はGMが決めます。1は非常に悪い運、20は非常によい運です。フラッシュバック：前もって準備したことを説明できます（「合図を決めておいた」のような自然な準備は、ストレスもダイスもなし。少し無理があるなら1、「馬車をやとっておいた」のようなとっぴな準備なら2）。過去の出来事は取り消せません。弱点は演技のきっかけであり、自動的なペナルティではありません。
 
 ### Keep the adventure kind / やさしい冒険にする
 

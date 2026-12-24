@@ -128,9 +128,9 @@ Each character has a stress track with five boxes. Stress never changes the die:
 | Easy or Normal<br>かんたん／ふつう | 1–3: +1 stress; 4–6: +0.<br>1～3：ストレス+1、4～6：+0。 |
 | Hard or Very hard<br>むずかしい／とてもむずかしい | 1–3: +2 stress; 4–6: +1.<br>1～3：ストレス+2、4～6：+1。 |
 
-Stress also pays for flashbacks (section 6).
+Stress also pays for outlandish flashbacks (section 6).
 
-ストレスはフラッシュバックにも使います（6章）。
+とっぴなフラッシュバックにもストレスを使います（6章）。
 
 **Burnout.** If stress rises above 5, the character has Burnout: they skip some turns and cannot make decisions, and the others need to protect them. The GM decides how many turns. Rest or help from friends lowers stress; the GM decides how much.
 
@@ -157,15 +157,15 @@ A natural 1 brings extraordinary bad luck. A natural 20 brings extraordinary goo
 
 ## 6. Flashbacks / 6. フラッシュバック
 
-A player can say: “Wait! I prepared for this earlier!” Then describe something their character did before the current scene. This lets players be clever without having to plan for every possibility in advance. The GM sets the stress cost:
+A player can say: “Wait! I prepared for this earlier!” Then describe something their character did before the current scene. This lets players be clever without having to plan for every possibility in advance. A natural preparation is free and needs no die. The more outlandish it is, the more stress it costs; the GM decides:
 
-プレイヤーは「待って！前もって準備していたよ！」と言って、今の場面より前にキャラクターがしていたことを説明できます。これなら、すべてを前もって考えておかなくても、あとから気の利いた準備を思いつけます。必要なストレスの数はGMが決めます。
+プレイヤーは「待って！前もって準備していたよ！」と言って、今の場面より前にキャラクターがしていたことを説明できます。これなら、すべてを前もって考えておかなくても、あとから気の利いた準備を思いつけます。自然な準備ならストレスもダイスもいりません。とっぴな準備ほど、ストレスが多くかかります。その数はGMが決めます。
 
 | STRESS COST / ストレス | KIND OF PREPARATION / 準備の内容 |
 |---|---|
-| 0 | Simple and plausible; no special effort was needed.<br>簡単で自然な準備。特別な手間はかかっていない。 |
-| 1 | Useful preparation that took some thought, time, or a small resource.<br>少し考えたり、時間や簡単な道具を使ったりした準備。 |
-| 2 | An elaborate or unlikely preparation.<br>手の込んだ準備や、かなり意外な準備。 |
+| 0 | Natural: something the heroes would have done anyway. “We agreed on a secret signal.”<br>自然な準備。言わなくても、きっとしていたこと。「合図を決めておいたよ。」 |
+| 1 | A bit of a stretch: possible, but surprising.<br>少し無理がある準備。ありえるけれど、意外なこと。 |
+| 2 | Outlandish: “We hired a carriage to be waiting right here to save us!”<br>とっぴな準備。「ここで助けてくれるように、馬車をやとっておいたんだ！」 |
 
 A flashback adds something that was prepared earlier. It cannot undo something that has already happened in the story.
 

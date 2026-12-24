@@ -4,7 +4,7 @@ body { margin: 0; color: #222; font: 10pt/1.5 "Noto Sans CJK JP", "Noto Sans JP"
 /* Rulebook and adventures (made from Markdown) */
 .doc { --main: #2f5864; --accent: #2f5864; --tint: #eef4f5; }
 .doc { font-size: 9.6pt; line-height: 1.45; }
-.adventure { font-size: 8.8pt; line-height: 1.38; --main: #1f3352; --accent: #32604a; --tint: #eef3f1; font-family: "Noto Serif", "Noto Sans CJK JP", "Noto Sans JP", serif; }
+.adventure { font-size: 8.7pt; line-height: 1.36; --main: #1f3352; --accent: #32604a; --tint: #eef3f1; font-family: "Noto Serif", "Noto Sans CJK JP", "Noto Sans JP", serif; }
 .doc p, .doc ul, .doc ol { margin: 0 0 4pt; }
 .doc [lang=ja] { color: #444; font-size: .95em; }
 .doc h1 { text-align: center; color: var(--main); font-size: 25pt; line-height: 1.4; margin: 14pt 0 10pt; }
