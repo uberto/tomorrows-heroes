@@ -119,14 +119,15 @@ Each character has three special skills. The player does not have to choose one 
 
 ## 4. Stress / 4. ストレス
 
-Each character has a stress track with five boxes. Stress never changes the die: it improves the result. After a failure or partial success, the player may push to improve it by one step: failure → partial, or partial → full. Then roll a D6 to see how much stress the character gains.
+Each character has a stress track with five boxes. Stress never changes the die: it improves the result. After a failure or partial success, the player can always improve it by one step: failure → partial success, or partial success → full success. Then make a stress throw: roll a D6 to see how much stress the character gains. The difficulty of the task does not matter.
 
-各キャラクターには5マスのストレス欄があります。ストレスで変わるのはダイスではなく、結果です。失敗または部分成功のあと、無理をして結果を1段階上げられます。失敗→部分成功、部分成功→成功です。そのあとD6を振り、増えるストレスを決めます。
+各キャラクターには5マスのストレス欄があります。ストレスで変わるのはダイスではなく、結果です。失敗または部分成功のあと、いつでも結果を1段階上げられます。失敗→部分成功、部分成功→成功です。そのあとストレス判定をします。D6を振り、増えるストレスを決めます。行動の難易度は関係ありません。
 
-| TASK DIFFICULTY<br>行動の難易度 | D6 STRESS COST<br>D6によるストレス |
+| STRESS THROW (D6) / ストレス判定（D6） | STRESS GAINED / 増えるストレス |
 |---|---|
-| Easy or Normal<br>かんたん／ふつう | 1–3: +1 stress; 4–6: +0.<br>1～3：ストレス+1、4～6：+0。 |
-| Hard or Very hard<br>むずかしい／とてもむずかしい | 1–3: +2 stress; 4–6: +1.<br>1～3：ストレス+2、4～6：+1。 |
+| 1–2 | +2 |
+| 3–4 | +1 |
+| 5–6 | 0 |
 
 Stress also pays for outlandish flashbacks (section 6).
 
