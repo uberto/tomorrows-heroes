@@ -3,16 +3,24 @@
 A tabletop role-playing game made specifically for kids, in English and Japanese.
 子どものために作った、かんたんなファンタジー TRPG です（英語・日本語）。
 
-- **Minimal setup.** Print the sheets, grab some dice and pencils, pick a hero and start.
-- **No way to lose.** A bad roll never ends the adventure: it gives the story a new and often funnier turn.
-- **Better together.** The heroes get through by helping each other and combining their ideas.
-- **Enjoying it is the point.** There is no single right solution, and imagination counts more than rules.
-
-It is also for adults who don't particularly enjoy stats tables and complicated rules. We understand the challenge those
-games offer; this one is just after a different kind of fun.
-
 Six beginner adventurers set out to become heroes. They will make mistakes, get into trouble, and sometimes
 succeed by accident. The fun is seeing what happens when they work together.
+
+## Who is it for? / だれのためのゲーム？
+
+- **Kids**, first of all: also those who have never played a role-playing game.
+- **Parents, teachers and friends** who want to tell a story together with them, even as first-time Game Masters.
+- **Adults who don't particularly enjoy stats tables and complicated rules.** We understand the challenge those games offer;
+  this one is just after a different kind of fun.
+
+子どもたちと、いっしょに物語を楽しみたい大人のためのゲームです。むずかしいルールや数字の表が苦手な大人にもおすすめです。
+
+What to expect:
+
+- **Minimal setup.** Print the sheets, grab some dice and pencils, pick a hero and start.
+- **No way to lose.** A bad roll never ends the adventure: it gives the story a new turn, and the heroes can try another way.
+- **Better together.** The heroes get through by helping each other and combining their ideas.
+- **Enjoying it is the point.** There is no single right solution, and imagination counts more than rules.
 
 ## What to print
 
