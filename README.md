@@ -1,7 +1,15 @@
 # Tomorrow's Heroes / 明日のヒーローたち
 
-A simple fantasy role-playing game to play with kids, in English and Japanese.
-子どもと遊ぶための、かんたんなファンタジー TRPG です（英語・日本語）。
+A tabletop role-playing game made specifically for kids, in English and Japanese.
+子どものために作った、かんたんなファンタジー TRPG です（英語・日本語）。
+
+- **Minimal setup.** Print the sheets, grab some dice and pencils, pick a hero and start.
+- **No way to lose.** A bad roll never ends the adventure: it gives the story a new and often funnier turn.
+- **Better together.** The heroes get through by helping each other and combining their ideas.
+- **Enjoying it is the point.** There is no single right solution, and imagination counts more than rules.
+
+It is also for adults who don't particularly enjoy stats tables and complicated rules. We understand the challenge those
+games offer; this one is just after a different kind of fun.
 
 Six beginner adventurers set out to become heroes. They will make mistakes, get into trouble, and sometimes
 succeed by accident. The fun is seeing what happens when they work together.
