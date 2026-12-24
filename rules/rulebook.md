@@ -119,9 +119,9 @@ Each character has three special skills. The player does not have to choose one 
 
 ## 4. Stress / 4. ストレス
 
-Each character has a stress track with five boxes. Stress never changes the die: it improves the result. After a failure or partial success, the player can always improve it by one step: failure → partial success, or partial success → full success. Then make a stress throw: roll a D6 to see how much stress the character gains. The difficulty of the task does not matter.
+Each character has a stress track with five boxes. Stress never changes the die: it improves the result. After a failure or partial success, the player can always improve it by one step: failure → partial success, or partial success → full success. Then make a stress throw: roll a D6 to see how much stress the character gains. The difficulty of the task does not matter. Only one stress throw is allowed for each action roll, so a failure can never become a full success.
 
-各キャラクターには5マスのストレス欄があります。ストレスで変わるのはダイスではなく、結果です。失敗または部分成功のあと、いつでも結果を1段階上げられます。失敗→部分成功、部分成功→成功です。そのあとストレス判定をします。D6を振り、増えるストレスを決めます。行動の難易度は関係ありません。
+各キャラクターには5マスのストレス欄があります。ストレスで変わるのはダイスではなく、結果です。失敗または部分成功のあと、いつでも結果を1段階上げられます。失敗→部分成功、部分成功→成功です。そのあとストレス判定をします。D6を振り、増えるストレスを決めます。行動の難易度は関係ありません。ストレス判定は、1回の行動判定につき1回だけです。失敗を一気に成功まで上げることはできません。
 
 | STRESS THROW (D6) / ストレス判定（D6） | STRESS GAINED / 増えるストレス |
 |---|---|
@@ -133,9 +133,13 @@ Stress also pays for outlandish flashbacks (section 6).
 
 とっぴなフラッシュバックにもストレスを使います（6章）。
 
-**Burnout.** If stress rises above 5, the character has Burnout: they skip some turns and cannot make decisions, and the others need to protect them. The GM decides how many turns. Rest or help from friends lowers stress; the GM decides how much.
+**Burnout.** If stress rises above 5, the character has Burnout: they skip some turns and cannot make decisions, and the others need to protect them. The GM decides how many turns.
 
-**燃え尽き。** ストレスが5を超えたら「燃え尽き」です。何回か自分の番を休み、そのあいだは行動を決められません。仲間が守ってあげましょう。何回休むかはGMが決めます。休んだり、仲間に助けてもらったりするとストレスが減ります。どれだけ減るかはGMが決めます。
+**燃え尽き。** ストレスが5を超えたら「燃え尽き」です。何回か自分の番を休み、そのあいだは行動を決められません。仲間が守ってあげましょう。何回休むかはGMが決めます。
+
+**Losing stress.** Rest, potions, help from friends, and other good things can lower stress. How much is up to the GM and the adventure.
+
+**ストレスを減らす。** 休む、薬を飲む、仲間に助けてもらうなど、よいことがあるとストレスが減ります。どれだけ減るかは、GMとシナリオしだいです。
 
 ## 5. Luck rolls / 5. 運の判定
 
