@@ -111,6 +111,10 @@ Example: the target is 7. A roll of 8 or more is a full success; 6 or 7 is a par
 
 例：目標値が7の場合、8以上は成功、6または7は部分成功、5以下は失敗です。
 
+**A success is the best that is really possible.** The die says how well it goes; the GM decides what that means in the story. If a hero fights a dragon alone, even a full success is only a small cut. To do more, the heroes need a better plan and each other.
+
+**成功とは、その場で本当にできることの中で、いちばんよい結果です。** どれだけうまくいくかはダイスが決め、それが物語の中で何を意味するかはGMが決めます。ひとりでドラゴンと戦ったら、完全に成功しても小さな傷をつけるのがやっとです。もっと大きなことをするには、よい作戦と仲間の力が必要です。
+
 ## 3. Special skills / 3. 特技
 
 Each character has three special skills. The player does not have to choose one in advance: they can use a relevant skill when it becomes useful. Using a skill improves the action die by one step (D4 → D6 → D8 → D10). Mark that skill when it is used. Each skill can be used once per scenario. The die can never be higher than D10.
