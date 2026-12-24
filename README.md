@@ -20,7 +20,7 @@ succeed by accident. The fun is seeing what happens when they work together.
 |---|---|---|
 | [Rulebook](rules/rulebook_en_ja.pdf) | Everyone | 7, A4 |
 | [Character sheets](characters/character_sheets_en_ja.pdf) | One page per player | 6, A4 |
-| [Adventure 1: The Dragon of the Whispering Forest](scenarios/01-dragon-of-the-whispering-forest/gm_booklet_en_ja.pdf) | **Game Master only: spoilers!** | 13, A4 |
+| [Adventure 1: The Dragon Nest and the Whispering Wood](scenarios/01-dragon-nest-and-the-whispering-wood/gm_booklet_en_ja.pdf) | **Game Master only: spoilers!** | 12, A4 |
 
 You also need pencils and dice: D4, D6, D8, D10 and D20.
 
@@ -64,12 +64,13 @@ It needs Python 3, Google Chrome and the Noto Serif and Noto Sans CJK JP fonts, 
 | The rules | [rules/rulebook.md](rules/rulebook.md) |
 | A character's stats, skills or texts | [characters/characters.json](characters/characters.json) |
 | The layout of the character sheet | [characters/sheet.html](characters/sheet.html) |
-| Adventure 1 (**spoilers!**) | [gm_booklet.md](scenarios/01-dragon-of-the-whispering-forest/gm_booklet.md) |
+| Adventure 1 (**spoilers!**) | [gm_booklet.md](scenarios/01-dragon-nest-and-the-whispering-wood/gm_booklet.md) |
 | Fonts, colours, spacing | [tools/style.css](tools/style.css) |
 
 The rulebook also lists the characters, so a change to a character goes in both places.
 
-To add a scenario, put its text in a new numbered folder such as `scenarios/02-short-name/`, add it at the end of
+A scenario holds only the story: the rules stay in the rulebook, and scenarios refer to it.
+To add one, put its text in a new numbered folder such as `scenarios/02-short-name/`, add it at the end of
 `tools/build.py` and to the table above.
 
 ## Licence

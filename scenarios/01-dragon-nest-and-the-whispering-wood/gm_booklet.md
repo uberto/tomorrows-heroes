@@ -2,7 +2,7 @@
 
 **ADVENTURE 1**
 
-**The Dragon of the Whispering Forest / ささやきの森のドラゴン**
+**The Dragon Nest and the Whispering Wood / ドラゴンの巣とささやきの森**
 
 **GAME MASTER ADVENTURE BOOKLET / ゲームマスター用シナリオブック**
 
@@ -18,9 +18,9 @@
 |---|---|---|---|
 | About 60–90 minutes.<br>約60～90分。 | Whimsical, curious, gently mysterious.<br>楽しく、不思議で、少しだけミステリアス。 | Find the dragon; discover the lie; help the dragon.<br>ドラゴンを見つけ、うそを見破り、ドラゴンを助ける。 | Immediately after the river-crossing scene.<br>川渡りの場面の直後から始まります。 |
 
-This booklet is for the GM. Keep the “GM only” sections secret, and read aloud only the passages marked for players. The forest encounters are optional and can happen in any order.
+This booklet is for the GM. Keep the “GM only” sections secret, and read aloud only the passages marked for players. The forest encounters are optional and can happen in any order. It contains only the story: for the rules, and for advice on running the game, see the rulebook, especially section 8, “For the Game Master”.
 
-この冊子はGM用です。「GMのみ」と書かれた内容はプレイヤーに秘密にし、「読み上げ」と書かれた文章だけをプレイヤーに読んでください。森のイベントは任意で、どの順番で起きてもかまいません。
+この冊子はGM用です。「GMのみ」と書かれた内容はプレイヤーに秘密にし、「読み上げ」と書かれた文章だけをプレイヤーに読んでください。森のイベントは任意で、どの順番で起きてもかまいません。この冊子には物語だけが書かれています。ルールやゲームの進め方は、ルールブック（特に8章「ゲームマスターへ」）を見てください。
 
 ## 1. The truth behind the quest / 1. 依頼の裏にある真実
 
@@ -28,7 +28,7 @@ This booklet is for the GM. Keep the “GM only” sections secret, and read alo
 
 > **THE REAL STORY / 本当の物語**
 >
-> The dragon is not evil. Mossback is an old, peaceful dragon who has lived in the Whispering Forest for many years. He collects beautiful and unusual objects, especially things that people have lost or given to him.
+> The dragon is not evil. Mossback is an old, peaceful dragon who has lived in the Whispering Wood for many years. He collects beautiful and unusual objects, especially things that people have lost or given to him.
 >
 > ドラゴンは邪悪ではありません。モスバックは、ささやきの森に長く住んでいる年老いたおとなしいドラゴンです。美しい物や珍しい物、特に人がなくした物や贈ってくれた物を集めています。
 
@@ -83,7 +83,7 @@ The forest subquests are optional. The players may miss one, several, or all of 
 
 - If the party misses one encounter, make the next clue clearer. If they miss two or more, let the next NPC give a strong clue without requiring a roll.<br>イベントを1つ見逃したら、次の手がかりを少し分かりやすくします。2つ以上見逃したら、次のNPCが判定なしではっきりした手がかりを伝えてかまいません。
 - If the players have the right idea but are unsure, confirm it through an NPC or piece of evidence. Do not make them guess the GM’s intended answer.<br>プレイヤーが正しい推理をしているのに確信が持てない場合は、NPCや証拠で裏付けます。GMの考えた正解を当てさせる必要はありません。
-- A clue should move the story forward even after a failed roll. A failure can add stress or a complication, but should not erase the clue.<br>判定に失敗しても、手がかりによって物語が進むようにします。失敗でストレスや問題が増えても、手がかりそのものを失わせないでください。
+- A clue should move the story forward even after a failed roll. A failure can add a complication, but should not erase the clue.<br>判定に失敗しても、手がかりによって物語が進むようにします。失敗で問題が増えても、手がかりそのものを失わせないでください。
 
 ## 3. Greenbell Village / 3. グリーンベル村
 
@@ -101,7 +101,7 @@ The adventure begins just after the company has crossed the river. A path leads 
 
 > **CHIEF’S SPEECH / 村長の話**
 >
-> “A terrible dragon has been terrorising our peaceful village. It hides somewhere in the Whispering Forest and guards a great treasure. We are simple villagers and cannot fight such a monster ourselves. Find the dragon’s nest, and we will join you with our strongest villagers. Together we will defeat it and share the treasure. What do you say? Are you brave enough?”
+> “A terrible dragon has been terrorising our peaceful village. It hides somewhere in the Whispering Wood and guards a great treasure. We are simple villagers and cannot fight such a monster ourselves. Find the dragon’s nest, and we will join you with our strongest villagers. Together we will defeat it and share the treasure. What do you say? Are you brave enough?”
 >
 > 「恐ろしいドラゴンが、この平和な村をおびやかしているのです。ささやきの森のどこかに隠れ、莫大な宝を守っています。私たちは普通の村人ですから、あの怪物とは戦えません。ドラゴンの巣を見つけてください。そうすれば、村の力自慢たちを連れて加勢します。力を合わせてドラゴンを倒し、宝を分けましょう。どうですか？ 勇気がありますかな？」
 
@@ -119,7 +119,7 @@ Alder is charming but controlling. He wants the party to hurry to the forest and
 
 オルダーは人当たりがよい一方で、相手を思い通りに動かそうとします。冒険者を急いで森へ向かわせようとし、巣を見つけたか何度も尋ねます。ドラゴンを最後に見た時のこと、ピクニック、ハチミツケーキについて聞かれると話題を変えます。証拠を突きつけられると、暴力をふるうより先に動揺します。
 
-## 4. The Whispering Forest / 4. ささやきの森
+## 4. The Whispering Wood / 4. ささやきの森
 
 The forest is mysterious, beautiful, and a little strange - not truly frightening. Use glowing mushrooms, whispering leaves, odd bird calls, old paths, and unusual tracks. The party can explore freely. Place the encounters wherever they fit; there is no required order.
 
@@ -347,9 +347,9 @@ Spider silk is useful but optional. If the party did not meet Webella, a clean p
 
 ### If a roll is needed / 判定が必要な場合
 
-Only roll if the preparation is uncertain and something interesting can happen. A Knowledge or relevant special-skill roll may help. On a failure, the mixture may take longer, make a harmless puff of smoke, or need one more ingredient. Do not destroy the only Moonbell flowers or make the cure impossible.
+A Knowledge or relevant special-skill roll may help. On a failure, the mixture may take longer, make a harmless puff of smoke, or need one more ingredient. Do not destroy the only Moonbell flowers or make the cure impossible.
 
-準備の結果が分からず、面白い展開が起きそうな場合だけ判定します。知識や関係する特技が役立つでしょう。失敗したら、完成まで時間がかかる、無害な煙が出る、材料がもう1つ必要になる、といった展開にします。月鈴花を全部だめにしたり、治療を不可能にしたりしないでください。
+知識や関係する特技が役立つでしょう。失敗したら、完成まで時間がかかる、無害な煙が出る、材料がもう1つ必要になる、といった展開にします。月鈴花を全部だめにしたり、治療を不可能にしたりしないでください。
 
 > **MOSSBACK RECOVERS / モスバックの回復**
 >
@@ -418,49 +418,3 @@ Each adventurer may choose one small object: a gemstone, a magical coin, a silve
 > The adventurers expected to become famous dragon slayers. Instead, they became heroes by helping someone who could not defend himself.
 >
 > 冒険者たちは、有名なドラゴン退治の英雄になるつもりでした。でも実際には、自分を守れない相手を助けたことで英雄になりました。
-
-## 12. Quick rules for the GM / 12. GM用ルール早見表
-
-### Action rolls / 行動判定
-
-No roll for the basic things a character is naturally good at: a troll moves a boulder without a die, a human has to roll. Otherwise, roll when an uncertain action has a meaningful consequence. Choose the most relevant stat: level 1 = D4, 2 = D6, 3 = D8, 4 = D10.
-
-キャラクターがもともと得意な基本の行動には、判定はいりません。トロールはダイスなしで大きな岩を動かせますが、人間は判定が必要です。それ以外で、結果が分からず、大切な結果につながる行動で判定します。最も合う能力値を選びます。レベル1＝D4、2＝D6、3＝D8、4＝D10。
-
-| DIFFICULTY<br>難易度 | TARGET<br>目標値 | OUTCOME<br>結果 |
-|---|---|---|
-| Easy / Normal<br>かんたん／普通 | 3 / 5<br>3／5 | Full success: target +1 or more. Partial: target or target -1. Failure: target -2 or less.<br>成功：目標値+1以上。部分成功：目標値または目標値-1。失敗：目標値-2以下。 |
-| Hard / Very hard<br>難しい／とても難しい | 7 / 9<br>7／9 | Use the same outcome bands.<br>結果の区分は同じです。 |
-
-### Special skills / 特技
-
-Choose a relevant special skill when it helps: improve the action die by one step (D4 → D6 → D8 → D10). Each of a character’s three skills can be used once per scenario; mark it when used.
-
-役立つ場面で特技を使うと、行動判定のダイスが1段階上がります（D4 → D6 → D8 → D10）。3つの特技は、それぞれシナリオ中1回だけ使えます。使ったらチェックを入れます。
-
-### Stress roll: push a bad result / ストレス判定：悪い結果を押し上げる
-
-After a failure or partial success, the player may push to improve it by one step: failure → partial, or partial → full. Roll a D6 to determine the stress gained.
-
-失敗または部分成功のあと、無理をして結果を1段階上げられます。失敗→部分成功、部分成功→成功です。増えるストレスを決めるためD6を振ります。
-
-| TASK DIFFICULTY<br>行動の難易度 | D6 STRESS COST<br>D6によるストレス |
-|---|---|
-| Easy or Normal<br>かんたん／普通 | 1–3: +1 stress; 4–6: +0.<br>1～3：ストレス+1、4～6：+0。 |
-| Hard or Very hard<br>難しい／とても難しい | 1–3: +2 stress; 4–6: +1.<br>1～3：ストレス+2、4～6：+1。 |
-
-Each character has five stress boxes. If stress rises above 5, the character has Burnout: they skip some turns and cannot make decisions, and the others need to protect them. The GM decides how many turns. Let them recover after rest or help.
-
-各キャラクターのストレス欄は5マスです。ストレスが5を超えたら「燃え尽き」です。何回か自分の番を休み、そのあいだは行動を決められません。仲間が守ってあげましょう。何回休むかはGMが決めます。休息や仲間の助けで回復させます。
-
-### Luck, flashbacks, and weaknesses / 運、フラッシュバック、弱点
-
-Luck: use D20 for pure chance; the GM sets the chance. Natural 1 = extraordinary bad luck; natural 20 = extraordinary good luck. Flashback: describe earlier preparation. Natural ones are free and need no die (“we agreed on a signal”); a stretch costs 1 stress, an outlandish one 2 (“we hired a carriage to wait here”); it cannot undo past events. Weaknesses create role-playing complications, not automatic penalties.
-
-運：純粋な偶然にはD20を使い、確率はGMが決めます。1は非常に悪い運、20は非常によい運です。フラッシュバック：前もって準備したことを説明できます（「合図を決めておいた」のような自然な準備は、ストレスもダイスもなし。少し無理があるなら1、「馬車をやとっておいた」のようなとっぴな準備なら2）。過去の出来事は取り消せません。弱点は演技のきっかけであり、自動的なペナルティではありません。
-
-### Keep the adventure kind / やさしい冒険にする
-
-There is no need for lethal danger. On a failed roll, use slips, mud, tangled ropes, lost time, noisy distractions, or temporary separation. Do not kill characters or make an optional encounter necessary. Reward cooperation, curiosity, kindness, and imaginative plans.
-
-命に関わる危険を用意する必要はありません。判定に失敗したら、滑る、泥だらけになる、ロープが絡まる、時間を失う、大きな音で注意を引く、一時的にはぐれる、といった結果にします。キャラクターを死亡させたり、任意のイベントを必須にしたりしないでください。協力、好奇心、親切、想像力のある計画を大切にしましょう。

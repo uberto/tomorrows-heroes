@@ -115,6 +115,6 @@ if __name__ == "__main__":
     write_pdf(book("rules/rulebook.md", "Tomorrow's Heroes: Rulebook", "rulebook",
                    "TOMORROW'S HEROES / 明日のヒーローたち"), "rules/rulebook_en_ja.pdf")
     write_pdf(character_sheets(), "characters/character_sheets_en_ja.pdf")
-    folder = "scenarios/01-dragon-of-the-whispering-forest"
-    write_pdf(book(f"{folder}/gm_booklet.md", "Tomorrow's Heroes: The Dragon of the Whispering Forest", "adventure",
+    folder = "scenarios/01-dragon-nest-and-the-whispering-wood"
+    write_pdf(book(f"{folder}/gm_booklet.md", "Tomorrow's Heroes: The Dragon Nest and the Whispering Wood", "adventure",
                    "TOMORROW'S HEROES / 明日のヒーローたち"), f"{folder}/gm_booklet_en_ja.pdf")

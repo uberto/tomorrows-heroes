@@ -181,7 +181,29 @@ Write down the items your character carries. Use them creatively. An item may ma
 
 キャラクターが持っている道具を書いておきましょう。自由な発想で使ってください。道具によって、できるようになったり、簡単になったり、安全になったりします。ダイスを振る必要があるかはGMが決めます。
 
-## 8. Example scene: crossing the river / 8. 例：川を渡ろう
+## 8. For the Game Master / 8. ゲームマスターへ
+
+**Your goal is to let the players do what they want, as long as it is not too outlandish, and to give what they do consequences.** You are not playing against them: you are telling the story together. Especially with kids, what matters is that everyone enjoys the game and adds something to the story.
+
+**GMの目標は、とっぴすぎないかぎり、プレイヤーがやりたいことをやらせてあげること。そして、その行動に結果をつけることです。** GMはプレイヤーの敵ではありません。みんなでいっしょに物語を作ります。特に子どもと遊ぶときは、全員が楽しみ、物語に参加できることがいちばん大切です。
+
+- **Say yes, then add a consequence.** “Yes, you can take the boat, but its owner is running after you!”
+- **Too easy? Complicate things.** The weather changes, a rival arrives, or the plan works a little too well.
+- **Stuck? Send help from outside.** A friendly creature, a new clue, or a lucky find gets the story moving again. Do not make the players guess your answer.
+- **Give everyone a moment.** Ask the quieter players what their hero does, and use their ideas in the story.
+- **Keep it kind.** Characters do not die. When a roll fails, use slips, mud, tangled ropes, lost time, noisy distractions, or getting separated for a while.
+- **Reward** cooperation, curiosity, kindness, and imaginative plans.
+
+<!-- -->
+
+- **まず「いいよ」と言い、それから結果をつける。** 「いいよ、その舟に乗れるよ。でも、持ち主が追いかけてきた！」
+- **簡単すぎるときは、ややこしくする。** 天気が変わる、ライバルが現れる、作戦がうまくいきすぎる、など。
+- **行き詰まったら、外から助けを出す。** 親切な生き物、新しい手がかり、幸運な発見などで、物語をまた動かします。GMの考えた答えを当てさせないでください。
+- **全員に見せ場を作る。** おとなしいプレイヤーにも「きみのヒーローはどうする？」と聞き、そのアイデアを物語に取り入れます。
+- **やさしい冒険にする。** キャラクターは死にません。判定に失敗したら、滑る、泥だらけになる、ロープが絡まる、時間を失う、大きな音で注意を引く、しばらくはぐれる、といった結果にします。
+- 協力、好奇心、親切、想像力のある計画を**ほめて、ごほうびをあげる**。
+
+## 9. Example scene: crossing the river / 9. 例：川を渡ろう
 
 The company reaches a wide river. The current is strong, and the old bridge has collapsed. Everyone - including their equipment - must get to the other bank. The GM describes the situation, but does not decide how the party must solve it. Let the players invent a plan. This river is so wide and fast that even the experts must roll.
 
