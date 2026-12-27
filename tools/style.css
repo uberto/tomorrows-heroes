@@ -14,8 +14,9 @@ body { margin: 0; color: #222; font: 10pt/1.5 "Noto Sans CJK JP", "Noto Sans JP"
 .doc h3 { color: var(--accent); font-size: 12pt; margin: 11pt 0 4pt; }
 .doc h4 { color: #b07a2c; font-size: 9pt; margin: 8pt 0 3pt; }
 .doc h2, .doc h3, .doc h4, .doc p:has(+ table), .doc p:has(+ p + table) { break-after: avoid; }
-.rulebook { line-height: 1.41; }
+.rulebook { line-height: 1.33; }
 .rulebook h2 { margin: 12pt 0 4pt; }
+.doc.rulebook td { padding-top: 1.6pt; padding-bottom: 1.6pt; }
 .adventure h3 { margin: 8pt 0 3pt; }
 .adventure table { margin: 4pt 0 5pt; }
 .adventure p { margin-bottom: 3.2pt; }
@@ -33,7 +34,7 @@ body { margin: 0; color: #222; font: 10pt/1.5 "Noto Sans CJK JP", "Noto Sans JP"
 .doc p { orphans: 3; widows: 3; }
 
 /* Character sheets */
-.sheet { width: 210mm; height: 296.5mm; padding: 8mm 14mm 5mm; display: flex; flex-direction: column; gap: 2.2mm; break-after: page; overflow: hidden; line-height: 1.35; }
+.sheet { width: 210mm; height: 296.5mm; padding: 6mm 14mm 5mm; display: flex; flex-direction: column; gap: 2.2mm; break-after: page; overflow: hidden; line-height: 1.35; }
 .sheet:last-child { break-after: auto; }
 .sheet header { display: flex; justify-content: space-between; font-size: 7.5pt; color: #555; }
 .sheet .r { text-align: right; }
@@ -43,37 +44,33 @@ body { margin: 0; color: #222; font: 10pt/1.5 "Noto Sans CJK JP", "Noto Sans JP"
 .sheet .intro { font-size: 8pt; color: #444; }
 .sheet .name { display: flex; align-items: flex-end; font-size: 9pt; height: 7mm; white-space: pre; }
 .sheet .name u { flex: 1; border-bottom: .8pt solid #222; }
-.sheet .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
-.sheet .col { display: flex; flex-direction: column; gap: 2.6mm; }
+.sheet .grid { flex: 1; min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr); grid-template-columns: 1fr 1fr; gap: 5mm; }
+.sheet .col { min-height: 0; display: flex; flex-direction: column; gap: 2.6mm; }
 .sheet .box { border: .8pt solid #ccc; border-radius: 2.5mm; overflow: hidden; padding-bottom: 2mm; }
 .sheet .box > *:not(h2) { margin-left: 3.5mm; margin-right: 3.5mm; }
 .sheet h2 { position: relative; background: #f0f0f0; margin: 0 0 1.8mm; padding: 1.8mm 3.5mm; font-size: 9.5pt; }
 .sheet h2 span { font-weight: 400; margin-left: 4pt; }
-.sheet h2 br + span { margin-left: 0; }
-.sheet h2 em { position: absolute; right: 3.5mm; top: .8mm; font: 700 7pt/1.35 inherit; font-size: 7pt; line-height: 1.35; font-style: normal; text-align: right; color: #555; }
+.sheet rt { font-size: 4.6pt; line-height: 1; color: #444; }
 .sheet table { width: calc(100% - 7mm); border-collapse: collapse; font-size: 9pt; }
-.sheet td { border-bottom: .5pt solid #ddd; padding: .7mm 0; }
-.sheet .h td { font-size: 7.5pt; color: #555; }
-.sheet .sq { display: inline-block; width: 3.6mm; height: 3.6mm; border: .9pt solid #222; margin-right: 1.2mm; vertical-align: middle; }
+.sheet td { border-bottom: .5pt solid #ddd; padding: .4mm 0; }
+.sheet .h td { font-size: 7.5pt; font-weight: 700; color: #555; }
+.sheet .stats td:not(:first-child) { width: 9mm; text-align: center; }
+.sheet .key { margin-top: 1.6mm; table-layout: fixed; text-align: center; font-size: 7.5pt; background: #f6f6f6; }
+.sheet .key td { border: .5pt solid #ccc; padding: .5mm; }
+.sheet .sq { display: inline-block; flex: none; width: 3.6mm; height: 3.6mm; border: .9pt solid #222; vertical-align: middle; }
 .sheet .on { background: #222; }
-.sheet .s { font-size: 7pt; color: #444; margin-top: 1mm; }
-.sheet .m { font-size: 8pt; margin-top: 1mm; }
-.sheet .skill { font-size: 10pt; margin-top: 1.5mm; margin-bottom: 1.5mm; }
-.sheet .skill .sq { width: 4.2mm; height: 4.2mm; margin-right: 3mm; }
-.sheet .draw { display: flex; flex-direction: column; }
-.sheet .draw p { margin-top: auto; display: flex; justify-content: space-between; }
-.sheet .bar { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; background: #f0f0f0; border-radius: 2mm; padding: 1.8mm 3.5mm; font-size: 8.5pt; }
-.sheet .low { flex: 1; min-height: 0; }
-.sheet .low .box { display: flex; flex-direction: column; }
+.sheet .s { font-size: 7.5pt; color: #333; margin-top: 1mm; }
+.sheet .skill { display: flex; gap: 2.5mm; font-size: 9.5pt; margin-top: 1mm; }
+.sheet .skill .sq { width: 4.2mm; height: 4.2mm; margin-top: 1.4mm; }
+.sheet .skill p { font-size: 7.5pt; color: #333; }
+.sheet .bar { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; background: #f0f0f0; border-radius: 2mm; padding: 1.2mm 3.5mm; font-size: 8.5pt; }
+.sheet .draw, .sheet .items { flex: 1; }
+.sheet .items { display: flex; flex-direction: column; }
+.sheet .items td { padding: .35mm 0; }
+.sheet .items td:first-child { width: 6.5mm; }
+.sheet .items td:last-child { width: 20mm; text-align: center; font-weight: 700; }
 .sheet hr { flex: 1; width: auto; border: 0; border-bottom: .6pt solid #bbb; margin-top: 0; margin-bottom: 0; min-height: 5mm; align-self: stretch; }
+.sheet .rewards hr { height: 6mm; }
 .sheet .stress { display: flex; gap: 3mm; margin-top: 1.5mm; }
 .sheet .stress i { width: 8.5mm; height: 7mm; border: 1pt solid #222; border-radius: 1.6mm; }
-.sheet .rules { font-size: 6.6pt; line-height: 1.3; }
-.sheet .low .s { font-size: 6.4pt; }
-.sheet .low .m { font-size: 7.4pt; }
-.sheet .rules h3 { font-size: 7.5pt; margin: 0 0 1mm; color: #444; }
-.sheet .rules p { margin-bottom: 1mm; }
-.sheet .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
-.sheet .line { border-top: .5pt solid #ccc; padding-top: 1mm; margin-top: 1mm; }
-.sheet table + .line { border: 0; }
 .sheet footer { font-size: 6.5pt; color: #666; text-align: center; }

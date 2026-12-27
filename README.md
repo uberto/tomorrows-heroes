@@ -17,9 +17,9 @@ succeed by accident. The fun is seeing what happens when they work together.
 
 What to expect:
 
-- **Minimal setup.** Print the sheets, grab some dice and pencils, pick a hero and start.
-- **No way to lose.** A bad roll never ends the adventure: it gives the story a new turn, and the heroes can try another way.
-- **Better together.** The heroes get through by helping each other and combining their ideas.
+- **Minimal setup.** Print the sheets, grab some dice and pencils, pick an adventurer and start.
+- **No way to lose.** A bad roll never ends the adventure: it gives the story a new turn, and the adventurers can try another way.
+- **Better together.** The adventurers get through by helping each other and combining their ideas.
 - **Enjoying it is the point.** There is no single right solution, and imagination counts more than rules.
 
 ## What to print
@@ -38,7 +38,7 @@ You also need pencils and dice: D4, D6, D8, D10 and D20.
 2. If it is a basic thing the character is naturally good at, it just works: a troll needs no die to move a boulder, a human does.
    Otherwise, if the outcome is uncertain and interesting, the GM picks a stat.
 3. Roll the die for that stat's level: 1 = D4, 2 = D6, 3 = D8, 4 = D10.
-   A fitting special skill (each one once per scenario) makes the die one step bigger, up to D10.
+   Skills never change the die, but a fitting skill makes the outcome better. Each adventurer can also choose one special skill, such as invisibility.
 4. Read the result. The GM decides what actually happens, considering what is possible:
 
 | Roll | Result |
@@ -47,19 +47,19 @@ You also need pencils and dice: D4, D6, D8, D10 and D20.
 | 4–5 | Partial success: it works, but with a cost or complication |
 | 1–3 | Failure: something goes wrong and the situation changes |
 
-After a bad roll, a player can take stress to improve the result by one step. Too much stress means Burnout: the hero
+After a bad roll, a player can take stress to improve the result by one step. Too much stress means Burnout: the adventurer
 skips some turns and the others must protect them. The rulebook also covers luck rolls and flashbacks.
 
-## The heroes
+## The adventurers
 
-| Character | Special skills | Weakness |
+| Character | Skills | Weakness |
 |---|---|---|
 | Thief / 盗賊 | Sneaking, Climbing, Bargaining | Greedy |
-| Human Knight / 人間の騎士 | Sword Fighting, Speed, Courage | Reckless and proud |
-| Dwarf Miner / ドワーフの鉱夫 | Mining, Stonecraft, Woodcutting | Slow |
+| Hero / 勇者 | Sword Fighting, Speed, Horse Riding | Reckless and proud |
+| Dwarf / ドワーフ | Mining, Stonecraft, Woodcutting | Slow |
 | Forest Elf / 森のエルフ | Archery, Plant Lore, Rope Walking | Physically weak |
-| Silicon Troll / シリコン・トロール | Crushing, Carrying, Illusion Sense | Stupid |
-| Wizard / 魔法使い | Spellcasting, Ancient History, Ice Magic | Cowardly |
+| Rock Troll / 岩トロール | Crushing, Carrying, Illusion Sense | Stupid |
+| Wizard / 魔法使い | Magic, Ancient History, Magic Sense | Cowardly |
 
 ## Changing the game
 
@@ -69,7 +69,7 @@ It needs Python 3, Google Chrome and the Noto Serif and Noto Sans CJK JP fonts, 
 | To change | Edit |
 |---|---|
 | The rules | [rules/rulebook.md](rules/rulebook.md) |
-| A character's stats, skills or texts | [characters/characters.json](characters/characters.json) |
+| A character's stats, skills, items or texts | [characters/characters.json](characters/characters.json) |
 | The layout of the character sheet | [characters/sheet.html](characters/sheet.html) |
 | Adventure 1 (**spoilers!**) | [gm_booklet.md](scenarios/01-dragon-nest-and-the-whispering-wood/gm_booklet.md) |
 | Fonts, colours, spacing | [tools/style.css](tools/style.css) |

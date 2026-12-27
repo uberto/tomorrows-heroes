@@ -16,11 +16,26 @@
 
 | PLAY TIME<br>プレイ時間 | MOOD<br>雰囲気 | MAIN GOALS<br>主な目的 | START<br>開始地点 |
 |---|---|---|---|
-| About 60–90 minutes.<br>約60～90分。 | Whimsical, curious, gently mysterious.<br>楽しく、不思議で、少しだけミステリアス。 | Find the dragon; discover the lie; help the dragon.<br>ドラゴンを見つけ、うそを見破り、ドラゴンを助ける。 | Immediately after the river-crossing scene.<br>川渡りの場面の直後から始まります。 |
+| About 60–120 minutes, or two sessions.<br>約60～120分。2回に分けてもよい。 | Whimsical, curious, gently mysterious.<br>楽しく、不思議で、少しだけミステリアス。 | Find the dragon; discover the lie; help the dragon.<br>ドラゴンを見つけ、うそを見破り、ドラゴンを助ける。 | Immediately after the river-crossing scene.<br>川渡りの場面の直後から始まります。 |
 
 This booklet is for the GM. Keep the “GM only” sections secret, and read aloud only the passages marked for players. The forest encounters are optional and can happen in any order. It contains only the story: for the rules, and for advice on running the game, see the rulebook, especially section 8, “For the Game Master”.
 
 この冊子はGM用です。「GMのみ」と書かれた内容はプレイヤーに秘密にし、「読み上げ」と書かれた文章だけをプレイヤーに読んでください。森のイベントは任意で、どの順番で起きてもかまいません。この冊子には物語だけが書かれています。ルールやゲームの進め方は、ルールブック（特に8章「ゲームマスターへ」）を見てください。
+
+### How long does it take? / 時間の目安
+
+These times are only a rough guide. They depend on how many players there are and how experienced they are.
+
+時間はだいたいの目安です。プレイヤーの人数や慣れ具合によって変わります。
+
+| PART<br>場面 | TIME<br>時間 |
+|---|---|
+| Each part: the village, each forest encounter, the dragon’s nest, the antidote, the ending<br>場面ごと：村、森のイベント1つずつ、ドラゴンの巣、解毒剤作り、エンディング | 10–15 minutes<br>10～15分 |
+| **Total with two encounters**<br>**イベント2つの場合の合計** | **60–90 minutes**<br>**60～90分** |
+| **Total with all four encounters**<br>**イベント4つ全部の場合の合計** | **80–120 minutes**<br>**80～120分** |
+
+- **Short of time?** Simplify the quests: use fewer encounters, or let a good idea solve a problem without a roll.<br>**時間が足りないときは、** クエストを簡単にしましょう。イベントを減らしたり、よいアイデアが出たら判定なしで解決したりします。
+- **Two sessions?** A good place to stop is after the forest, when the adventurers first see the waterfall.<br>**2回に分けるなら、** 森の探索が終わり、滝が見えたところで区切るのがおすすめです。
 
 ## 1. The truth behind the quest / 1. 依頼の裏にある真実
 
@@ -183,11 +198,11 @@ Sparklehoof is not evil. He is simply vain and self-centred. He talks about his 
 
 ### His problem / 困っていること
 
-His favourite silver comb has fallen into the muddy edge of the pond. He refuses to get his hooves dirty. Ask the players how they will retrieve it.
+His favourite magic silver comb has fallen into the muddy edge of the pond. He refuses to get his hooves dirty. Ask the players how they will retrieve it.
 
-お気に入りの銀のくしが、池の泥の中に落ちてしまいました。ひづめを汚したくないので、自分では取りに行きません。どうやって取るか、プレイヤーに考えてもらいましょう。
+お気に入りの魔法の銀のくしが、池の泥の中に落ちてしまいました。ひづめを汚したくないので、自分では取りに行きません。どうやって取るか、プレイヤーに考えてもらいましょう。
 
-- The thief can reach it carefully; the troll can retrieve it without minding the mud; the elf can balance on a branch; the wizard can freeze a small patch.<br>盗賊が慎重に手を伸ばす、トロールが泥を気にせず取る、エルフが枝の上でバランスを取る、魔法使いが一部を凍らせるなど。
+- The thief can reach it carefully; the troll can retrieve it without minding the mud; the elf can balance on a branch; the wizard can sense where the magic comb is.<br>盗賊が慎重に手を伸ばす、トロールが泥を気にせず取る、エルフが枝の上でバランスを取る、魔法使いが魔法のくしの場所を感じ取るなど。
 
 ### Reward: Rainbow Prism / 報酬：虹色のプリズム
 
@@ -261,7 +276,7 @@ A stone memorial plaque bearing his name has fallen into the collapsed hall. If 
 
 名前が刻まれた石の記念板が、崩れた広間に落ちています。冒険者がそれを見つけ、きれいにして、元の台座に立て直せば、ローワンは自分が完全に忘れられたわけではないと思い出します。
 
-- The dwarf or troll can move rubble; the elf notices the carved edge; the thief squeezes into a narrow gap; the wizard recognises the old lettering; the knight helps raise the plaque.<br>ドワーフやトロールが瓦礫を動かす、エルフが彫刻の端を見つける、盗賊が狭い隙間に入る、魔法使いが古い文字を読む、騎士が記念板を立てるのを手伝うなど。
+- The dwarf or troll can move rubble; the elf notices the carved edge; the thief squeezes into a narrow gap; the wizard recognises the old lettering; the Hero helps raise the plaque.<br>ドワーフやトロールが瓦礫を動かす、エルフが彫刻の端を見つける、盗賊が狭い隙間に入る、魔法使いが古い文字を読む、勇者が記念板を立てるのを手伝うなど。
 
 ### Reward: Lantern of the Watch / 報酬：見張り番のランタン
 
@@ -332,14 +347,14 @@ The Spider Queen knows the first ingredient, but the party does not need to meet
 | INGREDIENT<br>材料 | PURPOSE<br>役割 | WHERE TO FIND IT<br>入手場所 |
 |---|---|---|
 | Moonbell flowers<br>月鈴花 | The active magical ingredient.<br>魔法の毒に効く主な材料。 | Beside the spring behind the waterfall.<br>滝の裏の泉のそば。 |
-| Clean spring water<br>澄んだ泉の水 | A safe base for the mixture.<br>混ぜるためのきれいな水。 | The spring outside the cave.<br>洞窟の外にある泉。 |
+| Clean spring water<br>澄んだ泉の水 | A safe base for the mixture.<br>混ぜるためのきれいな水。 | The same spring behind the waterfall.<br>同じ、滝の裏の泉。 |
 | A filter or binding material<br>こす・混ぜるためのもの | Helps remove the magical residue.<br>魔法の毒の残りを取り除く助けになる。 | Spider silk, clean cloth, or strong plant fibre.<br>クモ糸、清潔な布、丈夫な植物の繊維。 |
 
 ### Let the players invent the method / 作り方はプレイヤーに考えてもらう
 
-The wizard may remember an old recipe. The dwarf can find a stone bowl. The troll can crush the flowers. The thief can measure and mix. The elf can identify the right plant. The knight can encourage Mossback to drink. Any sensible method can work.
+The wizard may remember an old recipe. The dwarf can find a stone bowl. The troll can crush the flowers. The thief can measure and mix. The elf can identify the right plant. The Hero can encourage Mossback to drink. Any sensible method can work.
 
-魔法使いが古いレシピを思い出すかもしれません。ドワーフは石の器を見つけ、トロールは花をすりつぶし、盗賊は量を測って混ぜ、エルフは正しい植物を見分け、騎士はモスバックに飲むよう励ますかもしれません。納得できる方法なら、どんなやり方でも成功してかまいません。
+魔法使いが古いレシピを思い出すかもしれません。ドワーフは石の器を見つけ、トロールは花をすりつぶし、盗賊は量を測って混ぜ、エルフは正しい植物を見分け、勇者はモスバックに飲むよう励ますかもしれません。納得できる方法なら、どんなやり方でも成功してかまいません。
 
 Spider silk is useful but optional. If the party did not meet Webella, a clean piece of cloth, a fine plant fibre, or a suitable item from their equipment can work. The antidote must never be blocked because the group missed a sidequest.
 
@@ -347,9 +362,15 @@ Spider silk is useful but optional. If the party did not meet Webella, a clean p
 
 ### If a roll is needed / 判定が必要な場合
 
-A Knowledge or relevant special-skill roll may help. On a failure, the mixture may take longer, make a harmless puff of smoke, or need one more ingredient. Do not destroy the only Moonbell flowers or make the cure impossible.
+A Knowledge roll may help, and a fitting skill makes the outcome better. On a failure, the mixture may take longer, make a harmless puff of smoke, or need one more ingredient. Do not destroy the only Moonbell flowers or make the cure impossible.
 
 知識や関係する特技が役立つでしょう。失敗したら、完成まで時間がかかる、無害な煙が出る、材料がもう1つ必要になる、といった展開にします。月鈴花を全部だめにしたり、治療を不可能にしたりしないでください。
+
+### If the elf uses Healing Magic / エルフが「いやしの魔法」を使ったら
+
+Healing Magic is not enough for a dragon: Mossback is too big, and the poison is magical. It eases his pain, so he can lift his head and talk, but he still cannot fly. He still needs the antidote.
+
+「いやしの魔法」だけでは、ドラゴンには足りません。モスバックは大きすぎるうえ、毒には魔法がかかっています。痛みはやわらぎ、頭を上げて話せるようになりますが、まだ飛べません。やはり解毒剤が必要です。
 
 > **MOSSBACK RECOVERS / モスバックの回復**
 >
@@ -375,7 +396,7 @@ When the party returns, Chief Alder is waiting impatiently. He wants to know whe
 |---|---|
 | Tell the villagers the truth.<br>村人たちに真実を話す。 | Show the bottle, explain the honey cakes, and let the villagers question Alder.<br>小瓶を見せ、ハチミツケーキのことを説明し、村人たちに村長を問いただしてもらう。 |
 | Let Mossback appear.<br>モスバックに姿を見せてもらう。 | The dragon flies over the village peacefully. The villagers see that he is not attacking them. Alder panics.<br>ドラゴンが平和に村の上を飛びます。村人たちは襲ってこないと分かります。オルダーは動揺します。 |
-| Trick Alder into confessing.<br>村長をだまして自白させる。 | The thief bargains, the knight challenges his pride, or the wizard asks a carefully chosen question.<br>盗賊が取引を持ちかける、騎士がプライドを刺激する、魔法使いが質問をするなど。 |
+| Trick Alder into confessing.<br>村長をだまして自白させる。 | The thief bargains, the Hero challenges his pride, or the wizard asks a carefully chosen question.<br>盗賊が取引を持ちかける、勇者がプライドを刺激する、魔法使いが質問をするなど。 |
 | Confront him with evidence.<br>証拠を突きつける。 | The seal on the bottle, the witnesses, and Mossback’s story make his lie difficult to maintain.<br>小瓶の印、目撃者の話、モスバックの証言があれば、うそをつき通すのは難しくなります。 |
 
 ### Alder’s confession / オルダーの自白

@@ -28,6 +28,11 @@ def inline(text):
     return "<br>".join(parts)
 
 
+def furigana(text):
+    """Turn {漢字|かんじ} into kanji with its reading above."""
+    return re.sub(r"\{([^{}|]+)\|([^{}|]+)\}", r"<ruby>\1<rt>\2</rt></ruby>", text)
+
+
 def cells(row):
     return [c.strip() for c in row.strip().strip("|").split("|")]
 
@@ -73,21 +78,26 @@ def book(source, title, kind, running_head):
 
 def character_sheets():
     template = (ROOT / "characters/sheet.html").read_text(encoding="utf-8")
-    characters = json.loads((ROOT / "characters/characters.json").read_text(encoding="utf-8"))
-    names = [("Strength", "力"), ("Dexterity", "器用さ"), ("Stamina", "体力"), ("Knowledge", "知識"), ("Willpower", "意志の力")]
+    data = json.loads((ROOT / "characters/characters.json").read_text(encoding="utf-8"))
+    characters = data["characters"]
+    names = [("Strength", "力"), ("Dexterity", "{器用|きよう}さ"), ("Stamina", "体力"), ("Knowledge", "{知識|ちしき}"), ("Willpower", "{意志|いし}の力")]
+    square = lambda on=False: f'<span class="sq{" on" if on else ""}"></span>'
+    skill = lambda box, s: f'<div class="skill">{box}<div><b>{s[0]}</b> {s[1]}<p>{s[2]}<br>{s[3]}</p></div></div>'
     sheets = []
     for n, c in enumerate(characters, 1):
-        square = lambda on: f'<span class="sq{" on" if on else ""}"></span>'
         values = {
-            "n": n, "total": len(characters), "sum": sum(c["stats"]), "copyright": COPYRIGHT,
+            "n": n, "total": len(characters), "copyright": COPYRIGHT,
             "en": c["en"], "ja": c["ja"], "intro_en": c["intro_en"], "intro_ja": c["intro_ja"],
             "weapon_en": c["weapon"][0], "weapon_ja": c["weapon"][1],
             "weakness_en": c["weakness"][0], "weakness_ja": c["weakness"][1],
-            "stats": "".join(f"<tr><td>{en} {ja}</td><td>{''.join(square(i < level) for i in range(4))}</td></tr>"
+            "stats": "".join(f"<tr><td>{en} {ja}</td>{''.join(f'<td>{square(i < level)}</td>' for i in range(4))}</tr>"
                              for (en, ja), level in zip(names, c["stats"], strict=True)),
-            "skills": "".join(f'<p class="skill">{square(False)}<b>{en}</b> {ja}</p>' for en, ja in c["skills"]),
+            "skills": "".join(skill("", s) for s in c["skills"]),
+            "special": "".join(skill(square(), s) for s in c["special"]),
+            "items": "".join(f"<tr><td>{square()}</td><td>{en} {ja}</td><td>{weight}</td></tr>"
+                             for en, ja, weight in c["items"] + data["common_items"]),
         }
-        sheets.append(re.sub(r"\{\{(\w+)\}\}", lambda m: str(values[m[1]]), template))
+        sheets.append(furigana(re.sub(r"\{\{(\w+)\}\}", lambda m: str(values[m[1]]), template)))
     return document("Tomorrow's Heroes: Character Sheets", "@page { size: A4; margin: 0; }", "".join(sheets))
 
 

@@ -1,40 +1,34 @@
 <section class="sheet">
-<header><div><b>TOMORROW'S HEROES</b> 明日のヒーローたち</div><div class="r"><b>CHARACTER SHEET {{n}}/{{total}}</b><br>キャラクターシート {{n}}/{{total}}</div></header>
+<header><div><b>TOMORROW'S HEROES</b> 明日のヒーローたち</div><div class="r"><b>CHARACTER SHEET {{n}}/{{total}}</b> キャラクターシート</div></header>
 <h1>{{en}} <span>{{ja}}</span></h1>
 <p class="intro"><i>{{intro_en}}</i><br>{{intro_ja}}</p>
-<div class="name"><b>CHARACTER NAME</b> / キャラクター名：<u></u></div>
+<div class="name"><b>CHARACTER NAME</b> / キャラクターの名前：<u></u></div>
+<div class="bar"><div><b>WEAPON:</b> {{weapon_en}}<br><b>{武器|ぶき}：</b>{{weapon_ja}}</div><div><b>WEAKNESS:</b> {{weakness_en}}<br><b>弱点：</b>{{weakness_ja}}</div></div>
 <div class="grid">
 <div class="col">
-<div class="box"><h2>STATS <span>能力値</span><em>TOTAL: {{sum}}<br>合計：{{sum}}</em></h2>
-<table><tr class="h"><td><b>STAT</b> 能力</td><td><b>LEVEL</b> レベル</td></tr>{{stats}}</table>
-<p class="s line"><b>FILLED SQUARES = DIE: 1 = D4, 2 = D6, 3 = D8, 4 = D10</b><br>黒いマスの数＝ダイス：1 = D4、2 = D6、3 = D8、4 = D10</p></div>
-<div class="box"><h2>SPECIAL SKILLS <span>特技</span></h2>
-<p class="s"><i>Each skill can be used once per scenario:</i> 各特技はシナリオ中1回</p>{{skills}}</div>
+<div class="box"><h2>STATS <span>{能力値|のうりょくち}</span></h2>
+<table class="stats"><tr class="h"><td></td><td>D4</td><td>D6</td><td>D8</td><td>D10</td></tr>{{stats}}</table>
+<table class="key"><tr><td><b>1–3</b></td><td><b>4–5</b></td><td><b>6+</b></td></tr>
+<tr><td>Failure<br>失敗</td><td>Partial success<br>部分成功</td><td>Full success<br>成功</td></tr></table></div>
+<div class="box"><h2>SKILLS <span>{特技|とくぎ}</span></h2>
+<p class="s"><i>You have all of these, all the time.</i> 全部、いつでも使える。</p>{{skills}}</div>
+<div class="box items"><h2>ITEMS CARRIED <span>持ち物</span></h2>
+<p class="s"><i>Tick items at any time, up to a total weight of 4. You can swap them only at a shop.</i><br>いつでも選べる。重さは合計4まで。{交換|こうかん}はお店でだけ。</p>
+<table><tr class="h"><td></td><td></td><td>WEIGHT 重さ</td></tr>{{items}}</table>
+<p class="s"><i>Bought at a shop:</i> お店で買った物</p><hr><hr></div>
 </div>
-<div class="box draw"><h2>DRAW YOUR CHARACTER (OPTIONAL)<br><span>キャラクターを描こう（自由）</span></h2>
-<p class="s"><i>What do they look like?</i><span>どんな姿をしている？</span></p></div>
+<div class="col">
+<div class="box draw"><h2>DRAW YOUR CHARACTER <span>キャラクターをかこう</span></h2></div>
+<div class="box"><h2>SPECIAL SKILL <span>特別な力</span></h2>
+<p class="s"><i>Choose only one, at any time. Then use it as often as you like.</i><br>いつでも一つだけ選べる。選んだら、何度でも使える。</p>{{special}}</div>
+<div class="box rewards"><h2>REWARDS <span>ごほうび</span></h2>
+<p class="s"><i>From your adventures. They have no weight.</i> {冒険|ぼうけん}でもらった物。重さは数えない。</p><hr><hr></div>
+<div class="box"><h2>STRESS <span>ストレス</span></h2>
+<div class="stress"><i></i><i></i><i></i><i></i><i></i></div>
+<p class="s"><b>Stress throw:</b> after a bad roll, you can make the result one step better. Then roll a D6:<br><b>ストレス{判定|はんてい}：</b>結果が悪いとき、1{段階|だんかい}よくできる。そのあとD6をふる。</p>
+<table class="key"><tr><td><b>1–2</b></td><td><b>3–4</b></td><td><b>5–6</b></td></tr><tr><td>+2 stress</td><td>+1 stress</td><td>0</td></tr></table>
+<p class="s"><b>Burnout:</b> above 5 stress, you skip some turns and your friends must protect you.<br><b>{燃|も}えつき：</b>ストレスが5をこえたら、何回か休み。仲間に守ってもらおう。</p></div>
 </div>
-<div class="bar"><div><b>WEAPON:</b> {{weapon_en}}<br><b>武器：</b> {{weapon_ja}}</div><div><b>WEAKNESS:</b> {{weakness_en}}<br><b>弱点：</b> {{weakness_ja}}</div></div>
-<div class="grid low">
-<div class="box"><h2>ITEMS CARRIED <span>持ち物</span></h2>
-<p class="s"><i>Write down the things you bring with you.</i><br>持っていくものを書こう。</p><hr><hr><hr><hr></div>
-<div class="box"><h2>STRESS &amp; NOTES <span>ストレス・メモ</span></h2>
-<p class="m"><b>Stress (5 boxes)</b> ストレス（5マス）</p><div class="stress"><i></i><i></i><i></i><i></i><i></i></div>
-<p class="s">Improve a result, or pay for an outlandish flashback. Above 5: Burnout!<br>結果を良くする・とっぴなフラッシュバック。5を超えたら「燃え尽き」！</p>
-<p class="m"><b>NOTES / FLASHBACK IDEAS</b> メモ・フラッシュバックのアイデア</p><hr><hr></div>
 </div>
-<div class="box rules"><h2>QUICK RULES <span>ルール早見表</span></h2>
-<div class="two">
-<div><h3>ACTION ROLLS 行動判定</h3>
-<p>No roll for the basic things you are naturally good at.<br>もともと得意な基本の行動には、ダイスはいらない。</p>
-<p>Otherwise, choose the relevant stat and roll its die: 1 = D4, 2 = D6, 3 = D8, 4 = D10.<br>それ以外は、使う能力値を選んで、そのダイスを振ろう：1 = D4、2 = D6、3 = D8、4 = D10。</p>
-<p>A relevant special skill improves the die by one step. Each skill works once per scenario; mark it when used. The die can never go above D10.<br>関係する特技を使うとダイスが1段階上がる。各特技はシナリオ中1回だけ。使ったらチェック。ダイスはD10より大きくならない。</p></div>
-<div><h3>OUTCOMES &amp; LUCK 結果と運</h3>
-<p><b>6 or more: full success. 4–5: partial success. 1–3: failure.</b><br><b>6以上：成功。4〜5：部分成功。1〜3：失敗。</b></p>
-<p>The GM decides what actually happens, considering what is possible.<br>実際に何が起きるかは、何が可能かを考えてGMが決める。</p>
-<p>For pure chance, roll D20. The GM sets the chance. Natural 1 = extraordinary bad luck; natural 20 = extraordinary good luck.<br>運だけで決まることはD20を振る。確率はGMが決める。1はとても悪い運、20はとてもよい運。</p></div>
-</div>
-<p class="line"><b>STRESS:</b> You can always improve a bad result by one step (failure → partial, or partial → full), once per roll. Then roll a D6: 1–2 = +2 stress, 3–4 = +1, 5–6 = 0. Above 5 = Burnout: you skip some turns (the GM decides) and your friends must protect you. Rest, potions, etc. lower stress.<br><b>ストレス：</b> 悪い結果は、いつでも1段階上げられる（失敗→部分成功、部分成功→成功）。1回の判定につき1回だけ。そのあとD6を振る：1〜2で+2、3〜4で+1、5〜6で0。5を超えたら「燃え尽き」：何回か番を休み（GMが決める）、仲間に守ってもらう。休息や薬などでストレスは減る。</p>
-<p class="line"><b>FLASHBACK:</b> Describe something you prepared earlier. Natural: free, no die. A stretch: 1 stress. Outlandish: 2. The GM decides.<br><b>フラッシュバック：</b> 前もって準備していたことを説明しよう。自然な準備：0、ダイスなし。少し無理がある：1。とっぴ：2。GMが決める。</p></div>
 <footer>{{copyright}}</footer>
 </section>
