@@ -30,6 +30,9 @@ What to expect:
 | [Character sheets](characters/character_sheets_en_ja.pdf) | One page per player | 6, A4 |
 | [Adventure 1: The Dragon Nest and the Whispering Wood](scenarios/01-dragon-nest-and-the-whispering-wood/gm_booklet_en_ja.pdf) | **Game Master only: spoilers!** | 12, A4 |
 
+[Adventure 1 player cards / 冒険1のプレイヤー用カード](scenarios/01-dragon-nest-and-the-whispering-wood/player_cards.md) — The GM can show one bilingual card at a time or print the nine-page set.
+GMは日英併記のカードを1枚ずつ見せたり、9枚まとめて印刷したりできます。
+
 You also need pencils and dice: D4, D6, D8, D10 and D20.
 
 ## How to play, in short
