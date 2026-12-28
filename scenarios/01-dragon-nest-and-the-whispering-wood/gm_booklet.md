@@ -18,9 +18,9 @@
 |---|---|---|---|
 | About 2 hours, or two sessions.<br>約2時間。2回に分けてもよい。 | Whimsical, curious, gently mysterious.<br>楽しく、不思議で、少しだけミステリアス。 | Find the dragon; discover the lie; help the dragon.<br>ドラゴンを見つけ、うそを見破り、ドラゴンを助ける。 | Immediately after the river-crossing scene.<br>川渡りの場面の直後から始まります。 |
 
-This booklet is for the GM. Keep the “GM only” sections secret, and read aloud only the passages marked for players. The forest encounters are optional and can happen in any order. It contains only the story: for the rules, and for advice on running the game, see the rulebook, especially section 8, “For the Game Master”.
+This booklet is for the GM. Keep the “GM only” sections secret, and read aloud only the passages marked for players. The forest encounters are optional and can happen in any order. It contains only the story: for the rules, and for advice on running the game, see the rulebook, especially section 8, “For the Game Master”. “SHOW CARD” means that there is a picture card for that scene or character, in player_cards_en_ja.pdf: show it while you read.
 
-この冊子はGM用です。「GMのみ」と書かれた内容はプレイヤーに秘密にし、「読み上げ」と書かれた文章だけをプレイヤーに読んでください。森のイベントは任意で、どの順番で起きてもかまいません。この冊子には物語だけが書かれています。ルールやゲームの進め方は、ルールブック（特に8章「ゲームマスターへ」）を見てください。
+この冊子はGM用です。「GMのみ」と書かれた内容はプレイヤーに秘密にし、「読み上げ」と書かれた文章だけをプレイヤーに読んでください。森のイベントは任意で、どの順番で起きてもかまいません。この冊子には物語だけが書かれています。ルールやゲームの進め方は、ルールブック（特に8章「ゲームマスターへ」）を見てください。「カードを見せる」とあれば、その場面や人物の絵のカードがあります（player_cards_en_ja.pdf）。読みながら見せましょう。
 
 ### How long does it take? / 時間の目安
 
@@ -106,7 +106,7 @@ The adventure begins just after the company has crossed the river. A path leads 
 
 冒険は、一行が川を渡った直後から始まります。道は畑を抜け、木造の家や庭、小さな鐘楼のある村へ続いています。村人たちは心配していますが、日常の暮らしは続いています。
 
-> **ARRIVAL / 到着**
+> **ARRIVAL / 到着** · **SHOW CARD 1 / カード1を見せる**
 >
 > At last, you reach Greenbell, a small village at the edge of a vast forest. The villagers look at you with curiosity. A well-dressed man hurries over and welcomes you with a wide smile. “I am Chief Alder. We have been waiting for brave adventurers like you!”
 >
@@ -114,7 +114,7 @@ The adventure begins just after the company has crossed the river. A path leads 
 
 ### Chief Alder’s offer / オルダー村長の依頼
 
-> **CHIEF’S SPEECH / 村長の話**
+> **CHIEF’S SPEECH / 村長の話** · **SHOW CARD 2 / カード2を見せる**
 >
 > “A terrible dragon has been terrorising our peaceful village. It hides somewhere in the Whispering Wood and guards a great treasure. We are simple villagers and cannot fight such a monster ourselves. Find the dragon’s nest, and we will join you with our strongest villagers. Together we will defeat it and share the treasure. What do you say? Are you brave enough?”
 >
@@ -136,6 +136,8 @@ Alder is charming but controlling. He wants the party to hurry to the forest and
 
 ## 4. The Whispering Wood / 4. ささやきの森
 
+**SHOW CARD 3 / カード3を見せる**
+
 The forest is mysterious, beautiful, and a little strange - not truly frightening. Use glowing mushrooms, whispering leaves, odd bird calls, old paths, and unusual tracks. The party can explore freely. Place the encounters wherever they fit; there is no required order. A good order is goblins, unicorn, Spider Queen: the goblins give a map, the unicorn can read it, and Webella gives the antidote.
 
 森は不思議で美しく、少し変わっています。本当に恐ろしい場所ではありません。光るキノコ、ささやく葉、不思議な鳥の声、古い小道、見慣れない足跡などを描写しましょう。プレイヤーは自由に探索できます。イベントは都合のよい場所に配置し、決まった順番にする必要はありません。おすすめはゴブリン、ユニコーン、クモの女王の順です。ゴブリンが地図をくれ、ユニコーンが地図を読み、ウェベラが解毒剤をくれます。
@@ -150,7 +152,7 @@ Explore five optional locations in any order: the goblins’ camp, a flower mead
 
 #### FIRST IMPRESSION / 第一印象
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 4 / カード4を見せる**
 >
 > Three scruffy goblins leap from behind some bushes. “STOP! Nobody passes through the territory of the TERRIBLE GOBLIN GANG! We are the most dangerous goblins in the whole forest! Give us your gold! And your sandwiches!”
 >
@@ -190,7 +192,7 @@ For new players, let the goblins say plainly: “The chief took honey cakes to t
 
 ## 5. Encounter B: The Unicorn / 5. イベントB：虹色のユニコーン
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 5 / カード5を見せる**
 >
 > In a sunny meadow, a beautiful white unicorn with a rainbow mane is admiring his reflection in a pond. “Ah! At last, someone who can appreciate beauty. I am Lord Sparklehoof, the most magnificent creature in this forest.”
 >
@@ -236,7 +238,7 @@ If the group needs a stronger hint, Sparklehoof says: “The chief brought the c
 
 ## 6. Encounter C: The Spider Queen / 6. イベントC：クモの女王
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 6 / カード6を見せる**
 >
 > A huge web stretches between ancient trees. A large spider with a silver crown lowers herself from the branches. “Good afternoon. I am Queen Webella, ruler of the spiders of this forest. Please mind the silk.”
 >
@@ -280,7 +282,7 @@ An extra scene for groups with more time. The adventure works without it.
 
 時間に余裕があるときの追加の場面です。なくても冒険は進みます。
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 7 / カード7を見せる**
 >
 > Among the trees stand the ruins of an old stone castle. A cold breeze moves through the empty hall. A transparent knight sits on a broken step, staring at the floor. “Oh. Visitors. I suppose you are here to see the ruins. There is not much left to see.”
 >
@@ -326,7 +328,7 @@ When Rowan is thanked or remembered, his sadness lifts. He does not vanish; he s
 
 ## 8. The waterfall and the dragon’s nest / 8. 滝とドラゴンの巣
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 8 / カード8を見せる**
 >
 > The stream grows louder as you follow it. Ahead, a tall waterfall hides part of the cliff. Behind the falling water you can see a dark opening. Large claw marks and a few green scales lie on the rocks.
 >
@@ -340,7 +342,7 @@ There is no single entrance or required solution. Characters can climb wet rocks
 
 ### Inside the nest / 巣の中
 
-> **MOSSBACK SPEAKS / モスバックの言葉**
+> **MOSSBACK SPEAKS / モスバックの言葉** · **SHOW CARD 9 / カード9を見せる**
 >
 > Inside the cave is a large collection of colourful objects. On top of it lies an enormous green dragon. His wings droop, and he looks exhausted. When he sees you, he raises his head nervously. “Please don’t hurt me! I have not stolen anything. I only collect things that people give me or leave behind.”
 >
