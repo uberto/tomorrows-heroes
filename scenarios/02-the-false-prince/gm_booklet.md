@@ -32,14 +32,13 @@ This booklet is for the GM. Read aloud only the marked passages. It stands alone
 |---|---|---|
 | 1. The cell<br>牢屋 | Trick the guard and find the secret passage.<br>見張りをだまし、秘密の通路を見つける。 | A way down<br>下への道 |
 | 2. The skeleton guard<br>骸骨の番兵 | Find someone to take his place, or fight him.<br>代わりの番兵を見つける。または戦う。 | A hundred keys, or a sword and a helmet<br>100本のかぎ、または剣と兜 |
-| 3. The armour hall<br>鎧の広間 | Switch off a room full of walking armour.<br>部屋いっぱいの歩く鎧を止める。 | The way down to the lake<br>湖へ下りる道 |
-| 4. The black lake<br>黒い湖 | Free Tiny from the chain.<br>タイニーを鎖から助ける。 | A ride, and a golden ring<br>湖を渡る手段と、金の輪 |
-| 5. The deepest cell<br>一番深い牢屋 | Meet the real prince.<br>本物の王子に会う。 | The truth about the crown, and their weapons<br>冠の秘密と、自分たちの武器 |
-| 6. The throne room<br>玉座の間 | Unmask the wizard and defeat him.<br>魔法使いの正体をあばき、倒す。 | Freedom<br>自由 |
+| 3. The old dungeon<br>古い地下迷宮 | Explore, open doors, look out for traps.<br>探検し、扉を開け、わなに気をつける。 | Funny finds, and the big door<br>おかしな発見と、大きな扉 |
+| 4. The armour hall<br>鎧の広間 | One of them slips past the armour and frees the prisoner.<br>一人が鎧の間を通り抜け、囚人を助ける。 | The real prince, the crown and their weapons<br>本物の王子、冠、自分たちの武器 |
+| 5. The throne room<br>玉座の間 | Unmask the wizard and defeat him.<br>魔法使いの正体をあばき、倒す。 | Freedom<br>自由 |
 
-Each part takes about 20 minutes, depending on the players. The mouse library (section 9) is an optional extra. For two sessions, stop after the armour hall.
+Each part takes about 20 minutes, depending on the players. The mouse library (section 9) is an optional extra. For two sessions, stop just before the armour hall.
 
-どの場面も約20分ですが、プレイヤーによって変わります。ネズミの図書館（9章）は追加の場面です。2回に分けるなら、鎧の広間のあとで区切りましょう。
+どの場面も約20分ですが、プレイヤーによって変わります。ネズミの図書館（9章）は追加の場面です。2回に分けるなら、鎧の広間の前で区切りましょう。
 
 ## 1. The truth / 1. 本当の話
 
@@ -47,9 +46,9 @@ Each part takes about 20 minutes, depending on the players. The mouse library (s
 
 > **THE REAL STORY / 本当の物語**
 >
-> The wizard Malvane wants to be king. One week ago he locked up Prince Leo in the deepest cell and took his face with magic. A few days later old King Assad died. Malvane probably killed him, but nobody suspects it. Now the false prince will be crowned at sunrise. But the royal crown is magic too: it jumps off the head of any impostor. So Malvane needed to lose it, and somebody to blame. He showed it to the adventurers, but never put it on. Then he threw it into the black lake and had them arrested. He will use a new, ordinary crown.
+> The wizard Malvane wants to be king. One week ago he locked up Prince Leo in the deepest cell and took his face with magic. A few days later old King Assad died. Malvane probably killed him, but nobody suspects it. Now the false prince will be crowned at sunrise. But the royal crown is magic too: it jumps off the head of any impostor. So Malvane needed to lose it, and somebody to blame. He showed it to the adventurers, but never put it on. Then he had them arrested, and hid the crown deep in the dungeon, on the helmet of a suit of armour. There its magic makes all the armour guard the real prince’s cell. He will be crowned with a new, ordinary crown.
 >
-> 魔法使いマルベインは、王になりたいと思っています。1週間前、レオ王子を一番深い牢屋に閉じこめ、魔法で王子の顔をぬすみました。その数日後、年老いたアサド王が亡くなりました。おそらくマルベインが殺したのですが、誰も気づいていません。日の出には、にせものの王子の戴冠式があります。ところが、王家の冠にも魔法の力があり、にせものがかぶると頭から飛びのいてしまいます。そこで、冠をなくして、誰かに罪をきせることにしました。冒険者たちに冠を見せ（自分では決してかぶりません）、そのあと黒い湖に投げすて、冒険者たちをつかまえさせたのです。戴冠式では、魔法のない新しい冠を使うつもりです。
+> 魔法使いマルベインは、王になりたいと思っています。1週間前、レオ王子を一番深い牢屋に閉じこめ、魔法で王子の顔をぬすみました。その数日後、年老いたアサド王が亡くなりました。おそらくマルベインが殺したのですが、誰も気づいていません。日の出には、にせものの王子の戴冠式があります。ところが、王家の冠にも魔法の力があり、にせものがかぶると頭から飛びのいてしまいます。そこで、冠をなくして、誰かに罪をきせることにしました。冒険者たちに冠を見せ（自分では決してかぶりません）、そのあと冒険者たちをつかまえさせ、冠は地下の奥にある鎧の兜の上に隠しました。冠の魔法で、たくさんの鎧が本物の王子の牢屋を守っています。戴冠式では、魔法のない新しい冠を使うつもりです。
 
 ### Who is who / 登場人物
 
@@ -62,8 +61,8 @@ Each part takes about 20 minutes, depending on the players. The mouse library (s
 
 | FACT / 事実 | POSSIBLE SOURCES / 手がかりの場所 |
 |---|---|
-| The prince upstairs is false.<br>上にいる王子はにせものだ。 | His shadow; Clatterby; Tiny; Madam Pip; Leo himself.<br>王子の影、クラタビー、タイニー、ピップ夫人、レオ本人。 |
-| The real prince is in the deepest cell.<br>本物の王子は一番深い牢屋にいる。 | Clatterby; Tiny; the singing across the lake.<br>クラタビー、タイニー、湖の向こうから聞こえる歌。 |
+| The prince upstairs is false.<br>上にいる王子はにせものだ。 | His shadow; Clatterby; Leo himself.<br>王子の影、クラタビー、レオ本人。 |
+| The real prince is in the deepest cell.<br>本物の王子は一番深い牢屋にいる。 | Clatterby; the bad singing in the dungeon.<br>クラタビー、地下に聞こえる下手な歌。 |
 | The crown shows who is false.<br>冠はにせものを見破る。 | Leo; Madam Pip’s book; the crown itself.<br>レオ、ピップ夫人の本、冠そのもの。 |
 
 If the party misses a clue, let the next character say it plainly. A failed roll never hides a clue.
@@ -88,14 +87,14 @@ The adventurers have no weapons and no items, and nobody ticks anything on the s
 
 ### Fighting / 戦い
 
-There are two fights in this adventure, and a third if the party fights the skeleton guard. They use the fighting rules in the rulebook (section 9). Here is all you need:
+There is one big fight in this adventure, at the end, and another if the party fights the skeleton guard. They use the fighting rules in the rulebook (section 9). Here is all you need:
 
-この冒険には、戦いが2つあります。骸骨の番兵と戦うなら3つです。ルールブックの「戦い」のルール（9章）を使います。必要なことは、これだけです。
+この冒険の大きな戦いは、最後の1つです。骸骨の番兵と戦うなら2つになります。ルールブックの「戦い」のルール（9章）を使います。必要なことは、これだけです。
 
 - **6 or more:** it works. Fill 2 slices of a big enemy’s circle.<br>**6以上：** うまくいく。大きな敵の円を2切れぬる。
 - **4–5:** it works, but the enemy does something too. Fill 1 slice.<br>**4〜5：** うまくいくが、敵にも何かされる。1切れぬる。
 - **1–3:** it does not work, and the enemy does something. Choose from its list.<br>**1〜3：** うまくいかず、敵に何かされる。敵のリストから選ぶ。
-- **The players are losing?** Send help: Clatterby (if they are friends), the mice, or Tiny’s long neck through a window.<br>**負けそうなときは、** 助けを送りましょう。クラタビー（友だちになった場合）、ネズミたち、窓から首を出すタイニーなど。
+- **The players are losing?** Send help: Clatterby (if they are friends), the mice, or the walking armour, which has finally climbed the stairs.<br>**負けそうなときは、** 助けを送りましょう。クラタビー（友だちになった場合）、ネズミたち、やっと階段を上ってきた鎧など。
 
 ## 3. The cell / 3. 牢屋
 
@@ -141,7 +140,7 @@ It takes teamwork. Tell each player only what their own character notices:
 
 チームワークが必要です。それぞれのキャラクターが気づいたことだけを、そのプレイヤーに伝えましょう。
 
-- **Elf:** smells mushrooms and lake water. The smell comes from a thin crack in the back wall.<br>**エルフ：** キノコと湖の水のにおいに気づく。奥の壁の細い割れ目からにおってくる。
+- **Elf:** smells mushrooms and cold, old air. The smell comes from a thin crack in the back wall.<br>**エルフ：** キノコと、古くて冷たい空気のにおいに気づく。奥の壁の細い割れ目からにおってくる。
 - **Dwarf:** feels a weakness in the stones around the crack. One of them is loose.<br>**ドワーフ：** 割れ目のまわりの石をさわると、弱い所がわかる。1つだけゆるんでいる。
 - **Thief:** distracts the guard, because moving the stone is very noisy. The Hero can help with a loud, boring story.<br>**盗賊：** 石を動かすと大きな音がするので、見張りの気をそらす。勇者も、長くてたいくつな話を大声でして手伝える。
 - **Troll:** pulls out the stone, and there is the secret passage!<br>**トロール：** 石を引きぬくと、秘密の通路が現れる！
@@ -201,137 +200,119 @@ The troll or the Hero can beat him, even without a weapon. He is a tough enemy: 
 
 **見つかる物：** 古い上着（1）、たいまつ（1）、ほうき（1）、チェスのこま（0）、テーブルの下に隠された硬貨3枚（0）、モスバックという緑のドラゴンからの絵はがき（0）。
 
-## 5. The armour hall / 5. 鎧の広間
+## 5. The old dungeon / 5. 古い地下迷宮
 
 > **READ ALOUD / 読み上げ** · **SHOW CARD 4 / カード4を見せる**
 >
-> A long hall, with twenty empty suits of armour along the walls. At the far end, steps lead down into the dark. You take one step. A purple light glows inside a helmet. Then in another. Then in all of them! Clank. Clank. CLANK. The whole room is walking, and there is nobody inside.
+> Behind the guard’s door, the old dungeon begins: dark corridors, strange corners, and doors everywhere. Something drips. Something squeaks. And somewhere far away, somebody is singing, very badly.
 >
-> **“IN-TRU-DERS,” say twenty empty helmets. They stand between you and the steps. What do you do?**
+> **Nobody has walked here for a long time. Which way do you go?**
 >
-> 長い広間の壁ぞいに、からっぽの鎧が20体並んでいます。奥には、暗闇へ下りる階段が見えます。一歩ふみ出すと、兜の中に紫色の光がともります。となりの兜にも。そして、全部の兜に！ ガシャン。ガシャン。ガシャン！ 部屋中の鎧が歩きだしました。中には誰もいません。
+> 番兵の扉の向こうは、古い地下迷宮です。暗い通路、あやしい曲がり角、そしてたくさんの扉。何かがポタポタと落ちています。何かがチューチュー鳴いています。そして、どこか遠くで、誰かがとても下手な歌を歌っています。
 >
-> **「シン・ニュウ・シャ」と、20個のからっぽの兜が言います。鎧は、階段の前に立ちふさがっています。どうしますか？**
+> **もう長い間、誰も歩いていない場所です。どちらへ行きますか？**
 
-This fight should be fast, noisy and a little silly. There are far too many suits to beat one by one, and each one that falls puts itself together again. **The only way to win is to switch them all off.** The adventurers have no weapons, except perhaps Clatterby’s sword, so they need tricks, and the things they have found.
+Now the party explores map 1, in gm_maps_en_ja.pdf. Draw the map as they go: only the corridor or the room that they can see. They choose where to go and which doors to open, until they find the big door of the armour hall.
 
-この戦いは、速く、にぎやかに、少しおかしく進めましょう。鎧は多すぎて、1体ずつ倒すことはできません。倒しても、すぐ元にもどります。**勝つには、全部をいっぺんに止めるしかありません。** 冒険者には武器がない（あってもクラタビーの剣だけな）ので、工夫と、見つけた物で戦います。
+ここからは、地図1（gm_maps_en_ja.pdf）を探検します。進むのに合わせて、見えている通路や部屋だけをかいていきましょう。どちらへ行くか、どの扉を開けるかは、プレイヤーが決めます。鎧の広間の大きな扉を見つけるまで続けます。
 
-### The purple crystal / 紫の水晶
+- **Lost?** The singing gets louder near the big door.<br>**迷ったら：** 大きな扉に近づくと、歌声が大きくなります。
+- **Behind the doors** there are silly things that do not matter much. The list is under the map. Invent more!<br>**扉の向こうには、** あまり役に立たない、おかしな物があります。地図の下にリストがあります。もっと考えてもかまいません！
+- **Locked doors:** you decide. Clatterby’s keys open all of them. Without keys, they need a good idea.<br>**かぎのかかった扉：** どれにするかはGMが決めます。クラタビーのかぎなら全部開きます。なければ、よいアイデアが必要です。
 
-One tall suit at the far end never moves. Inside its helmet is a big purple crystal: Malvane’s magic, which moves all the others. Do not tell the players. Let them find out:
+### Traps / わな
 
-奥にある背の高い鎧だけは、まったく動きません。その兜の中に、大きな紫の水晶があります。マルベインの魔法で、ほかの鎧を全部動かしているのです。すぐに教えないで、プレイヤーに見つけてもらいましょう。
+Only **the wizard, the elf and the thief** can find a trap, and only if the player says that they are looking for traps. Then read the clue on the map page: no roll. If nobody is looking, say nothing, and the trap works.
 
-- **Everybody** sees a flash at the far end each time a suit gets up again.<br>**全員：** 鎧が起き上がるたびに、奥で何かが光る。
-- **The wizard** feels that all the magic comes from one place. **The elf** sees the one suit that stands still.<br>**魔法使い**は、魔法が全部1つの場所から来ていると感じる。**エルフ**は、1体だけ動かない鎧に気づく。
+わなを見つけられるのは、**魔法使い、エルフ、盗賊**だけです。それも、プレイヤーが「わなを探す」と言ったときだけです。そのときは、地図のページの手がかりを読みます。判定はいりません。誰も探していなければ、何も言いません。わなが動きます。
 
-To switch the armour off, they need two successes: one to **get past the suits**, and one to **stop the crystal**. They can pull it out, break it, or cover it with a bucket or a blanket. Then all the suits fall down at once. CRASH!
+Traps can hurt. The first character rolls Dexterity:
 
-鎧を止めるには、成功が2回必要です。1回は**鎧の間を通り抜ける**ため、もう1回は**水晶を止める**ためです。引きぬいても、こわしても、バケツや毛布をかぶせてもかまいません。すると、鎧は全部いっぺんにくずれ落ちます。ガッシャーン！
+わなでけがをすることもあります。先頭のキャラクターが、器用さで判定します。
 
-| WALKING ARMOUR / 歩く鎧 | |
-|---|---|
-| **One suit**<br>**1体の鎧** | One success knocks it down, but it gets up again on the next turn. It is very bad at turning round.<br>1回の成功で倒れるが、次の番には起き上がる。後ろを向くのがとても苦手。 |
-| **What they can do**<br>**敵がすること** | They push you over. / One sits on you: lose a turn. / They put a helmet on your head, back to front. / They clang so loudly that you take 1 stress.<br>つき飛ばされる。／上にすわられて1回休み。／兜を後ろ前にかぶせられる。／ものすごい音で、ストレスが1増える。 |
+- **6 or more:** they jump away. **4–5:** they get away, but they drop something. **1–3:** they are hurt. Write it in the Damage box.<br>**6以上：** よける。**4〜5：** よけるが、何かを落とす。**1〜3：** けがをする。シートの「けが」の欄に書く。
+- **Nobody dies.** After a second hurt, the character must rest until a friend helps. If the party is having a hard time, leave the other traps out.<br>**誰も死にません。** 2つ目のけがをしたら、仲間が助けてくれるまで休みます。大変そうなら、残りのわなは省きましょう。
 
-### Possible ideas / 考えられる方法
+**Things to find:** an old bell rope (2), a torch (1), a wooden spoon (0), one odd sock (0), a three-legged chair (2), an iron helmet (1), a dead mouse (0), a silver coin (0).
 
-- Push one so that they all fall like dominoes, and run before they get up; hold them back with a chain while the thief climbs along the wall; put on a helmet and walk with them; slide under their legs; throw a stone at the crystal.<br>1体を押してドミノのように倒し、起き上がる前に走る。鎖で押さえている間に、盗賊が壁を伝って行く。兜をかぶって、いっしょに歩く。足の間をすべって通る。水晶に石を投げる。
+**見つかる物：** 古い鐘のロープ（2）、たいまつ（1）、木のスプーン（0）、片方だけのくつ下（0）、3本足の椅子（2）、鉄の兜（1）、死んだネズミ（0）、銀貨（0）。
 
-### Reward: the way down / 報酬：下への道
-
-The steps to the black lake are free. The crystal goes dark. Remind the players of it in the final fight: Malvane’s staff has a purple stone, too. If the players look for their weapons, they are not here: there is only an empty weapon rack, with a note. “All weapons moved to the armoury. Locked! By order of Prince Leo.”
-
-黒い湖へ下りる階段が通れるようになります。水晶の光は消えます。最後の戦いで、思い出させてあげましょう。マルベインの杖にも、紫の石があります。武器を探しても、ここにはありません。からっぽの武器かけに、紙がはってあるだけです。「武器はすべて武器庫へ移した。かぎをかけた！ レオ王子の命令」
-
-**Things to find:** an iron glove (1), a rusty chain (2), a tin of oil (1), a torch (1), a few silver coins hidden in an iron boot (0).
-
-**見つかる物：** 鉄の手袋（1）、さびた鎖（2）、油の缶（1）、たいまつ（1）、鉄の靴の中に隠された銀貨（0）。
-
-## 6. The black lake / 6. 黒い湖
+## 6. The armour hall / 6. 鎧の広間
 
 > **READ ALOUD / 読み上げ** · **SHOW CARD 5 / カード5を見せる**
 >
-> The steps end at a black lake under the ground. Something enormous rises from the water: a long neck, two huge eyes. Then it tries to hide behind a very small rock. “P-please do not shout,” it whispers. “I am Tiny.”
+> A long hall, with twenty empty suits of armour along the walls. A golden light glows inside a helmet. Then in another. Then in all of them! Clank. Clank. CLANK. They turn their heads, and there is nobody inside. At the far end stands their captain, taller than all the others, with a golden crown on its helmet. Behind it there is a small iron door.
 >
-> **“A man with a purple light put this chain on me. It hurts. Can you take it off?”**
+> **“NO-BO-DY PASS-ES,” say twenty empty helmets. Behind the little door, somebody is singing. What do you do?**
 >
-> 階段の先は、地下に広がる黒い湖でした。水の中から、とてつもなく大きなものが現れます。長い首に、大きな目が二つ。ところが、とても小さな岩の後ろに隠れようとしています。「お、大きな声を出さないで……」と、ささやき声が聞こえます。「ぼく、タイニー。」
+> 長い広間の壁ぞいに、からっぽの鎧が20体並んでいます。兜の中に金色の光がともります。となりの兜にも。そして、全部の兜に！ ガシャン。ガシャン。ガシャン！ 鎧がこちらを向きました。中には誰もいません。一番奥に、ひときわ背の高い隊長の鎧が立っています。兜の上には金の冠。その後ろに、小さな鉄の扉があります。
 >
-> **「紫色の光を持った男の人に、この鎖をつけられたんだ。痛いよ。はずしてくれる？」**
+> **「ダ・レ・モ・ト・オ・サ・ナ・イ」と、20個のからっぽの兜が言います。小さな扉の向こうから、誰かの歌が聞こえます。どうしますか？**
 
-Tiny is as big as a house and afraid of almost everything: loud noises, ducks, the dark. Tiny is kind and wants friends.
+**Nobody can beat the armour.** The suits that fall get up again at once. But they only look and listen: a character can pass if they do not notice. There is only time for **one** character, and one is enough.
 
-タイニーは家のように大きいのに、大きな音も、アヒルも、暗闇も、何でもこわがります。優しくて、友だちをほしがっています。
+**鎧は、誰にも倒せません。** 倒れても、すぐに起き上がります。でも、鎧は見たり聞いたりしているだけです。気づかれなければ、通り抜けられます。通れるのは**一人だけ**。でも、一人で十分です。
 
-### The right key / 正しいかぎ
+- **Thief:** invisible, or sneaking from shadow to shadow. The armour can still hear!<br>**盗賊：** 透明になるか、影から影へしのび足で行く。でも、音は聞こえてしまう！
+- **Elf:** throws a rope over the high beams and walks above their heads.<br>**エルフ：** 高いはりにロープをかけて、鎧の頭の上を歩く。
+- **Wizard:** freezes them with Ice Magic, but only for a few seconds. Run!<br>**魔法使い：** 「氷の魔法」でこおらせる。でも、数秒だけ。走れ！
+- **The others** make a noise at the door, so that the armour looks the other way. If nobody can sneak, one of them can put on an iron helmet and march like a suit of armour.<br>**ほかの仲間**は、扉の所で音を立てて、鎧の気を引く。しのびこめる人がいなければ、鉄の兜をかぶって、鎧のふりをして行進してもよい。
 
-There are a hundred keys and one lock. A small wave is scratched on the lock, and one key has the same wave. A light, sharp eyes or patience will find it. Breaking the chain works too, but first somebody must keep Tiny calm.
+Roll as usual, with a D12 for a special skill. **6 or more:** they are past. **4–5:** they are past, but one suit turns its head: a friend must distract it. **1–3:** the armour carries them back to the door, and they take 1 stress. Then somebody tries another way.
 
-かぎは100本、錠は1つ。錠には小さな波の模様があり、同じ模様のかぎが1本だけあります。明かりや、よい目や、根気があれば見つかります。鎖をこわしてもかまいませんが、その間、誰かがタイニーを落ち着かせなければなりません。
-
-- If they have no keys: the lock is rusty, and Tiny can hold it still.<br>かぎを持っていない場合：錠はさびています。タイニーが動かないように押さえてくれます。
-
-### Reward: a ride and a golden ring / 報酬：湖を渡る手段と金の輪
-
-Tiny carries everybody across the lake. As a thank-you, Tiny also gives them the pretty golden ring from its tail. “The purple man threw it in my lake. It has funny little points.” It is the royal crown! Do not say so: let the players work it out, or let Leo tell them.
-
-タイニーは、みんなを背中に乗せて湖を渡ってくれます。お礼に、しっぽにはめていたきれいな金の輪もくれます。「紫の人が、ぼくの湖に投げすてたんだ。変なとげとげがついてるよ。」これが王家の冠です！ すぐに教えないで、プレイヤーに気づいてもらうか、レオに話してもらいましょう。
-
-### What Tiny knows / 知っていること
-
-“The purple man looks like the singing boy. But the singing boy is nice.” Everybody can hear very bad singing from the other shore.
-
-「紫の人は、歌うお兄ちゃんにそっくり。でも、歌うお兄ちゃんは優しいよ。」向こう岸から、とても下手な歌が聞こえてきます。
-
-**Things to find:** a glowing crystal (1), an old oar (2), a torn fishing net (2), a smooth stone (1), a very surprised fish (0).
-
-**見つかる物：** 光る水晶（1）、古いオール（2）、破れた魚とりの網（2）、つるつるの石（1）、とてもびっくりした魚（0）。
-
-## 7. The deepest cell / 7. 一番深い牢屋
+いつものように判定します。特別な力ならD12です。**6以上：** 通り抜けた。**4〜5：** 通り抜けたが、1体がふり向く。仲間が気をそらさなければならない。**1〜3：** 鎧に持ち上げられて扉まで戻され、ストレスが1増える。そのあと、誰かが別の方法を試す。
 
 > **READ ALOUD / 読み上げ** · **SHOW CARD 6 / カード6を見せる**
 >
-> On the far shore there is one last door, with a small crown scratched into the iron. Behind it, somebody is singing very badly. The singing stops. “Hello? Is somebody there?” You look inside. It is Prince Leo! But his clothes are torn, and he is thin and tired.
+> You are past the armour! Through the bars of the little door you see a small round cell. A young man in torn clothes is singing very badly. He stops and jumps up. He is thin and tired, but you have seen that face before.
 >
-> **“I am the real Leo. A wizard has stolen my face! He wants to be king at sunrise. Will you help me stop him?”**
+> **“Shhh! Please, can you open this door? Quick, before they notice you!”**
 >
-> 湖の向こう岸に、最後の扉があります。鉄の扉には、小さな冠の絵がひっかいてあります。中から、とても下手な歌が聞こえます。歌がやみました。「もしもし？ 誰かいるの？」中をのぞくと、なんとレオ王子です！ でも服は破れ、やせて疲れています。
+> 鎧の向こう側へ来ました！ 小さな扉の格子から、丸い小さな牢屋が見えます。破れた服の若者が、とても下手な歌を歌っています。若者は歌をやめて、飛び上がりました。やせて疲れていますが、その顔には見覚えがあります。
 >
-> **「ぼくが本物のレオだ。魔法使いに顔をぬすまれたんだ！ あいつは日の出に王になるつもりだ。止めるのを手伝ってくれないか？」**
+> **「しーっ！ お願い、この扉を開けてくれる？ 早く、鎧に気づかれる前に！」**
 
-The key with a small crown on it opens the door. If the party has no keys, the dwarf, the troll or a good idea can open it.
+The key with a small crown on it opens the door. Without keys, there is a rusty bolt on the outside: it squeaks, so the others must be noisy.
 
-小さな冠の模様があるかぎで、扉が開きます。かぎがなければ、ドワーフやトロール、よいアイデアで開けましょう。
+小さな冠の模様があるかぎで、扉が開きます。かぎがなければ、外側のさびたかんぬきを動かします。キーキー鳴るので、仲間が大きな音を立てなければなりません。
+
+> **THE PRISONER IS FREE / 囚人を助けた**
+>
+> The door opens. All the armour turns round. CLANK! The captain lifts its sword. The young man steps forward. “STOP!” And twenty-one suits of armour go down on one knee.
+>
+> “I am Prince Leo, the real one. A wizard called Malvane stole my face and locked me in here. He used the magic of my family’s crown to make the armour guard me. But the crown knows who I am, so now they obey me. At sunrise he will be king. **Will you help me stop him?**”
+>
+> 扉が開きます。鎧がいっせいにふり向きます。ガシャン！ 隊長が剣をふり上げます。若者が前へ出ます。「止まれ！」すると、21体の鎧がみんな、ひざをつきました。
+>
+> 「ぼくはレオ王子。本物だよ。マルベインという魔法使いが、ぼくの顔をぬすんで、ここに閉じこめたんだ。王家の冠の魔法を使って、鎧に見張らせていた。でも、冠はぼくを知っている。だから、もうぼくの言うことを聞くよ。あいつは日の出に王になってしまう。**止めるのを手伝ってくれないか？**」
+
+## 7. The secret stair / 7. 秘密の階段
 
 ### Is he the real one? / 本当に本物？
 
-The players may not trust him. Good! Leo laughs and tries the golden ring on: the crown stays on his head and shines. “It knows me. It jumps off anybody who only pretends.” Now the players have the proof they need.
+The players may not trust him. Good! Leo takes the crown from the captain and puts it on: it stays on his head and shines. “It jumps off anybody who only pretends to be king.” Now the players have the proof they need. They take the crown with them.
+
+プレイヤーは疑うかもしれません。よい考えです！ レオは隊長の兜から冠を取って、かぶります。冠は頭にぴったりおさまり、輝きます。「王のふりをする人がかぶると、飛びのいてしまうんだ。」これで証拠がそろいました。冠は持っていきます。
 
 Leo knows that his father is dead: Malvane told him. He thinks that Malvane killed him, but he cannot prove it.
 
-プレイヤーは疑うかもしれません。よい考えです！ レオは笑って金の輪をかぶります。冠は頭にぴったりおさまり、輝きます。「冠はぼくを知っているんだ。にせものがかぶると、飛びのいてしまうんだよ。」これで証拠がそろいました。
-
 レオは、父が亡くなったことをマルベインから聞いて知っています。マルベインが殺したと思っていますが、証拠はありません。
-
-- If the party did not get the crown, it is lying in the shallow water near the door.<br>冠を手に入れていない場合は、扉の近くの浅い水の中に落ちています。
 
 ### Make a plan / 作戦を立てる
 
-Leo knows a secret stair from here to a curtain behind the throne. Give the players a few minutes to plan. Who carries the crown? Who protects Leo? Reward a good plan: each clever part of it fills 1 slice of Malvane’s circle before the fight, up to 2.
+Leo knows a secret stair from his cell to a curtain behind the throne. Give the players a few minutes to plan. Who carries the crown? Who protects Leo? Reward a good plan: each clever part of it fills 1 slice of Malvane’s circle before the fight, up to 2.
 
-レオは、ここから玉座の後ろのカーテンまで続く秘密の階段を知っています。プレイヤーに数分間、作戦を考えてもらいましょう。冠は誰が持つ？ レオは誰が守る？ よい作戦にはごほうびを。うまい工夫1つにつき、戦いの前にマルベインの円を1切れぬれます（2切れまで）。
+レオは、この牢屋から玉座の後ろのカーテンまで続く秘密の階段を知っています。プレイヤーに数分間、作戦を考えてもらいましょう。冠は誰が持つ？ レオは誰が守る？ よい作戦にはごほうびを。うまい工夫1つにつき、戦いの前にマルベインの円を1切れぬれます（2切れまで）。
 
-**Things to find:** Leo’s blanket (1), a royal handkerchief (0), a piece of chalk (0), an old bone (0), a gold coin hidden behind a stone (0).
+**Can the armour come too?** Yes, but it is too big for the secret stair. It must go the long way round, very slowly. It arrives in the middle of the final fight, when the players need help.
 
-**見つかる物：** レオの毛布（1）、王家のハンカチ（0）、チョーク（0）、古い骨（0）、石の後ろに隠された金貨（0）。
+**鎧も連れていける？** はい。でも、秘密の階段には大きすぎます。遠回りをして、とてもゆっくり進みます。最後の戦いの途中、助けが必要なときに着きます。
 
 ### The locked armoury / かぎのかかった武器庫
 
-Halfway up the secret stair there is a heavy iron door. Behind it are all their weapons, the objects for their special skills, like Excalibur and the Cooling Helmet, and any rewards from earlier adventures. One of the hundred keys has a small sword on it, and it opens the door. If the party has no keys, use strength, a special skill or a good idea. A failed roll makes a noise or costs time, but the door opens in the end: nobody goes to the final fight without a weapon.
+Halfway up the secret stair there is a heavy iron door. Behind it are all their weapons, the objects for their special skills, like Excalibur and the Cooling Helmet, and any rewards from earlier adventures. One of the hundred keys has a small sword on it, and it opens the door. If the party has no keys, use strength, a special skill or a good idea, or Leo calls the captain of the armour to push. A failed roll makes a noise or costs time, but the door opens in the end: nobody goes to the final fight without a weapon.
 
-秘密の階段の途中に、重い鉄の扉があります。中には、全員の武器と、エクスカリバーや冷えるヘルメットなど特別な力の道具、前の冒険でもらったごほうびがあります。100本のかぎのうち、小さな剣の模様があるかぎで開きます。かぎがなければ、力や特別な力、よいアイデアで開けましょう。判定に失敗すると、音を立てたり時間がかかったりしますが、扉は最後には開きます。武器なしで最後の戦いに行くことはありません。
+秘密の階段の途中に、重い鉄の扉があります。中には、全員の武器と、エクスカリバーや冷えるヘルメットなど特別な力の道具、前の冒険でもらったごほうびがあります。100本のかぎのうち、小さな剣の模様があるかぎで開きます。かぎがなければ、力や特別な力、よいアイデアで開けましょう。レオが隊長の鎧を呼んで、押してもらうこともできます。判定に失敗すると、音を立てたり時間がかかったりしますが、扉は最後には開きます。武器なしで最後の戦いに行くことはありません。
 
 Their bags are not here: the guards took them upstairs.
 
@@ -386,9 +367,9 @@ If a roll fails, the guards run at the party, and another player gets a turn to 
 
 ## 9. Optional: the mouse library / 9. 追加：ネズミの図書館
 
-Use this extra scene between the skeleton guard and the armour hall, if you have about 20 minutes more.
+This is one of the rooms of the old dungeon, number 7 on map 1. It is up to you: use the whole scene if you have about 20 minutes more, or treat it like the other silly rooms.
 
-あと20分ほど余裕があれば、骸骨の番兵と鎧の広間の間に入れてください。
+古い地下迷宮の部屋の1つで、地図1の7番です。使うかどうかはGMが決めます。あと20分ほど余裕があれば場面を全部遊び、なければ、ほかのおかしな部屋と同じように使ってください。
 
 > **READ ALOUD / 読み上げ** · **SHOW CARD 9 / カード9を見せる**
 >
@@ -428,19 +409,19 @@ Madam Pip lends them a book called “Secrets of the Royal Crown” (weight 0). 
 - The guards give back their bags. The sandwiches are missing.<br>兵士たちがかばんを返してくれます。サンドイッチだけ、なくなっています。
 - Did Malvane kill King Assad? He can confess now, or it can stay a mystery. With young children, leave it out.<br>マルベインがアサド王を殺したのでしょうか？ ここで白状させても、なぞのままでもかまいません。小さい子どもと遊ぶときは、ふれないでおきましょう。
 - King Leo asks the adventurers what should happen to Malvane. Gaol? Washing every plate in the castle? Working for Madam Pip? Let the players decide.<br>マルベインをどうするか、レオ王が冒険者にたずねます。牢屋？ 城中の皿洗い？ ピップ夫人のお手伝い？ プレイヤーに決めてもらいましょう。
-- If they are friends, Clatterby gets a comfortable chair and a holiday. Tiny can visit the river, and the mice get a new roof.<br>友だちになっていれば、クラタビーは、すわり心地のよい椅子と休暇をもらいます。タイニーは川へ遊びに行けるようになり、ネズミたちには新しい屋根ができます。
+- If they are friends, Clatterby gets a comfortable chair and a holiday. The mice get a new roof, and the armour learns to dance.<br>友だちになっていれば、クラタビーは、すわり心地のよい椅子と休暇をもらいます。ネズミたちには新しい屋根ができ、鎧たちはダンスを習います。
 
 ### If things go differently / ちがう展開になったら
 
 | WHAT HAPPENS / できごと | WHAT TO DO / どうするか |
 |---|---|
 | The party is caught.<br>一行がつかまる。 | They go to another cell, deeper down. It is a shortcut!<br>もっと下の牢屋に入れられる。実は近道！ |
-| They want to leave the castle.<br>城から逃げようとする。 | The way out goes across the lake, past the singing.<br>出口は湖の向こう。歌声の前を通る。 |
+| They want to leave the castle.<br>城から逃げようとする。 | The only way out goes through the armour hall, past the singing.<br>出口は鎧の広間の先だけ。歌声の前を通る。 |
 | Malvane is winning.<br>マルベインが勝ちそう。 | Friends arrive, and they fill 2 slices.<br>仲間が助けに来る。円を2切れぬる。 |
 | They do not want to fight.<br>戦いたくない。 | Breaking the stone in his staff ends the battle too.<br>杖の石をこわしても、戦いは終わる。 |
 
 > **THE LAST WORD / 最後に**
 >
-> The adventurers went down as prisoners and came up as heroes. They won because they listened to the people nobody else listened to: a tired guard, a shy monster, and a boy singing in the dark.
+> The adventurers went down as prisoners and came up as heroes. They won because they listened to the people nobody else listened to: a tired guard, and a boy singing in the dark.
 >
-> 冒険者たちは、囚人として地下へ下り、英雄として上がってきました。勝てたのは、誰も聞いていなかった声に耳をかたむけたからです。疲れた番兵、恥ずかしがりの怪物、そして暗闇で歌う若者の声に。
+> 冒険者たちは、囚人として地下へ下り、英雄として上がってきました。勝てたのは、誰も聞いていなかった声に耳をかたむけたからです。疲れた番兵と、暗闇で歌う若者の声に。

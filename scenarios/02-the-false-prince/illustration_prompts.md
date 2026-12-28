@@ -62,64 +62,64 @@ GM読み上げ文 — 日本語
 **「足が痛くてたまりません。骨しかありませんけどね。お願いです、私の代わりを見つけてくれませんか？」**
 ```
 
-## 4. The armour hall / 鎧の広間
+## 4. The old dungeon / 古い地下迷宮
 
 ```text
 Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
 
-A long underground hall with stone pillars. Rows of empty medieval suits of armour stand along both walls. A soft violet light glows inside every open helmet, and several suits are stepping down from their stands. Far away in the shadows, one taller suit stands perfectly still. At the far end, behind the armour, dark stone steps lead down, beside an empty wooden weapon rack. Exciting but not frightening; the armour is clearly empty.
+A crossing of dark stone corridors in an old dungeon under a castle, seen from the floor of one of them. Many different wooden doors, some crooked, one very small and one very tall. Water drips from the ceiling, a mouse looks out of a hole, and a single torch burns far away. One floor stone is slightly higher than the others. Mysterious and a little funny.
 
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
-A long hall, with twenty empty suits of armour along the walls. At the far end, steps lead down into the dark. You take one step. A purple light glows inside a helmet. Then in another. Then in all of them! Clank. Clank. CLANK. The whole room is walking, and there is nobody inside.
+Behind the guard’s door, the old dungeon begins: dark corridors, strange corners, and doors everywhere. Something drips. Something squeaks. And somewhere far away, somebody is singing, very badly.
 
-**“IN-TRU-DERS,” say twenty empty helmets. They stand between you and the steps. What do you do?**
+**Nobody has walked here for a long time. Which way do you go?**
 
 GM読み上げ文 — 日本語
-長い広間の壁ぞいに、からっぽの鎧が20体並んでいます。奥には、暗闇へ下りる階段が見えます。一歩ふみ出すと、兜の中に紫色の光がともります。となりの兜にも。そして、全部の兜に！ ガシャン。ガシャン。ガシャン！ 部屋中の鎧が歩きだしました。中には誰もいません。
+番兵の扉の向こうは、古い地下迷宮です。暗い通路、あやしい曲がり角、そしてたくさんの扉。何かがポタポタと落ちています。何かがチューチュー鳴いています。そして、どこか遠くで、誰かがとても下手な歌を歌っています。
 
-**「シン・ニュウ・シャ」と、20個のからっぽの兜が言います。鎧は、階段の前に立ちふさがっています。どうしますか？**
+**もう長い間、誰も歩いていない場所です。どちらへ行きますか？**
 ```
 
-## 5. The lake monster / 湖の怪物
+## 5. The armour hall / 鎧の広間
 
 ```text
 Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
 
-A vast underground lake, black and still, with pale glowing crystals in the cave roof. A gigantic, gentle lake monster with a long neck, smooth blue-grey skin and large shy eyes peeks over the water, trying to hide behind a rock that is far too small. A heavy iron chain runs from its neck to a ring on the shore. A golden ring with small points shines on the tip of its tail. Calm, magical and kind.
+A long underground hall with stone pillars and high wooden beams under the ceiling. Rows of empty medieval suits of armour stand along both walls, with a soft golden light inside every open helmet; all of them have just turned their heads towards the viewer. At the far end stands a taller suit with a golden royal crown on its helmet, in front of a small iron door with bars. Exciting but not frightening; the armour is clearly empty.
 
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
-The steps end at a black lake under the ground. Something enormous rises from the water: a long neck, two huge eyes. Then it tries to hide behind a very small rock. “P-please do not shout,” it whispers. “I am Tiny.”
+A long hall, with twenty empty suits of armour along the walls. A golden light glows inside a helmet. Then in another. Then in all of them! Clank. Clank. CLANK. They turn their heads, and there is nobody inside. At the far end stands their captain, taller than all the others, with a golden crown on its helmet. Behind it there is a small iron door.
 
-**“A man with a purple light put this chain on me. It hurts. Can you take it off?”**
+**“NO-BO-DY PASS-ES,” say twenty empty helmets. Behind the little door, somebody is singing. What do you do?**
 
 GM読み上げ文 — 日本語
-階段の先は、地下に広がる黒い湖でした。水の中から、とてつもなく大きなものが現れます。長い首に、大きな目が二つ。ところが、とても小さな岩の後ろに隠れようとしています。「お、大きな声を出さないで……」と、ささやき声が聞こえます。「ぼく、タイニー。」
+長い広間の壁ぞいに、からっぽの鎧が20体並んでいます。兜の中に金色の光がともります。となりの兜にも。そして、全部の兜に！ ガシャン。ガシャン。ガシャン！ 鎧がこちらを向きました。中には誰もいません。一番奥に、ひときわ背の高い隊長の鎧が立っています。兜の上には金の冠。その後ろに、小さな鉄の扉があります。
 
-**「紫色の光を持った男の人に、この鎖をつけられたんだ。痛いよ。はずしてくれる？」**
+**「ダ・レ・モ・ト・オ・サ・ナ・イ」と、20個のからっぽの兜が言います。小さな扉の向こうから、誰かの歌が聞こえます。どうしますか？**
 ```
 
-## 6. The deepest cell / 一番深い牢屋
+## 6. The prisoner / 囚人
 
 ```text
 Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
 
-A small round cell at the bottom of a castle, seen through an open iron door. A tired young man of about twenty with messy blond hair sits on a stone bench, wearing a simple torn white shirt. He looks up with hope. He has scratched rows of small lines on the wall to count the days. Lantern light, warm and hopeful.
+A small round cell at the bottom of a castle, seen through the bars of a small iron door. A tired young man of about twenty with messy blond hair jumps up from a stone bench, wearing a simple torn white shirt. He looks up with hope and holds a finger to his lips. He has scratched rows of small lines on the wall to count the days. Lantern light, warm and hopeful.
 
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
-On the far shore there is one last door, with a small crown scratched into the iron. Behind it, somebody is singing very badly. The singing stops. “Hello? Is somebody there?” You look inside. It is Prince Leo! But his clothes are torn, and he is thin and tired.
+You are past the armour! Through the bars of the little door you see a small round cell. A young man in torn clothes is singing very badly. He stops and jumps up. He is thin and tired, but you have seen that face before.
 
-**“I am the real Leo. A wizard has stolen my face! He wants to be king at sunrise. Will you help me stop him?”**
+**“Shhh! Please, can you open this door? Quick, before they notice you!”**
 
 GM読み上げ文 — 日本語
-湖の向こう岸に、最後の扉があります。鉄の扉には、小さな冠の絵がひっかいてあります。中から、とても下手な歌が聞こえます。歌がやみました。「もしもし？ 誰かいるの？」中をのぞくと、なんとレオ王子です！ でも服は破れ、やせて疲れています。
+鎧の向こう側へ来ました！ 小さな扉の格子から、丸い小さな牢屋が見えます。破れた服の若者が、とても下手な歌を歌っています。若者は歌をやめて、飛び上がりました。やせて疲れていますが、その顔には見覚えがあります。
 
-**「ぼくが本物のレオだ。魔法使いに顔をぬすまれたんだ！ あいつは日の出に王になるつもりだ。止めるのを手伝ってくれないか？」**
+**「しーっ！ お願い、この扉を開けてくれる？ 早く、鎧に気づかれる前に！」**
 ```
 
 ## 7. The throne room / 玉座の間
