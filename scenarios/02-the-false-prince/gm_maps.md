@@ -103,10 +103,8 @@ Put these anywhere you like. They hurt nobody. / 好きな場所に置いてく�
 
 | TRAP / わな | CLUE / 手がかり | WHAT HAPPENS / どうなる |
 |---|---|---|
-| **The tickling wall**<br>**くすぐるかべ** | Feathers stick out of the wall.<br>壁から羽が出ている。 | They tickle you until you say “please”. The troll feels nothing. Why is everybody laughing?<br>「お願いします」と言うまでくすぐる。トロールは何も感じない。みんな、なぜ笑っているの？ |
+| **The tickling wall**<br>**くすぐるかべ** | Feathers stick out of the wall.<br>壁から羽が出ている。 | They tickle you, and they do not stop! Only the wizard knows the magic word: “please”. Tell only that player. Without the wizard, the others must think of something: cover the feathers with a blanket, or send the troll, who feels nothing. Why is everybody laughing?<br>羽がくすぐって、止まらない！ 魔法の言葉「お願いします」を知っているのは、魔法使いだけ。そのプレイヤーにだけ教えよう。魔法使いがいなければ、ほかの方法を考える。毛布で羽をおおう、何も感じないトロールに行ってもらう、など。みんな、なぜ笑っているの？ |
 | **The sticky floor**<br>**べたべたの床** | The floor smells of honey.<br>床からハチミツのにおいがする。 | Your boots stick. Walk on in your socks, or let the troll pull you out like a carrot.<br>靴がくっつく。くつ下で歩くか、トロールにニンジンのように引きぬいてもらう。 |
-| **The flour bomb**<br>**小麦粉ばくだん** | There is white dust on the floor.<br>床に白い粉が落ちている。 | PUFF! You are all as white as ghosts, and the next creature you meet is afraid of you!<br>ボフッ！ 全員、おばけのようにまっ白。次に会う生き物が、こっちをこわがる！ |
-| **The rude echo**<br>**失礼なこだま** | It is much too quiet here.<br>ここは静かすぎる。 | Everything you say comes back, louder and ruder. “Hello?” – “HELLO, STINKY FEET!”<br>何を言っても、大きな声で、失礼になって返ってくる。「こんにちは」「こんにちは、足のくさい人！」 |
 
 ## Map 2. The armour hall / 地図2. 鎧の広間
 
