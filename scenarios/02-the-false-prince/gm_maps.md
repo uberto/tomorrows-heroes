@@ -65,7 +65,7 @@ The traps are old and more embarrassing than dangerous. Nobody gets hurt.
 |---|---|
 | The game starts<br>ゲームの始まり | Room 1. Add the secret passage when they pull out the stone.<br>部屋1。石を引きぬいたら、秘密の通路をかき足す。 |
 | They go down the steps<br>階段を下りる | The steps and the door, then room 2.<br>階段と扉、次に部屋2。 |
-| Clatterby lets them pass<br>クラタビーが通してくれる | The corridor. They can go straight on, or turn down to room 8.<br>通路。まっすぐ進むか、曲がって部屋8へ行くか選べる。 |
+| They get past Clatterby<br>クラタビーの扉を通る | The corridor. They can go straight on, or turn down to room 8.<br>通路。まっすぐ進むか、曲がって部屋8へ行くか選べる。 |
 | They open the big door<br>大きな扉を開ける | The whole armour hall, 3, with the armour and the steps down.<br>鎧の広間3の全体と、鎧、下りる階段。 |
 
 | TRAP / わな | CLUE / 手がかり | WHAT HAPPENS / どうなる |

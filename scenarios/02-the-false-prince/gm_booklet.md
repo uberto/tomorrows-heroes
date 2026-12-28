@@ -31,7 +31,7 @@ This booklet is for the GM. Read aloud only the marked passages. It stands alone
 | PART / 場面 | WHAT HAPPENS / できごと | WHAT THEY GAIN / 手に入るもの |
 |---|---|---|
 | 1. The cell<br>牢屋 | Trick the guard and find the secret passage.<br>見張りをだまし、秘密の通路を見つける。 | A way down<br>下への道 |
-| 2. The skeleton guard<br>骸骨の番兵 | Find someone to take his place.<br>代わりの番兵を見つける。 | A hundred keys<br>100本のかぎ |
+| 2. The skeleton guard<br>骸骨の番兵 | Find someone to take his place, or fight him.<br>代わりの番兵を見つける。または戦う。 | A hundred keys, or a sword and a helmet<br>100本のかぎ、または剣と兜 |
 | 3. The armour hall<br>鎧の広間 | Fight the walking armour.<br>歩く鎧と戦う。 | The way down to the lake<br>湖へ下りる道 |
 | 4. The black lake<br>黒い湖 | Free Tiny from the chain.<br>タイニーを鎖から助ける。 | A ride, and a golden ring<br>湖を渡る手段と、金の輪 |
 | 5. The deepest cell<br>一番深い牢屋 | Meet the real prince.<br>本物の王子に会う。 | The truth about the crown, and their weapons<br>冠の秘密と、自分たちの武器 |
@@ -84,18 +84,18 @@ The adventurers have no weapons and no items, and nobody ticks anything on the s
 
 - In each part, every player who searches finds **one** thing without a roll: something from the list for that part, or another thing that makes sense in an old dungeon, like a torch, a stone or a dead mouse.<br>場面ごとに、探したプレイヤーは判定なしで**1つ**見つけられます。その場面のリストの物か、たいまつ、石、死んだネズミなど、古い地下牢にありそうな物です。
 - Write what you find on the empty lines under the items. The weight limit still counts.<br>見つけた物は、持ち物の下の空いた線に書きます。重さの上限はいつもと同じです。
-- Special skills work even in the cell, except Excalibur: it is locked in the armoury with the other weapons, and it does not come when its owner calls.<br>特別な力は、牢屋の中でも使えます。ただし、エクスカリバーは別です。ほかの武器といっしょに武器庫にあり、呼んでも飛んできません。
+- Special skills work even in the cell, but not the ones that need an object: **Excalibur, Cooling Helmet, Magic Key and Dwarf Bread.** These objects are locked in the armoury with the weapons, and Excalibur does not come when its owner calls. Tell the players before they choose a special skill.<br>特別な力は、牢屋の中でも使えます。ただし、道具がいる力は使えません。**エクスカリバー、冷えるヘルメット、魔法のかぎ、ドワーフのパン**です。どれも武器といっしょに武器庫にあり、エクスカリバーは呼んでも飛んできません。特別な力を選ぶ前に、プレイヤーに伝えましょう。
 
 ### Fighting / 戦い
 
-There are two fights in this adventure. They use the fighting rules in the rulebook (section 9). Here is all you need:
+There are two fights in this adventure, and a third if the party fights the skeleton guard. They use the fighting rules in the rulebook (section 9). Here is all you need:
 
-この冒険には、戦いが2つあります。ルールブックの「戦い」のルール（9章）を使います。必要なことは、これだけです。
+この冒険には、戦いが2つあります。骸骨の番兵と戦うなら3つです。ルールブックの「戦い」のルール（9章）を使います。必要なことは、これだけです。
 
 - **6 or more:** it works. Fill 2 slices of a big enemy’s circle.<br>**6以上：** うまくいく。大きな敵の円を2切れぬる。
 - **4–5:** it works, but the enemy does something too. Fill 1 slice.<br>**4〜5：** うまくいくが、敵にも何かされる。1切れぬる。
 - **1–3:** it does not work, and the enemy does something. Choose from its list.<br>**1〜3：** うまくいかず、敵に何かされる。敵のリストから選ぶ。
-- **The players are losing?** Send help: Clatterby, the mice, or Tiny’s long neck through a window.<br>**負けそうなときは、** 助けを送りましょう。クラタビー、ネズミたち、窓から首を出すタイニーなど。
+- **The players are losing?** Send help: Clatterby (if they are friends), the mice, or Tiny’s long neck through a window.<br>**負けそうなときは、** 助けを送りましょう。クラタビー（友だちになった場合）、ネズミたち、窓から首を出すタイニーなど。
 
 ## 3. The cell / 3. 牢屋
 
@@ -171,9 +171,13 @@ Clatterby is polite, proud of his work, and very bored. He is not an enemy. He w
 
 クラタビーは礼儀正しく、仕事にほこりを持っていて、とても退屈しています。敵ではありません。代わりの者が来るか、正式な命令を受けるまで、持ち場を離れません。
 
+**The wizard** remembers something from the old books: a skeleton guard must obey the last order he was given. Be polite, salute, and use his rank. A new order, or a new guard, sets him free.
+
+**魔法使い**は、古い本で読んだことを思い出します。骸骨の番兵は、最後に受けた命令を守りつづけるのです。礼儀正しく敬礼し、「軍曹」と呼びましょう。新しい命令か、代わりの番兵がいれば、自由になれます。
+
 ### Possible ideas / 考えられる方法
 
-- Build a “guard” from a helmet, a broom and a bucket; write him an official order; hold a ceremony and thank him for his work; teach a rat to salute.<br>兜とほうきとバケツで「番兵」を作る。正式な命令書を書く。お別れの式を開いて、これまでの仕事に感謝する。ネズミに敬礼を教える。
+- Build a “guard” from an old jacket, a broom and a bucket; write him an official order; hold a ceremony and thank him for his work; teach a rat to salute.<br>古い上着とほうきとバケツで「番兵」を作る。正式な命令書を書く。お別れの式を開いて、これまでの仕事に感謝する。ネズミに敬礼を教える。
 
 ### Reward: a hundred keys / 報酬：100本のかぎ
 
@@ -181,15 +185,21 @@ Clatterby gives them his huge ring of keys (weight 1). There are a hundred, they
 
 クラタビーは、大きなかぎ束（重さ1）をくれます。100本もあって、どれもほとんど同じに見えます。どれがどのかぎか、本人も忘れてしまいました。それから、300年ぶりに椅子にすわります。「はああああ。」
 
+### If they fight him / 戦うなら
+
+The troll or the Hero can beat him, even without a weapon. He is a tough enemy: 4 slices. When he does something, he pushes them back, or throws his own hand at them. When he is beaten, he falls into a heap of bones. They get his **sword** (0) and his **helmet** (1), but **no keys**: the ring falls down a deep crack in the floor. He will not help them later. His skull only grumbles: “The other prince was much more polite!”
+
+トロールか勇者なら、武器がなくても倒せます。手ごわい敵で、円は4切れです。敵の番では、腕で押し返すか、自分の手を投げつけてきます。倒すと、ばらばらの骨の山になります。**剣**（0）と**兜**（1）が手に入りますが、**かぎはもらえません**。かぎ束は、床の深い割れ目に落ちてしまいます。あとで助けにも来てくれません。頭の骨が、ぶつぶつ言うだけです。「もう一人の王子のほうが、ずっと礼儀正しかった！」
+
 ### What he knows / 知っていること
 
 “Last week, two Prince Leos came down these steps. Only one went back up. I thought it was strange, but nobody asked me.” For new players, add: “The other one is still down there!”
 
 「先週、レオ王子が二人、この階段を下りていきました。上がってきたのは一人だけ。変だと思ったのですが、誰にも聞かれなかったもので。」初心者のグループなら、「もう一人は、まだ下にいますよ！」と続けましょう。
 
-**Things to find:** an old helmet (1), a torch (1), a broom (1), a chess piece (0), three coins hidden under the table (0), a postcard from a green dragon called Mossback (0).
+**Things to find:** an old jacket (1), a torch (1), a broom (1), a chess piece (0), three coins hidden under the table (0), a postcard from a green dragon called Mossback (0).
 
-**見つかる物：** 古い兜（1）、たいまつ（1）、ほうき（1）、チェスのこま（0）、テーブルの下に隠された硬貨3枚（0）、モスバックという緑のドラゴンからの絵はがき（0）。
+**見つかる物：** 古い上着（1）、たいまつ（1）、ほうき（1）、チェスのこま（0）、テーブルの下に隠された硬貨3枚（0）、モスバックという緑のドラゴンからの絵はがき（0）。
 
 ## 5. The armour hall / 5. 鎧の広間
 
@@ -197,15 +207,15 @@ Clatterby gives them his huge ring of keys (weight 1). There are a hundred, they
 >
 > A long hall, full of empty suits of armour. At the far end, steps lead down into the dark. You take one step. Then a purple light glows inside a helmet. Clank. Clank. CLANK. The armour is walking, and there is nobody inside.
 >
-> **“IN-TRU-DERS,” say the empty helmets. They stand between you and the steps, and you have no weapons. What do you do?**
+> **“IN-TRU-DERS,” say the empty helmets. They stand between you and the steps. What do you do?**
 >
 > 長い広間に、からっぽの鎧がずらりと並んでいます。奥には、暗闇へ下りる階段が見えます。一歩ふみ出したとたん、兜の中に紫色の光がともります。ガシャン。ガシャン。ガシャン！ 鎧が歩きだしました。中には誰もいません。
 >
-> **「シン・ニュウ・シャ」と、からっぽの兜が言います。鎧は、階段の前に立ちふさがっています。あなたたちには武器がありません。どうしますか？**
+> **「シン・ニュウ・シャ」と、からっぽの兜が言います。鎧は、階段の前に立ちふさがっています。どうしますか？**
 
-This is the first fight. It should be fast, noisy and a little silly. The armour is empty, so nobody gets hurt when it falls to pieces. The adventurers have no weapons, so they need tricks, and the things they have found.
+This fight should be fast, noisy and a little silly. The armour is empty, so nobody gets hurt when it falls to pieces. The adventurers have no weapons, except perhaps Clatterby’s sword, so they need tricks, and the things they have found.
 
-最初の戦いです。速く、にぎやかに、少しおかしく進めましょう。鎧の中はからっぽなので、ばらばらになっても誰もけがをしません。冒険者には武器がないので、工夫と、見つけた物で戦います。
+この戦いは、速く、にぎやかに、少しおかしく進めましょう。鎧の中はからっぽなので、ばらばらになっても誰もけがをしません。冒険者には武器がない（あってもクラタビーの剣だけな）ので、工夫と、見つけた物で戦います。
 
 | WALKING ARMOUR / 歩く鎧 | |
 |---|---|
@@ -307,9 +317,9 @@ Leo knows a secret stair from here to a curtain behind the throne. Give the play
 
 ### The locked armoury / かぎのかかった武器庫
 
-Halfway up the secret stair there is a heavy iron door. Behind it are all their weapons, Excalibur too, and any rewards from earlier adventures. One of the hundred keys has a small sword on it, and it opens the door. If the party has no keys, use strength, a special skill or a good idea. A failed roll makes a noise or costs time, but the door opens in the end: nobody goes to the final fight without a weapon.
+Halfway up the secret stair there is a heavy iron door. Behind it are all their weapons, the objects for their special skills, like Excalibur and the Cooling Helmet, and any rewards from earlier adventures. One of the hundred keys has a small sword on it, and it opens the door. If the party has no keys, use strength, a special skill or a good idea. A failed roll makes a noise or costs time, but the door opens in the end: nobody goes to the final fight without a weapon.
 
-秘密の階段の途中に、重い鉄の扉があります。中には、エクスカリバーもふくめて全員の武器と、前の冒険でもらったごほうびがあります。100本のかぎのうち、小さな剣の模様があるかぎで開きます。かぎがなければ、力や特別な力、よいアイデアで開けましょう。判定に失敗すると、音を立てたり時間がかかったりしますが、扉は最後には開きます。武器なしで最後の戦いに行くことはありません。
+秘密の階段の途中に、重い鉄の扉があります。中には、全員の武器と、エクスカリバーや冷えるヘルメットなど特別な力の道具、前の冒険でもらったごほうびがあります。100本のかぎのうち、小さな剣の模様があるかぎで開きます。かぎがなければ、力や特別な力、よいアイデアで開けましょう。判定に失敗すると、音を立てたり時間がかかったりしますが、扉は最後には開きます。武器なしで最後の戦いに行くことはありません。
 
 Their bags are not here: the guards took them upstairs.
 
@@ -406,7 +416,7 @@ Madam Pip lends them a book called “Secrets of the Royal Crown” (weight 0). 
 - The guards give back their bags. The sandwiches are missing.<br>兵士たちがかばんを返してくれます。サンドイッチだけ、なくなっています。
 - Did Malvane kill King Assad? He can confess now, or it can stay a mystery. With young children, leave it out.<br>マルベインがアサド王を殺したのでしょうか？ ここで白状させても、なぞのままでもかまいません。小さい子どもと遊ぶときは、ふれないでおきましょう。
 - King Leo asks the adventurers what should happen to Malvane. Gaol? Washing every plate in the castle? Working for Madam Pip? Let the players decide.<br>マルベインをどうするか、レオ王が冒険者にたずねます。牢屋？ 城中の皿洗い？ ピップ夫人のお手伝い？ プレイヤーに決めてもらいましょう。
-- Clatterby gets a comfortable chair and a holiday. Tiny can visit the river, and the mice get a new roof.<br>クラタビーは、すわり心地のよい椅子と休暇をもらいます。タイニーは川へ遊びに行けるようになり、ネズミたちには新しい屋根ができます。
+- If they are friends, Clatterby gets a comfortable chair and a holiday. Tiny can visit the river, and the mice get a new roof.<br>友だちになっていれば、クラタビーは、すわり心地のよい椅子と休暇をもらいます。タイニーは川へ遊びに行けるようになり、ネズミたちには新しい屋根ができます。
 
 ### If things go differently / ちがう展開になったら
 
