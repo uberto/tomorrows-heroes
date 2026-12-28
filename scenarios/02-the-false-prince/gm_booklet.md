@@ -47,13 +47,14 @@ Each part takes about 20 minutes, depending on the players. The mouse library (s
 
 > **THE REAL STORY / 本当の物語**
 >
-> The wizard Malvane wants to be king. One week ago he locked up Prince Leo in the deepest cell and took his face with magic. But the royal crown is magic too: it jumps off the head of any impostor. So Malvane threw it into the black lake, and blamed the adventurers. At sunrise he will be crowned with a new, ordinary crown.
+> The wizard Malvane wants to be king. One week ago he locked up Prince Leo in the deepest cell and took his face with magic. A few days later old King Assad died. Malvane probably killed him, but nobody suspects it. Now the false prince will be crowned at sunrise. But the royal crown is magic too: it jumps off the head of any impostor. So Malvane needed to lose it, and somebody to blame. He showed it to the adventurers, but never put it on. Then he threw it into the black lake and had them arrested. He will use a new, ordinary crown.
 >
-> 魔法使いマルベインは、王になりたいと思っています。1週間前、レオ王子を一番深い牢屋に閉じこめ、魔法で王子の顔をぬすみました。ところが、王家の冠にも魔法の力があり、にせものがかぶると頭から飛びのいてしまいます。そこでマルベインは冠を黒い湖に投げすて、冒険者たちに罪をきせました。日の出には、魔法のない新しい冠で王になるつもりです。
+> 魔法使いマルベインは、王になりたいと思っています。1週間前、レオ王子を一番深い牢屋に閉じこめ、魔法で王子の顔をぬすみました。その数日後、年老いたアサド王が亡くなりました。おそらくマルベインが殺したのですが、誰も気づいていません。日の出には、にせものの王子の戴冠式があります。ところが、王家の冠にも魔法の力があり、にせものがかぶると頭から飛びのいてしまいます。そこで、冠をなくして、誰かに罪をきせることにしました。冒険者たちに冠を見せ（自分では決してかぶりません）、そのあと黒い湖に投げすて、冒険者たちをつかまえさせたのです。戴冠式では、魔法のない新しい冠を使うつもりです。
 
 ### Who is who / 登場人物
 
-- **King Assad (card 7):** kind, old, and very short-sighted. He loves his son and has not noticed anything strange.<br>**アサド王（カード7）：** 優しい年老いた王。目がとても悪い。息子を愛していて、何も気づいていません。
+- **King Assad:** the kind old king. He died a few days ago, and everybody thinks that he was just old.<br>**アサド王：** 優しい年老いた王。数日前に亡くなりました。みんな、年のせいだと思っています。
+- **The chancellor (card 7):** old, loyal and very short-sighted. He will crown the new king, and he has not noticed anything strange.<br>**大臣（カード7）：** 年老いた忠実な大臣。目がとても悪い。新しい王に冠をかぶせる役で、何も気づいていません。
 - **Prince Leo (card 6; the false one is on card 2):** brave and cheerful. He sings very badly, and everybody in the castle knows it.<br>**レオ王子（カード6。にせものはカード2）：** 勇敢で明るい若者。歌がとても下手で、城の人はみんな知っています。
 - **Malvane (card 8):** proud and vain. He loves long speeches, and purple light follows his magic.<br>**マルベイン（カード8）：** いばりやで見えっぱり。長い演説が大好き。魔法を使うと紫色に光ります。
 
@@ -98,13 +99,19 @@ There are two fights in this adventure. They use the fighting rules in the ruleb
 
 ## 3. The cell / 3. 牢屋
 
+> **THE STORY SO FAR / これまでの話**
+>
+> King Assad died a few days ago, and tomorrow at sunrise his son, Prince Leo, will be crowned. You came to Highmoor to see the coronation, and most of all the famous magic crown. This evening the prince himself showed it to you! But on the way back to the inn, soldiers stopped you. “You are under arrest!”
+>
+> 数日前にアサド王が亡くなり、明日の日の出に、息子のレオ王子が新しい王になります。あなたたちは、戴冠式と、何よりも有名な魔法の冠を見るために、ハイムーアへ来ました。今日の夕方、王子が自分で冠を見せてくれました！ ところが宿屋へ帰る途中、兵士たちに止められました。「お前たちをつかまえる！」
+
 > **READ ALOUD / 読み上げ** · **SHOW CARD 1 / カード1を見せる**
 >
-> The heavy door slams shut. You are in a cold cell under Highmoor Castle. The guards have taken everything: your weapons, your bags, even your sandwiches. “The royal crown is gone,” says the captain, “and you were the last visitors. Your trial is at sunrise.”
+> The heavy door slams shut. You are in a cold cell under Highmoor Castle. The guards have taken everything: your weapons, your bags, even your sandwiches. “The royal crown is gone,” says the captain, “and you were the last people to see it!”
 >
 > **But you did not do it! In the corner, cold air blows up through an old grate under the straw. Can you get out before sunrise?**
 >
-> 重い扉がガシャンと閉まります。ここはハイムーア城の地下にある、寒い牢屋です。武器も、かばんも、サンドイッチまで、全部兵士に取り上げられてしまいました。「王家の冠が消えた。最後に城へ来たのはお前たちだ。裁判は日の出とともに始まる」と隊長が言います。
+> 重い扉がガシャンと閉まります。ここはハイムーア城の地下にある、寒い牢屋です。武器も、かばんも、サンドイッチまで、全部兵士に取り上げられてしまいました。「王家の冠が消えた。最後に見たのはお前たちだ！」と隊長が言います。
 >
 > **でも、あなたたちはやっていません！ すみのわらの下に古い鉄格子があり、冷たい風が吹き上げてきます。日の出までに抜け出せるでしょうか？**
 
@@ -114,13 +121,13 @@ Let them look around for a moment. Then the false prince arrives.
 
 > **THE PRINCE VISITS / 王子が来る** · **SHOW CARD 2 / カード2を見せる**
 >
-> Footsteps. A young man in white and gold stops outside your cell and smiles. “I am Prince Leo. How sad! You came all this way for my coronation. Do not worry, my father has ordered a new crown. At sunrise there will be a very short trial, and then I will be king.” He walks away, humming.
+> Footsteps. Prince Leo, in white and gold, stops outside your cell and laughs at you. “How crazy of you, to think you could steal our crown! I showed it to you in good faith! I should kill you, but I am generous. Confess where it is, and you will be free. If not, you will be hanged tomorrow. I can be crowned with a crown that is not magic, anyway.” He walks away, humming.
 >
-> 足音が近づきます。白と金の服を着た若者が牢屋の前で立ち止まり、にっこり笑います。「私はレオ王子だ。気の毒に！ わざわざ私の戴冠式に来てくれたのにね。心配はいらないよ。父上が新しい冠を用意してくださった。日の出になったら、とても短い裁判をして、それから私が王になるんだ。」王子は鼻歌を歌いながら去っていきます。
+> 足音が近づきます。白と金の服を着たレオ王子が牢屋の前で立ち止まり、あなたたちを見て笑います。「われらの冠をぬすもうとは、どうかしているな！ 信じて見せてやったのに！ 殺してもいいところだが、私は心が広い。冠のある場所を白状すれば、自由にしてやろう。言わなければ、明日しばり首だ。どうせ、魔法のない冠でも王にはなれるのだからな。」王子は鼻歌を歌いながら去っていきます。
 
-If somebody looks carefully, his shadow on the wall is wrong: it is tall and thin, and it wears a pointed hat.
+If they invent a confession, he only laughs: he knows that it is not true. How can he be so sure? That is a clue. If somebody looks carefully, his shadow on the wall is wrong: it is tall and thin, and it wears a pointed hat.
 
-よく見ると、壁にうつった王子の影がおかしいことに気づきます。背が高くてやせていて、とがった帽子をかぶっています。
+うその白状をしても、王子は笑うだけです。本当ではないと知っているからです。なぜ、そんなにはっきりわかるのでしょう？ これは手がかりです。よく見ると、壁にうつった王子の影がおかしいことに気づきます。背が高くてやせていて、とがった帽子をかぶっています。
 
 ### Getting out / 抜け出す方法
 
@@ -266,7 +273,11 @@ The key with a small crown on it opens the door. If the party has no keys, the d
 
 The players may not trust him. Good! Leo laughs and tries the golden ring on: the crown stays on his head and shines. “It knows me. It jumps off anybody who only pretends.” Now the players have the proof they need.
 
+Leo knows that his father is dead: Malvane told him. He thinks that Malvane killed him, but he cannot prove it.
+
 プレイヤーは疑うかもしれません。よい考えです！ レオは笑って金の輪をかぶります。冠は頭にぴったりおさまり、輝きます。「冠はぼくを知っているんだ。にせものがかぶると、飛びのいてしまうんだよ。」これで証拠がそろいました。
+
+レオは、父が亡くなったことをマルベインから聞いて知っています。マルベインが殺したと思っていますが、証拠はありません。
 
 - If the party did not get the crown, it is lying in the shallow water near the door.<br>冠を手に入れていない場合は、扉の近くの浅い水の中に落ちています。
 
@@ -294,11 +305,11 @@ Their bags are not here: the guards took them upstairs.
 
 > **READ ALOUD / 読み上げ** · **SHOW CARD 7 / カード7を見せる**
 >
-> A secret stair, a dusty curtain, and suddenly, light! The throne room is full of people. The first sun shines through the windows. The false prince kneels in front of the old king, who lifts a shiny new crown.
+> A secret stair, a dusty curtain, and suddenly, light! The throne room is full of people. The first sun shines through the windows. The false prince kneels in front of the old chancellor, who lifts a shiny new crown.
 >
 > **“Wait!” The false prince sees you. “Guards! The thieves have escaped!” Everybody looks at you. What do you say? What do you do?**
 >
-> 秘密の階段をのぼり、ほこりだらけのカーテンを開けると、まぶしい光！ 玉座の間は人でいっぱいです。窓から朝日がさしこみます。にせものの王子が年老いた王の前にひざまずき、王はぴかぴかの新しい冠を持ち上げます。
+> 秘密の階段をのぼり、ほこりだらけのカーテンを開けると、まぶしい光！ 玉座の間は人でいっぱいです。窓から朝日がさしこみます。にせものの王子が年老いた大臣の前にひざまずき、大臣はぴかぴかの新しい冠を持ち上げます。
 >
 > **にせものの王子があなたたちに気づきます。「兵士たち！ どろぼうが逃げたぞ！」みんなが、あなたたちを見ます。何と言いますか？ どうしますか？**
 
@@ -309,7 +320,7 @@ The guards will not attack the prince, so first the party must show that he is f
 兵士たちは王子を攻撃しません。まず、王子がにせものだと見せる必要があります。よいアイデアなら何でもかまいません。
 
 - **The crown:** put it on his head, or throw it! It jumps off with a loud “BOING”.<br>**冠：** 頭にのせるか、投げる！ 「ボヨーン」と大きな音を立てて飛びのきます。
-- **The two princes:** the real Leo steps out. The king asks them both to sing.<br>**二人の王子：** 本物のレオが出てくる。王が二人に歌わせる。
+- **The two princes:** the real Leo steps out. The chancellor asks them both to sing.<br>**二人の王子：** 本物のレオが出てくる。大臣が二人に歌わせる。
 - **The shadow:** light it up, so that everybody sees the pointed hat.<br>**影：** 光を当てて、とがった帽子の影をみんなに見せる。
 
 If a roll fails, the guards run at the party, and another player gets a turn to try something.
@@ -371,15 +382,16 @@ Madam Pip lends them a book called “Secrets of the Royal Crown” (weight 0). 
 >
 > 紫の石にひびが入ります。ポン！ 風船の空気がぬけるように、杖から魔法がすっかり出ていきました。マルベインは、からっぽの手を見つめます。「あれ……」と、とても小さな声で言います。兵士たちが両わきからつかまえ、部屋中に歓声がわき起こります。
 
-> **THE KING SPEAKS / 王の言葉**
+> **THE NEW KING SPEAKS / 新しい王の言葉**
 >
-> King Assad puts on his glasses and looks at his son for a long time. Then he hugs him. He turns to you. “I put you in gaol, and you saved my kingdom. I am sorry. I should have listened.”
+> The chancellor cleans his glasses, looks at the real Leo for a long time, and puts the magic crown on his head. It stays, and it shines. King Leo turns to you. “You came to see a crown, and we put you in gaol. I am sorry. You saved me, and you saved my kingdom. My father would be proud to know you.”
 >
-> アサド王は眼鏡をかけ、息子の顔を長い間見つめます。そして、しっかり抱きしめます。それから、あなたたちの方を向きます。「わしはそなたたちを牢屋に入れたのに、そなたたちは国を救ってくれた。すまなかった。話を聞くべきだった。」
+> 大臣は眼鏡をふき、本物のレオの顔を長い間見つめます。そして、魔法の冠を頭にのせます。冠はぴったりおさまり、輝きます。レオ王は、あなたたちの方を向きます。「冠を見に来てくれただけなのに、牢屋に入れてしまった。すまなかった。きみたちは、ぼくと、この国を救ってくれた。父上も、きみたちに会えたら喜んだと思う。」
 
 - Each adventurer can ask for one royal reward: a medal, a horse, a book of spells, a big cake, or another good idea. Write it in the Rewards box.<br>冒険者は一人一つずつ、王様からごほうびをもらえます。勲章、馬、呪文の本、大きなケーキなど、よいアイデアなら何でもかまいません。「ごほうび」の欄に書きましょう。
 - The guards give back their bags. The sandwiches are missing.<br>兵士たちがかばんを返してくれます。サンドイッチだけ、なくなっています。
-- The king asks the adventurers what should happen to Malvane. Gaol? Washing every plate in the castle? Working for Madam Pip? Let the players decide.<br>マルベインをどうするか、王が冒険者にたずねます。牢屋？ 城中の皿洗い？ ピップ夫人のお手伝い？ プレイヤーに決めてもらいましょう。
+- Did Malvane kill King Assad? He can confess now, or it can stay a mystery. With young children, leave it out.<br>マルベインがアサド王を殺したのでしょうか？ ここで白状させても、なぞのままでもかまいません。小さい子どもと遊ぶときは、ふれないでおきましょう。
+- King Leo asks the adventurers what should happen to Malvane. Gaol? Washing every plate in the castle? Working for Madam Pip? Let the players decide.<br>マルベインをどうするか、レオ王が冒険者にたずねます。牢屋？ 城中の皿洗い？ ピップ夫人のお手伝い？ プレイヤーに決めてもらいましょう。
 - Clatterby gets a comfortable chair and a holiday. Tiny can visit the river, and the mice get a new roof.<br>クラタビーは、すわり心地のよい椅子と休暇をもらいます。タイニーは川へ遊びに行けるようになり、ネズミたちには新しい屋根ができます。
 
 ### If things go differently / ちがう展開になったら

@@ -153,9 +153,9 @@ Draw the whole room at once, when the party opens the curtain. This map is for t
 
 | ON THE MAP / 地図の記号 | WHAT IT IS / 何か | HOW TO USE IT / 使い方 |
 |---|---|---|
-| **a** | The throne, with the king and the false prince. The secret stair comes out behind it.<br>玉座。王とにせものの王子がいる。秘密の階段は、この後ろに出る。 | Hide behind it, or climb on it to make a speech.<br>後ろに隠れる。上に乗って演説する。 |
+| **a** | The throne, with the chancellor and the false prince. The secret stair comes out behind it.<br>玉座。大臣とにせものの王子がいる。秘密の階段は、この後ろに出る。 | Hide behind it, or climb on it to make a speech.<br>後ろに隠れる。上に乗って演説する。 |
 | **b** | The great chandelier. Its rope is tied to a pillar.<br>大きなシャンデリア。ロープは柱に結んである。 | Drop it, or swing on it.<br>落とす。ぶら下がって飛ぶ。 |
 | **c** | The table of coronation cakes<br>お祝いのケーキのテーブル | Throw them. Slippery, too!<br>投げる。床もすべる！ |
 | **d** | The organ<br>オルガン | So loud that Malvane covers his ears.<br>うるさくて、マルベインが耳をふさぐ。 |
 | **6** | The guests and the twenty guards. The main door is behind them.<br>お客と20人の兵士。後ろに正面の扉がある。 | Convince them, and they will help.<br>説得すれば、手伝ってくれる。 |
-| **H. Trap: the trapdoor**<br>**わな：落とし戸** | The king used it for boring visitors. The handle is on the throne.<br>王様が、話の長いお客に使っていた。レバーは玉座にある。 | It drops you into the lake, where Tiny catches you. Malvane does not know about it: if he falls in, fill 2 slices of his circle!<br>湖に落ちるけれど、タイニーが受け止めてくれる。マルベインは知らない。落とせば、円を2切れぬれる！ |
+| **H. Trap: the trapdoor**<br>**わな：落とし戸** | Old King Assad used it for boring visitors. The handle is on the throne.<br>アサド王が、話の長いお客に使っていた。レバーは玉座にある。 | It drops you into the lake, where Tiny catches you. Malvane does not know about it: if he falls in, fill 2 slices of his circle!<br>湖に落ちるけれど、タイニーが受け止めてくれる。マルベインは知らない。落とせば、円を2切れぬれる！ |

@@ -16,12 +16,12 @@ A low stone cell under a castle at night. A single barred window high in the wal
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
-The heavy door slams shut. You are in a cold cell under Highmoor Castle. The guards have taken everything: your weapons, your bags, even your sandwiches. “The royal crown is gone,” says the captain, “and you were the last visitors. Your trial is at sunrise.”
+The heavy door slams shut. You are in a cold cell under Highmoor Castle. The guards have taken everything: your weapons, your bags, even your sandwiches. “The royal crown is gone,” says the captain, “and you were the last people to see it!”
 
 **But you did not do it! In the corner, cold air blows up through an old grate under the straw. Can you get out before sunrise?**
 
 GM読み上げ文 — 日本語
-重い扉がガシャンと閉まります。ここはハイムーア城の地下にある、寒い牢屋です。武器も、かばんも、サンドイッチまで、全部兵士に取り上げられてしまいました。「王家の冠が消えた。最後に城へ来たのはお前たちだ。裁判は日の出とともに始まる」と隊長が言います。
+重い扉がガシャンと閉まります。ここはハイムーア城の地下にある、寒い牢屋です。武器も、かばんも、サンドイッチまで、全部兵士に取り上げられてしまいました。「王家の冠が消えた。最後に見たのはお前たちだ！」と隊長が言います。
 
 **でも、あなたたちはやっていません！ すみのわらの下に古い鉄格子があり、冷たい風が吹き上げてきます。日の出までに抜け出せるでしょうか？**
 ```
@@ -31,15 +31,15 @@ GM読み上げ文 — 日本語
 ```text
 Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
 
-A handsome young man of about twenty stands outside a barred cell door in a stone corridor, holding a candlestick. He has neat blond hair, a white and gold court coat and a violet ring. His smile is polite but cold. On the wall behind him, his candle shadow is subtly wrong: tall and thin, with a pointed hat. Show the scene from inside the cell, with the bars in the foreground.
+A handsome young man of about twenty stands outside a barred cell door in a stone corridor, holding a candlestick. He has neat blond hair, a white and gold court coat and a violet ring. He is laughing at the prisoners, proud and cold. On the wall behind him, his candle shadow is subtly wrong: tall and thin, with a pointed hat. Show the scene from inside the cell, with the bars in the foreground.
 
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
-Footsteps. A young man in white and gold stops outside your cell and smiles. “I am Prince Leo. How sad! You came all this way for my coronation. Do not worry, my father has ordered a new crown. At sunrise there will be a very short trial, and then I will be king.” He walks away, humming.
+Footsteps. Prince Leo, in white and gold, stops outside your cell and laughs at you. “How crazy of you, to think you could steal our crown! I showed it to you in good faith! I should kill you, but I am generous. Confess where it is, and you will be free. If not, you will be hanged tomorrow. I can be crowned with a crown that is not magic, anyway.” He walks away, humming.
 
 GM読み上げ文 — 日本語
-足音が近づきます。白と金の服を着た若者が牢屋の前で立ち止まり、にっこり笑います。「私はレオ王子だ。気の毒に！ わざわざ私の戴冠式に来てくれたのにね。心配はいらないよ。父上が新しい冠を用意してくださった。日の出になったら、とても短い裁判をして、それから私が王になるんだ。」王子は鼻歌を歌いながら去っていきます。
+足音が近づきます。白と金の服を着たレオ王子が牢屋の前で立ち止まり、あなたたちを見て笑います。「われらの冠をぬすもうとは、どうかしているな！ 信じて見せてやったのに！ 殺してもいいところだが、私は心が広い。冠のある場所を白状すれば、自由にしてやろう。言わなければ、明日しばり首だ。どうせ、魔法のない冠でも王にはなれるのだからな。」王子は鼻歌を歌いながら去っていきます。
 ```
 
 ## 3. The skeleton guard / 骸骨の番兵
@@ -127,17 +127,17 @@ GM読み上げ文 — 日本語
 ```text
 Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
 
-A grand castle throne room at the first light of dawn, with tall windows, red banners and a great iron chandelier held by a rope. An old, kind-looking king with a white beard sits on the throne, looking worried. Beside him, a handsome blond young man in white and gold kneels, ready to be crowned. Guards and guests in fine clothes stand on both sides. View from behind a half-open tapestry.
+A grand castle throne room at the first light of dawn, with tall windows, red banners and a great iron chandelier held by a rope. The throne is empty, with a black ribbon for the late king. In front of it, an old, kind-looking chancellor with a white beard and thick glasses lifts a new golden crown. A handsome blond young man in white and gold kneels before him, ready to be crowned. Guards and guests in fine clothes stand on both sides. View from behind a half-open tapestry.
 
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
-A secret stair, a dusty curtain, and suddenly, light! The throne room is full of people. The first sun shines through the windows. The false prince kneels in front of the old king, who lifts a shiny new crown.
+A secret stair, a dusty curtain, and suddenly, light! The throne room is full of people. The first sun shines through the windows. The false prince kneels in front of the old chancellor, who lifts a shiny new crown.
 
 **“Wait!” The false prince sees you. “Guards! The thieves have escaped!” Everybody looks at you. What do you say? What do you do?**
 
 GM読み上げ文 — 日本語
-秘密の階段をのぼり、ほこりだらけのカーテンを開けると、まぶしい光！ 玉座の間は人でいっぱいです。窓から朝日がさしこみます。にせものの王子が年老いた王の前にひざまずき、王はぴかぴかの新しい冠を持ち上げます。
+秘密の階段をのぼり、ほこりだらけのカーテンを開けると、まぶしい光！ 玉座の間は人でいっぱいです。窓から朝日がさしこみます。にせものの王子が年老いた大臣の前にひざまずき、大臣はぴかぴかの新しい冠を持ち上げます。
 
 **にせものの王子があなたたちに気づきます。「兵士たち！ どろぼうが逃げたぞ！」みんなが、あなたたちを見ます。何と言いますか？ どうしますか？**
 ```
