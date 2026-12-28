@@ -57,7 +57,7 @@ You also need pencils and dice: D4, D6, D8, D10, D12 and D20.
 
 Two partial successes by different players on the same problem make a full success.
 
-Fights use the same rolls. One success beats a small enemy; a big one has a circle of slices to fill. Enemies never roll, and nobody dies.
+Fights use the same rolls. One success beats a small enemy; a big one takes teamwork, and the GM decides when it has had enough. Enemies never roll, and nobody dies.
 
 Playing the same character in a new adventure? Improve one stat by one level (up to 4), but keep the same special skill. You keep your rewards, and stress goes back to 0.
 

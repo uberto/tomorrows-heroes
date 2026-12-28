@@ -91,8 +91,8 @@ There is one big fight in this adventure, at the end, and another if the party f
 
 この冒険の大きな戦いは、最後の1つです。骸骨の番兵と戦うなら2つになります。ルールブックの「戦い」のルール（9章）を使います。必要なことは、これだけです。
 
-- **6 or more:** it works. Fill 2 slices of a big enemy’s circle.<br>**6以上：** うまくいく。大きな敵の円を2切れぬる。
-- **4–5:** it works, but the enemy does something too. Fill 1 slice.<br>**4〜5：** うまくいくが、敵にも何かされる。1切れぬる。
+- **6 or more:** it works, and nothing goes wrong.<br>**6以上：** うまくいく。困ったことも起きない。
+- **4–5:** it works, but the enemy does something too.<br>**4〜5：** うまくいくが、敵にも何かされる。
 - **1–3:** it does not work, and the enemy does something. Choose from its list.<br>**1〜3：** うまくいかず、敵に何かされる。敵のリストから選ぶ。
 - **The players are losing?** Send help: Clatterby (if they are friends), the mice, or the walking armour, which has finally climbed the stairs.<br>**負けそうなときは、** 助けを送りましょう。クラタビー（友だちになった場合）、ネズミたち、やっと階段を上ってきた鎧など。
 
@@ -186,9 +186,9 @@ Clatterby gives them his huge ring of keys (weight 1). There are a hundred, they
 
 ### If they fight him / 戦うなら
 
-The troll or the Hero can beat him, even without a weapon. He is a tough enemy: 4 slices. When he does something, he pushes them back, or throws his own hand at them. When he is beaten, he falls into a heap of bones. They get his **sword** (0) and his **helmet** (1), but **no keys**: the ring falls down a deep crack in the floor. He will not help them later. His skull only grumbles: “The other prince was much more polite!”
+The troll or the Hero can beat him, even without a weapon. One hit is not enough: his bones jump back together until two or three good ideas have worked. When he does something, he pushes them back, or throws his own hand at them. When he is beaten, he falls into a heap of bones. They get his **sword** (0) and his **helmet** (1), but **no keys**: the ring falls down a deep crack in the floor. He will not help them later. His skull only grumbles: “The other prince was much more polite!”
 
-トロールか勇者なら、武器がなくても倒せます。手ごわい敵で、円は4切れです。敵の番では、腕で押し返すか、自分の手を投げつけてきます。倒すと、ばらばらの骨の山になります。**剣**（0）と**兜**（1）が手に入りますが、**かぎはもらえません**。かぎ束は、床の深い割れ目に落ちてしまいます。あとで助けにも来てくれません。頭の骨が、ぶつぶつ言うだけです。「もう一人の王子のほうが、ずっと礼儀正しかった！」
+トロールか勇者なら、武器がなくても倒せます。1回では倒せません。よいアイデアが2つか3つうまくいくまで、骨は元にもどります。敵の番では、腕で押し返すか、自分の手を投げつけてきます。倒すと、ばらばらの骨の山になります。**剣**（0）と**兜**（1）が手に入りますが、**かぎはもらえません**。かぎ束は、床の深い割れ目に落ちてしまいます。あとで助けにも来てくれません。頭の骨が、ぶつぶつ言うだけです。「もう一人の王子のほうが、ずっと礼儀正しかった！」
 
 ### What he knows / 知っていること
 
@@ -300,9 +300,9 @@ Leo knows that his father is dead: Malvane told him. He thinks that Malvane kill
 
 ### Make a plan / 作戦を立てる
 
-Leo knows a secret stair from his cell to a curtain behind the throne. Give the players a few minutes to plan. Who carries the crown? Who protects Leo? Reward a good plan: each clever part of it fills 1 slice of Malvane’s circle before the fight, up to 2.
+Leo knows a secret stair from his cell to a curtain behind the throne. Give the players a few minutes to plan. Who carries the crown? Who protects Leo? Reward a good plan: if it is clever, it surprises Malvane, and the first thing they try in the fight just works, without a roll.
 
-レオは、この牢屋から玉座の後ろのカーテンまで続く秘密の階段を知っています。プレイヤーに数分間、作戦を考えてもらいましょう。冠は誰が持つ？ レオは誰が守る？ よい作戦にはごほうびを。うまい工夫1つにつき、戦いの前にマルベインの円を1切れぬれます（2切れまで）。
+レオは、この牢屋から玉座の後ろのカーテンまで続く秘密の階段を知っています。プレイヤーに数分間、作戦を考えてもらいましょう。冠は誰が持つ？ レオは誰が守る？ よい作戦にはごほうびを。うまい作戦ならマルベインは不意をつかれ、戦いで最初に試すことは、判定なしで成功します。
 
 **Can the armour come too?** Yes, but it is too big for the secret stair. It must go the long way round, very slowly. It arrives in the middle of the final fight, when the players need help.
 
@@ -356,14 +356,14 @@ If a roll fails, the guards run at the party, and another player gets a turn to 
 
 | MALVANE / マルベイン | |
 |---|---|
-| **Size**<br>**大きさ** | Main villain: a circle with 2 slices for each player, and at least 6.<br>一番の悪役。円はプレイヤー1人につき2切れ（最低6切れ）。 |
+| **Strength**<br>**強さ** | Main villain: he is too strong for one hero. Each success takes something away from him: his hat, his balance, his staff. He is beaten when everybody has helped.<br>一番の悪役。一人では勝てない。成功するたびに、帽子、バランス、杖など、何かを失う。全員が活躍したら、勝負がつく。 |
 | **Weak points**<br>**弱点** | He loves his own voice: ask him a question and he makes a speech. His magic comes from the stone in his staff.<br>自分の声が大好き。質問すると演説を始める。魔法の力は、杖の石から出ている。 |
 | **What he can do**<br>**敵がすること** | Your weapon turns into a fish for one turn. / Your boots stick to the floor: lose a turn. / Five Malvanes appear, but only one has a shadow. / A purple bang: take 1 stress.<br>武器が1回だけ魚になる。／靴が床にくっついて1回休み。／マルベインが5人にふえる。影があるのは一人だけ。／紫の爆発で、ストレスが1増える。 |
 
 ### Things to use in the room / 部屋にある物
 
 - A great chandelier on a rope, long red carpets, a table of coronation cakes, tall curtains, a very loud organ, twenty confused guards.<br>ロープでつるした大きなシャンデリア、長い赤いじゅうたん、お祝いのケーキのテーブル、長いカーテン、とても大きな音のオルガン、とまどっている兵士20人。
-- **When his circle is half full,** Malvane jumps onto the chandelier and throws cakes. This is a good moment for old friends to arrive.<br>**円が半分ぬれたら、** マルベインはシャンデリアに飛び乗り、ケーキを投げてきます。ここで仲間が助けに来ると盛り上がります。
+- **In the middle of the fight,** Malvane jumps onto the chandelier and throws cakes. This is a good moment for old friends to arrive.<br>**戦いの途中で、** マルベインはシャンデリアに飛び乗り、ケーキを投げてきます。ここで仲間が助けに来ると盛り上がります。
 
 ## 9. Optional: the mouse library / 9. 追加：ネズミの図書館
 
@@ -417,7 +417,7 @@ Madam Pip lends them a book called “Secrets of the Royal Crown” (weight 0). 
 |---|---|
 | The party is caught.<br>一行がつかまる。 | They go to another cell, deeper down. It is a shortcut!<br>もっと下の牢屋に入れられる。実は近道！ |
 | They want to leave the castle.<br>城から逃げようとする。 | The only way out goes through the armour hall, past the singing.<br>出口は鎧の広間の先だけ。歌声の前を通る。 |
-| Malvane is winning.<br>マルベインが勝ちそう。 | Friends arrive, and they fill 2 slices.<br>仲間が助けに来る。円を2切れぬる。 |
+| Malvane is winning.<br>マルベインが勝ちそう。 | Friends arrive, and Malvane has to deal with them too.<br>仲間が助けに来る。マルベインは、そちらの相手もしなければならない。 |
 | They do not want to fight.<br>戦いたくない。 | Breaking the stone in his staff ends the battle too.<br>杖の石をこわしても、戦いは終わる。 |
 
 > **THE LAST WORD / 最後に**

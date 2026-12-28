@@ -244,11 +244,11 @@ A fight works like any other action. There is no turn order, and there are no hi
 2. **The GM warns you.** “If it goes wrong, it may grab your axe!” You can still change your mind.<br>**GMが危険を伝える。** 「失敗したら、オノを取られるかも！」聞いてから、作戦を変えてもかまいません。
 3. **Roll the stat die,** or a D12 for your special skill.<br>**能力値のダイスを振る。** 特別な力ならD12です。
 
-| ROLL / 出目 | WHAT HAPPENS / 結果 | BIG ENEMY / 大きな敵 |
-|---|---|---|
-| 6 or more<br>6以上 | You do it, and nothing goes wrong.<br>うまくいく。困ったことも起きない。 | Fill 2 slices<br>2切れぬる |
-| 4–5 | You do it, but the enemy does something too.<br>うまくいくが、敵にも何かされる。 | Fill 1 slice<br>1切れぬる |
-| 1–3 | You do not do it, and the enemy does something.<br>うまくいかず、敵に何かされる。 | – |
+| ROLL / 出目 | WHAT HAPPENS / 結果 |
+|---|---|
+| 6 or more<br>6以上 | You do it, and nothing goes wrong.<br>うまくいく。困ったことも起きない。 |
+| 4–5 | You do it, but the enemy does something too.<br>うまくいくが、敵にも何かされる。 |
+| 1–3 | You do not do it, and the enemy does something.<br>うまくいかず、敵に何かされる。 |
 
 The enemy never rolls. It only acts when a player rolls 5 or less. You can improve a bad result with a stress throw, as always (section 4).
 
@@ -257,8 +257,8 @@ The enemy never rolls. It only acts when a player rolls 5 or less. You can impro
 ### SMALL AND BIG ENEMIES / 小さな敵と大きな敵
 
 - **Small enemies,** like a goblin or a guard, are out of the fight after one success, even a partial one.<br>**小さな敵**（ゴブリンや兵士など）は、1回の成功で倒せます。部分成功でもかまいません。
-- **Big enemies** get a circle, cut into slices like a pizza. When all the slices are full, the enemy is beaten. Use 4 slices for a tough enemy and 6 for a dangerous one. For the main villain, use 2 slices for each player, and at least 6.<br>**大きな敵**には、ピザのように切り分けた円をかきます。全部ぬったら勝ちです。手ごわい敵は4切れ、危険な敵は6切れ。一番の悪役は、プレイヤー1人につき2切れ（最低6切れ）です。
-- **A really clever idea** fills 1 extra slice.<br>**とてもよいアイデア**なら、1切れ多くぬれます。
+- **Big enemies** are too strong for one hit. Each success changes something: the enemy loses its weapon, gets stuck, gets tired or gets scared. The GM says what is different now, and decides when the enemy has had enough. A good moment is when everybody has helped.<br>**大きな敵**は、1回の成功では倒せません。成功するたびに、何かが変わります。武器を落とす、動けなくなる、疲れる、こわがるなど。GMは何が変わったかを話し、いつ勝負がつくかを決めます。全員が活躍したころが、ちょうどよいタイミングです。
+- **A really clever idea** can end the fight at once.<br>**とてもよいアイデア**なら、すぐに勝負がつくこともあります。
 - **Beaten does not mean dead.** The enemy runs away, falls asleep, gives up, or says sorry. The players decide how it ends.<br>**勝っても、殺すわけではありません。** 敵は逃げる、眠る、降参する、あやまるなど。どう終わるかは、プレイヤーが決めます。
 
 ### WHAT THE ENEMY CAN DO / 敵がすること
@@ -277,13 +277,13 @@ A shield or heavy armour stops one hurt in each fight. Rest or a healing potion 
 
 ### EXAMPLE: THE GIANT CRAB / 例：巨大ガニ
 
-A giant crab blocks the bridge. It is tough, so the GM draws a circle with 4 slices.
+A giant crab blocks the bridge. It is too big to beat with one hit.
 
-巨大なカニが橋をふさいでいます。手ごわいので、GMは4切れの円をかきます。
+巨大なカニが橋をふさいでいます。大きいので、1回の成功では倒せません。
 
-- **Dwarf:** “I hit it with my axe!” Strength 3 = D8. A 4: 1 slice, but the crab grabs the axe.<br>**ドワーフ：** 「オノでなぐる！」力3＝D8。出目は4。1切れぬるが、カニにオノをつかまれる。
-- **Elf:** “I shoot the claw, so it lets go!” Dexterity 3 = D8. A 7: 2 slices, and the dwarf gets the axe back.<br>**エルフ：** 「はさみを撃って、放させる！」器用さ3＝D8。出目は7。2切れぬり、ドワーフはオノを取り返す。
-- **Thief:** “I tickle it under the shell!” Dexterity 3 = D8. A 5: the last slice! The crab runs away giggling, but the thief falls into the water.<br>**盗賊：** 「こうらの下をくすぐる！」器用さ3＝D8。出目は5。最後の1切れ！ カニは笑いながら逃げるが、盗賊は水に落ちる。
+- **Dwarf:** “I hit it with my axe!” Strength 3 = D8. A 4: the shell cracks, but the crab grabs the axe.<br>**ドワーフ：** 「オノでなぐる！」力3＝D8。出目は4。こうらにひびが入るが、カニにオノをつかまれる。
+- **Elf:** “I shoot the claw, so it lets go!” Dexterity 3 = D8. A 7: the claw opens, and the dwarf gets the axe back. Now the crab is worried.<br>**エルフ：** 「はさみを撃って、放させる！」器用さ3＝D8。出目は7。はさみが開き、ドワーフはオノを取り返す。カニは不安になってきた。
+- **Thief:** “I tickle it under the shell!” Dexterity 3 = D8. A 5: that is enough for the crab! It runs away giggling, but the thief falls into the water.<br>**盗賊：** 「こうらの下をくすぐる！」器用さ3＝D8。出目は5。カニはもう降参！ 笑いながら逃げるが、盗賊は水に落ちる。
 
 ## 10. Example scene: crossing the river / 10. 例：川を渡ろう
 

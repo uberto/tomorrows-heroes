@@ -172,4 +172,4 @@ Draw the whole room at once, when the party opens the curtain. This map is for t
 | **c** | The table of coronation cakes<br>お祝いのケーキのテーブル | Throw them. Slippery, too!<br>投げる。床もすべる！ |
 | **d** | The organ<br>オルガン | So loud that Malvane covers his ears.<br>うるさくて、マルベインが耳をふさぐ。 |
 | **6** | The guests and the twenty guards. The main door is behind them.<br>お客と20人の兵士。後ろに正面の扉がある。 | Convince them, and they will help.<br>説得すれば、手伝ってくれる。 |
-| **G. Trap: the trapdoor**<br>**わな：落とし戸** | Old King Assad used it for boring visitors. The handle is on the throne.<br>アサド王が、話の長いお客に使っていた。レバーは玉座にある。 | It drops you into the castle laundry, on a mountain of dirty sheets. Malvane does not know about it: if he falls in, fill 2 slices of his circle!<br>城の洗濯場の、よごれたシーツの山に落ちる。マルベインは知らない。落とせば、円を2切れぬれる！ |
+| **G. Trap: the trapdoor**<br>**わな：落とし戸** | Old King Assad used it for boring visitors. The handle is on the throne.<br>アサド王が、話の長いお客に使っていた。レバーは玉座にある。 | It drops you into the castle laundry, on a mountain of dirty sheets. Malvane does not know about it: if he falls in, he comes back wet, angry and without his hat!<br>城の洗濯場の、よごれたシーツの山に落ちる。マルベインは知らない。落とせば、ぬれて、怒って、帽子なしでもどってくる！ |
