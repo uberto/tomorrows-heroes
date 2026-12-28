@@ -9,25 +9,30 @@
 <div class="box"><h2>STATS <span>{能力値|のうりょくち}</span></h2>
 <table class="stats"><tr class="h"><td></td><td>D4</td><td>D6</td><td>D8</td><td>D10</td></tr>{{stats}}</table>
 <table class="key"><tr><td><b>1–3</b></td><td><b>4–5</b></td><td><b>6+</b></td></tr>
-<tr><td>Failure<br>失敗</td><td>Partial success<br>部分成功</td><td>Full success<br>成功</td></tr></table></div>
+<tr><td>Failure<br>失敗</td><td>Partial success<br>部分成功</td><td>Full success<br>成功</td></tr></table>
+<p class="s"><b>2 players, 2 partial successes = full success!</b><br><b>二人の部分成功で、成功！</b><br>Or try a stress throw. または、ストレス{判定|はんてい}をしよう。</p></div>
 <div class="box"><h2>SKILLS <span>{特技|とくぎ}</span></h2>
 <p class="s"><i>You have all of these, all the time.</i> 全部、いつでも使える。</p>{{skills}}</div>
 <div class="box items"><h2>ITEMS CARRIED <span>持ち物</span></h2>
-<p class="s"><i>Tick items at any time, up to a total weight of 4. You can swap them only at a shop.</i><br>いつでも選べる。重さは合計4まで。{交換|こうかん}はお店でだけ。</p>
+<p class="s"><i>Tick at any time, up to weight <b>{{max_weight}}</b>. Swap only at a shop.</i><br>いつでも選べる。重さは合計<b>{{max_weight}}</b>まで。{交換|こうかん}はお店でだけ。</p>
 <table><tr class="h"><td></td><td></td><td>WEIGHT 重さ</td></tr>{{items}}</table>
 <p class="s"><i>Bought at a shop:</i> お店で買った物</p><hr><hr></div>
 </div>
 <div class="col">
 <div class="box draw"><h2>DRAW YOUR CHARACTER <span>キャラクターをかこう</span></h2></div>
-<div class="box"><h2>SPECIAL SKILL <span>特別な力</span></h2>
-<p class="s"><i>Choose only one, at any time. Then use it as often as you like.</i><br>いつでも一つだけ選べる。選んだら、何度でも使える。</p>{{special}}</div>
+<div class="box story"><h2>BACKGROUND <span>キャラクターの物語</span></h2>
+<p class="s"><i>Where are you from? Your dream?</i> どこから来た？ {夢|ゆめ}は？</p><hr><hr><hr></div>
+<div class="box"><h2>SPECIAL SKILL <span>特別な力</span> <em>D12</em></h2>
+<p class="s"><i>Choose only one, at any time. Roll a <b>D12</b> each time you use it.</i><br>いつでも一つだけ選べる。使うたびに<b>D12</b>をふる。</p>{{special}}</div>
 <div class="box rewards"><h2>REWARDS <span>ごほうび</span></h2>
-<p class="s"><i>From your adventures. They have no weight.</i> {冒険|ぼうけん}でもらった物。重さは数えない。</p><hr><hr></div>
-<div class="box"><h2>STRESS <span>ストレス</span></h2>
-<div class="stress"><i></i><i></i><i></i><i></i><i></i></div>
-<p class="s"><b>Stress throw:</b> after a bad roll, you can make the result one step better. Then roll a D6:<br><b>ストレス{判定|はんてい}：</b>結果が悪いとき、1{段階|だんかい}よくできる。そのあとD6をふる。</p>
-<table class="key"><tr><td><b>1–2</b></td><td><b>3–4</b></td><td><b>5–6</b></td></tr><tr><td>+2 stress</td><td>+1 stress</td><td>0</td></tr></table>
-<p class="s"><b>Burnout:</b> above 5 stress, you skip some turns and your friends must protect you.<br><b>{燃|も}えつき：</b>ストレスが5をこえたら、何回か休み。仲間に守ってもらおう。</p></div>
+<p class="s"><i>From adventures, no weight.</i> {冒険|ぼうけん}でもらった物。重さなし。</p><hr><hr></div>
+<div class="box"><h2>STRESS <span>ストレス</span> <strong class="stress"><i></i><i></i><i></i><i></i><i></i></strong></h2>
+<p class="s"><b>Stress throw:</b> make a bad result one step better, then roll a D6.<br><b>ストレス{判定|はんてい}：</b>結果を1{段階|だんかい}よくして、D6をふる。</p>
+<p class="s throw"><span><b>1–2:</b> +2 stress</span><span><b>3–4:</b> +1 stress</span><span><b>5–6:</b> 0</span></p>
+<p class="s"><b>Burnout:</b> above 5, skip some turns. Your friends protect you.<br><b>{燃|も}えつき：</b>5をこえたら何回か休み。仲間が守ってくれる。</p></div>
+<div class="box damage"><h2>DAMAGE <span>けが</span> <small>2 = out until a friend helps<br>2つで休み。仲間を待とう</small></h2>
+<div><b>1</b><u></u></div>
+<div><b>2</b><u></u></div></div>
 </div>
 </div>
 <footer>{{copyright}}</footer>

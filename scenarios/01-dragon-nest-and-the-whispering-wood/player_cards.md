@@ -6,9 +6,9 @@
 
 [Open the offline GM gallery / GM用ギャラリー](player_cards/GM.html) · [Print all nine cards / 9枚を印刷](player_cards_en_ja.pdf)
 
-Open the gallery locally and share only the selected card tab. Each scene also has an art-only view. Cards 4–7 can be played in any order. Keep the gallery and PDF thumbnails private.
+Open the gallery locally and share only the selected card tab. Each scene also has an art-only view. Cards 4–7 can be played in any order, and each one ends with a request to the party. Card 7 is optional. Keep the gallery and PDF thumbnails private.
 
-ギャラリーを端末で開き、選んだカードのタブだけを共有してください。絵だけを表示することもできます。4〜7の場面は順不同です。一覧やPDFのサムネイルはプレイヤーに見せないでください。
+ギャラリーを端末で開き、選んだカードのタブだけを共有してください。絵だけを表示することもできます。4〜7の場面は順不同で、最後に冒険者へのお願いが書いてあります。7は省略できます。一覧やPDFのサムネイルはプレイヤーに見せないでください。
 
 1. [Greenbell Village / グリーンベル村](player_cards/cards/01.png)
 2. [Chief Alder / オルダー村長](player_cards/cards/02.png)

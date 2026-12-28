@@ -6,6 +6,7 @@ Handles just the Markdown these books use: headings, paragraphs, lists, tables, 
 """
 import html
 import json
+import math
 import os
 import re
 import shutil
@@ -37,6 +38,57 @@ def cells(row):
     return [c.strip() for c in row.strip().strip("|").split("|")]
 
 
+def map_svg(rows):
+    """Draw a dungeon map from text, one character per square.
+
+    #  rock       .  floor     ~  water      + door   ? secret door
+    <> stairs     @  grate     *  something to find   % armour   o pillar
+    1-9 places    A-Z traps    a-n people and things
+    """
+    size, out, over = 20, [], []
+    at = lambda x, y: rows[y][x] if 0 <= y < len(rows) and 0 <= x < len(rows[y]) else "#"
+    for y, row in enumerate(rows):
+        for x, c in enumerate(row):
+            if c == "#":
+                continue
+            px, py = x * size, y * size
+            cx, cy = px + size / 2, py + size / 2
+            out.append(f'<rect x="{px}" y="{py}" width="{size}" height="{size}" fill="{"#cfe3ee" if c == "~" else "#fff"}" stroke="#c9c9c9" stroke-width=".7"/>')
+            for dx, dy, line in ((0, -1, (px, py, px + size, py)), (0, 1, (px, py + size, px + size, py + size)),
+                                 (-1, 0, (px, py, px, py + size)), (1, 0, (px + size, py, px + size, py + size))):
+                if at(x + dx, y + dy) == "#":
+                    over.append('<line x1="{}" y1="{}" x2="{}" y2="{}" stroke="#222" stroke-width="2.6" stroke-linecap="round"/>'.format(*line))
+                elif c != "~" and at(x + dx, y + dy) == "~":
+                    over.append('<line x1="{}" y1="{}" x2="{}" y2="{}" stroke="#4d86a3" stroke-width="2"/>'.format(*line))
+            label = lambda color="#fff", dy=4.6, text=c: f'<text x="{cx}" y="{cy + dy}" fill="{color}" font-size="13" font-weight="700" text-anchor="middle">{text}</text>'
+            across = at(x - 1, y) != "#" or at(x + 1, y) != "#"
+            if c == "~":
+                over.append(f'<path d="M{px + 4} {cy} q3 -4 6 0 t6 0" fill="none" stroke="#7fa9c0" stroke-width="1.2"/>')
+            elif c in "+?":
+                w, h = (14, 16) if c == "?" else (8, size) if across else (size, 8)
+                over.append(f'<rect x="{cx - w / 2}" y="{cy - h / 2}" width="{w}" height="{h}" fill="{"#8a5a2b" if c == "+" else "#fff"}" stroke="#222" stroke-width="1.6"/>')
+                if c == "?":
+                    over.append(label("#b3261e", text="S"))
+            elif c in "<>":
+                over += [f'<line x1="{px + 3}" y1="{py + k}" x2="{px + size - 3}" y2="{py + k}" stroke="#555" stroke-width="1.6"/>' for k in (3, 8, 13, 18)]
+            elif c == "@":
+                over += [f'<path d="M{px + k} {py + 3} v14 M{px + 3} {py + k} h14" stroke="#222" stroke-width="1.6"/>' for k in (4, 10, 16)]
+            elif c == "*":
+                points = " ".join(f"{cx + r * math.sin(i * math.pi / 5):.1f},{cy - r * math.cos(i * math.pi / 5):.1f}" for i, r in enumerate([8, 3.4] * 5))
+                over.append(f'<polygon points="{points}" fill="#e0a100" stroke="#222"/>')
+            elif c == "%":
+                over.append(f'<path d="M{cx - 6} {cy + 7} v-7 a6 7 0 0 1 12 0 v7 z" fill="#9aa3ad" stroke="#222" stroke-width="1.2"/><path d="M{cx - 4} {cy} h8" stroke="#222" stroke-width="2"/>')
+            elif c == "o":
+                over.append(f'<circle cx="{cx}" cy="{cy}" r="7" fill="#222"/>')
+            elif c.isdigit() or c.isupper():
+                over += [f'<circle cx="{cx}" cy="{cy}" r="9.3" fill="{"#1f3557" if c.isdigit() else "#b3261e"}"/>', label()]
+            elif c.islower():
+                over += [f'<rect x="{px + 1.5}" y="{py + 1.5}" width="17" height="17" rx="2" fill="#666"/>', label()]
+    width, height = max(map(len, rows)) * size, len(rows) * size
+    return (f'<svg class="map" viewBox="-2 -2 {width + 4} {height + 4}" xmlns="http://www.w3.org/2000/svg">'
+            f'<rect x="-2" y="-2" width="{width + 4}" height="{height + 4}" fill="#dcd6ca"/>{"".join(out + over)}</svg>')
+
+
 def markdown(text, before_first_section=True):
     out = []
     for block in re.split(r"\n\s*\n", text.strip()):
@@ -52,6 +104,8 @@ def markdown(text, before_first_section=True):
             else:
                 before_first_section = False
             out.append(f"<h{level}>{title}</h{level}>")
+        elif first == "```map":
+            out.append(map_svg(lines[1:-1]))
         elif first.startswith(">"):
             out.append("<blockquote>" + markdown("\n".join(re.sub(r"^> ?", "", l) for l in lines), False) + "</blockquote>")
         elif first.startswith("|"):
@@ -86,7 +140,7 @@ def character_sheets():
     sheets = []
     for n, c in enumerate(characters, 1):
         values = {
-            "n": n, "total": len(characters), "copyright": COPYRIGHT,
+            "n": n, "total": len(characters), "copyright": COPYRIGHT, "max_weight": c["max_weight"],
             "en": c["en"], "ja": c["ja"], "intro_en": c["intro_en"], "intro_ja": c["intro_ja"],
             "weapon_en": c["weapon"][0], "weapon_ja": c["weapon"][1],
             "weakness_en": c["weakness"][0], "weakness_ja": c["weakness"][1],
@@ -107,15 +161,19 @@ def document(title, page, body):
             f'<meta name="author" content="Uberto Barbini"><style>{page}\n{css}</style></head><body>{body}</body></html>')
 
 
-def write_pdf(content, target):
+def chrome_path():
     chrome = os.environ.get("CHROME") or shutil.which("google-chrome") or shutil.which("chromium")
     if not chrome:
         raise SystemExit("Google Chrome not found: set CHROME to its path")
+    return chrome
+
+
+def write_pdf(content, target):
     with tempfile.TemporaryDirectory() as tmp:
         page = Path(tmp, "page.html")
         page.write_text(content, encoding="utf-8")
         pdf = Path(tmp, "out.pdf")
-        subprocess.run([chrome, "--headless", "--disable-gpu", f"--user-data-dir={tmp}/profile", "--no-pdf-header-footer",
+        subprocess.run([chrome_path(), "--headless", "--disable-gpu", f"--user-data-dir={tmp}/profile", "--no-pdf-header-footer",
                         f"--print-to-pdf={pdf}", page.as_uri()], check=True, capture_output=True, timeout=120)
         shutil.copyfile(pdf, ROOT / target)
     print("built", target)
@@ -125,6 +183,10 @@ if __name__ == "__main__":
     write_pdf(book("rules/rulebook.md", "Tomorrow's Heroes: Rulebook", "rulebook",
                    "TOMORROW'S HEROES / 明日のヒーローたち"), "rules/rulebook_en_ja.pdf")
     write_pdf(character_sheets(), "characters/character_sheets_en_ja.pdf")
-    folder = "scenarios/01-dragon-nest-and-the-whispering-wood"
-    write_pdf(book(f"{folder}/gm_booklet.md", "Tomorrow's Heroes: The Dragon Nest and the Whispering Wood", "adventure",
-                   "TOMORROW'S HEROES / 明日のヒーローたち"), f"{folder}/gm_booklet_en_ja.pdf")
+    for folder, title in (("scenarios/01-dragon-nest-and-the-whispering-wood", "The Dragon Nest and the Whispering Wood"),
+                          ("scenarios/02-the-false-prince", "The False Prince")):
+        write_pdf(book(f"{folder}/gm_booklet.md", f"Tomorrow's Heroes: {title}", "adventure",
+                       "TOMORROW'S HEROES / 明日のヒーローたち"), f"{folder}/gm_booklet_en_ja.pdf")
+        if (ROOT / folder / "gm_maps.md").exists():
+            write_pdf(book(f"{folder}/gm_maps.md", f"Tomorrow's Heroes: {title}, GM maps", "adventure",
+                           "TOMORROW'S HEROES / 明日のヒーローたち"), f"{folder}/gm_maps_en_ja.pdf")

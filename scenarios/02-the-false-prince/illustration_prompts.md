@@ -1,0 +1,183 @@
+# The False Prince — Illustration prompts / イラスト制作のためのプロンプト
+
+**GM and artists only / GM・制作者用**
+
+One block per card. The pictures do not exist yet: save each one as `player_cards/art/01.png` to `09.png` (2:1, without text), then run `python3 tools/build_cards.py 2`. The text in **bold** is the request or the goal. Keep Prince Leo's face the same on cards 2, 6 and 7.
+
+カード1枚につき1ブロックです。絵はまだありません。文字のない2:1の絵を`player_cards/art/01.png`〜`09.png`として保存し、`python3 tools/build_cards.py 2`を実行してください。**太字**は、お願いや目的です。2・6・7枚目のレオ王子は同じ顔にしてください。
+
+## 1. The cell / 地下牢
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+A low stone cell under a castle at night. A single barred window high in the wall lets in a thin beam of moonlight. Clean straw covers the floor, with a wooden bucket, a bent spoon and a folded blanket. In the corner, half hidden by straw, is an old iron grate in the floor, and a faint draught lifts a few straws above it. Through the bars of the door, a warm lantern glows in the corridor. Show no people.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+The heavy door slams shut. You are in a cold cell under Highmoor Castle. The guards have taken everything: your weapons, your bags, even your sandwiches. “The royal crown is gone,” says the captain, “and you were the last visitors. Your trial is at sunrise.”
+
+**But you did not do it! In the corner, cold air blows up through an old grate under the straw. Can you get out before sunrise?**
+
+GM読み上げ文 — 日本語
+重い扉がガシャンと閉まります。ここはハイムーア城の地下にある、寒い牢屋です。武器も、かばんも、サンドイッチまで、全部兵士に取り上げられてしまいました。「王家の冠が消えた。最後に城へ来たのはお前たちだ。裁判は日の出とともに始まる」と隊長が言います。
+
+**でも、あなたたちはやっていません！ すみのわらの下に古い鉄格子があり、冷たい風が吹き上げてきます。日の出までに抜け出せるでしょうか？**
+```
+
+## 2. The prince at the bars / 牢屋に来た王子
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+A handsome young man of about twenty stands outside a barred cell door in a stone corridor, holding a candlestick. He has neat blond hair, a white and gold court coat and a violet ring. His smile is polite but cold. On the wall behind him, his candle shadow is subtly wrong: tall and thin, with a pointed hat. Show the scene from inside the cell, with the bars in the foreground.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+Footsteps. A young man in white and gold stops outside your cell and smiles. “I am Prince Leo. How sad! You came all this way for my coronation. Do not worry, my father has ordered a new crown. At sunrise there will be a very short trial, and then I will be king.” He walks away, humming.
+
+GM読み上げ文 — 日本語
+足音が近づきます。白と金の服を着た若者が牢屋の前で立ち止まり、にっこり笑います。「私はレオ王子だ。気の毒に！ わざわざ私の戴冠式に来てくれたのにね。心配はいらないよ。父上が新しい冠を用意してくださった。日の出になったら、とても短い裁判をして、それから私が王になるんだ。」王子は鼻歌を歌いながら去っていきます。
+```
+
+## 3. The skeleton guard / 骸骨の番兵
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+An old guardroom below a castle, lit by one candle. A friendly-looking skeleton in a dented helmet and a faded blue uniform stands perfectly straight beside a door, holding a rusty spear. Cobwebs join his elbow to the wall. A huge ring of iron keys hangs from his belt. Beside him are a small table with a chess game and an empty chair. Make him dignified and a little tired, never frightening.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+At the bottom of the steps, a skeleton in a rusty helmet jumps to attention. His bones rattle. “Halt! Who goes there? Sergeant Clatterby, on duty! I have guarded this door for three hundred years. Nobody ever told me to stop.”
+
+**“My feet hurt, and I do not even have feet, only bones. Please, can you find someone to take my place?”**
+
+GM読み上げ文 — 日本語
+階段を下りると、さびた兜をかぶった骸骨が、カタカタと音を立てて気をつけをします。「止まれ！ 誰だ！ クラタビー軍曹、ただいま任務中であります！ この扉を300年守っています。もうやめていいと、誰も言ってくれなかったのです。」
+
+**「足が痛くてたまりません。骨しかありませんけどね。お願いです、私の代わりを見つけてくれませんか？」**
+```
+
+## 4. The armour hall / 鎧の広間
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+A long underground hall with stone pillars. Rows of empty medieval suits of armour stand along both walls. In a few of them, a soft violet light glows inside the open helmet, and one is just stepping down from its stand. At the far end, adventurers’ gear is piled on a table: a sword, an axe, a bow, a wooden club, throwing daggers and a wand. Exciting but not frightening; the armour is clearly empty.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+A long hall, full of empty suits of armour. At the far end, on a table, you see your weapons! You take one step. Then a purple light glows inside a helmet. Clank. Clank. CLANK. The armour is walking, and there is nobody inside.
+
+**“IN-TRU-DERS,” say the empty helmets. They stand between you and your weapons. What do you do?**
+
+GM読み上げ文 — 日本語
+長い広間に、からっぽの鎧がずらりと並んでいます。奥のテーブルの上に、あなたたちの武器が見えます！ 一歩ふみ出したとたん、兜の中に紫色の光がともります。ガシャン。ガシャン。ガシャン！ 鎧が歩きだしました。中には誰もいません。
+
+**「シン・ニュウ・シャ」と、からっぽの兜が言います。鎧は、あなたたちと武器の間に立ちふさがっています。どうしますか？**
+```
+
+## 5. The lake monster / 湖の怪物
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+A vast underground lake, black and still, with pale glowing crystals in the cave roof. A gigantic, gentle lake monster with a long neck, smooth blue-grey skin and large shy eyes peeks over the water, trying to hide behind a rock that is far too small. A heavy iron chain runs from its neck to a ring on the shore. A golden ring with small points shines on the tip of its tail. Calm, magical and kind.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+The steps end at a black lake under the ground. Something enormous rises from the water: a long neck, two huge eyes. Then it tries to hide behind a very small rock. “P-please do not shout,” it whispers. “I am Tiny.”
+
+**“A man with a purple light put this chain on me. It hurts. Can you take it off?”**
+
+GM読み上げ文 — 日本語
+階段の先は、地下に広がる黒い湖でした。水の中から、とてつもなく大きなものが現れます。長い首に、大きな目が二つ。ところが、とても小さな岩の後ろに隠れようとしています。「お、大きな声を出さないで……」と、ささやき声が聞こえます。「ぼく、タイニー。」
+
+**「紫色の光を持った男の人に、この鎖をつけられたんだ。痛いよ。はずしてくれる？」**
+```
+
+## 6. The deepest cell / 一番深い牢屋
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+A small round cell at the bottom of a castle, seen through an open iron door. A tired young man of about twenty with messy blond hair sits on a stone bench, wearing a simple torn white shirt. He looks up with hope. He has scratched rows of small lines on the wall to count the days. Lantern light, warm and hopeful.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+On the far shore there is one last door, with a small crown scratched into the iron. Behind it, somebody is singing very badly. The singing stops. “Hello? Is somebody there?” You look inside. It is Prince Leo! But his clothes are torn, and he is thin and tired.
+
+**“I am the real Leo. A wizard has stolen my face! He wants to be king at sunrise. Will you help me stop him?”**
+
+GM読み上げ文 — 日本語
+湖の向こう岸に、最後の扉があります。鉄の扉には、小さな冠の絵がひっかいてあります。中から、とても下手な歌が聞こえます。歌がやみました。「もしもし？ 誰かいるの？」中をのぞくと、なんとレオ王子です！ でも服は破れ、やせて疲れています。
+
+**「ぼくが本物のレオだ。魔法使いに顔をぬすまれたんだ！ あいつは日の出に王になるつもりだ。止めるのを手伝ってくれないか？」**
+```
+
+## 7. The throne room / 玉座の間
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+A grand castle throne room at the first light of dawn, with tall windows, red banners and a great iron chandelier held by a rope. An old, kind-looking king with a white beard sits on the throne, looking worried. Beside him, a handsome blond young man in white and gold kneels, ready to be crowned. Guards and guests in fine clothes stand on both sides. View from behind a half-open tapestry.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+A secret stair, a dusty curtain, and suddenly, light! The throne room is full of people. The first sun shines through the windows. The false prince kneels in front of the old king, who lifts a shiny new crown.
+
+**“Wait!” The false prince sees you. “Guards! The thieves have escaped!” Everybody looks at you. What do you say? What do you do?**
+
+GM読み上げ文 — 日本語
+秘密の階段をのぼり、ほこりだらけのカーテンを開けると、まぶしい光！ 玉座の間は人でいっぱいです。窓から朝日がさしこみます。にせものの王子が年老いた王の前にひざまずき、王はぴかぴかの新しい冠を持ち上げます。
+
+**にせものの王子があなたたちに気づきます。「兵士たち！ どろぼうが逃げたぞ！」みんなが、あなたたちを見ます。何と言いますか？ どうしますか？**
+```
+
+## 8. The wizard Malvane / 魔法使いマルベイン
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+In the same throne room at dawn, a tall thin wizard in a long violet robe and a crooked pointed hat rises in a swirl of purple smoke. He has a thin grey beard, sharp eyebrows and a furious face. He holds a staff with a glowing violet stone. A torn white and gold coat falls from his shoulders, and guests run for the doors. Dramatic and exciting, without blood or horror.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+Purple smoke fills the room. The prince’s face melts away like candle wax. In his place stands a tall wizard with a crooked hat. “FOOLS!” he shouts. “I am MALVANE THE MAGNIFICENT! This kingdom is MINE!”
+
+**His staff begins to glow. The guests scream and run. It is time to fight!**
+
+GM読み上げ文 — 日本語
+紫色の煙が部屋に広がります。王子の顔が、ろうそくのように溶けていきます。そこに立っていたのは、曲がった帽子をかぶった、背の高い魔法使いです。「おろか者め！ わしは偉大なるマルベイン！ この国はわしのものだ！」
+
+**杖が光りはじめます。お客たちは悲鳴を上げて逃げていきます。さあ、戦いです！**
+```
+
+## 9. The mouse librarian / ネズミの司書
+
+```text
+Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
+
+A tiny library in an old stone vault, with hundreds of thumb-sized books on shelves made from bricks and spoons. An elderly mouse in round glasses and a knitted shawl stands on a pile of books, holding up a very small umbrella. Water drips from a crack in the ceiling and a shallow pool covers the floor. Cosy candlelight.
+
+Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
+
+GM read-aloud — English
+Drip. Drip. Drip. Behind a broken wall you find a library, but every book is as small as your thumb. A mouse with round glasses is standing on the highest shelf, under a tiny umbrella. “Shhh! This is a library!” says Madam Pip.
+
+**“Oh, but it is a disaster! The roof is leaking and my books are getting wet. Will you help me save them?”**
+
+GM読み上げ文 — 日本語
+ポタ。ポタ。ポタ。くずれた壁の向こうに図書館がありました。でも、本はどれも親指くらいの大きさです。丸めがねをかけたネズミが、一番高い棚の上で小さな傘をさしています。「しーっ！ 図書館ではお静かに！」と、ピップ夫人が言います。
+
+**「ああ、でも大変なの！ 天井から水がもれて、本がぬれてしまうわ。助けるのを手伝ってくださる？」**
+```

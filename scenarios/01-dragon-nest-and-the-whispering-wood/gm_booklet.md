@@ -16,7 +16,7 @@
 
 | PLAY TIME<br>プレイ時間 | MOOD<br>雰囲気 | MAIN GOALS<br>主な目的 | START<br>開始地点 |
 |---|---|---|---|
-| About 60–120 minutes, or two sessions.<br>約60～120分。2回に分けてもよい。 | Whimsical, curious, gently mysterious.<br>楽しく、不思議で、少しだけミステリアス。 | Find the dragon; discover the lie; help the dragon.<br>ドラゴンを見つけ、うそを見破り、ドラゴンを助ける。 | Immediately after the river-crossing scene.<br>川渡りの場面の直後から始まります。 |
+| About 2 hours, or two sessions.<br>約2時間。2回に分けてもよい。 | Whimsical, curious, gently mysterious.<br>楽しく、不思議で、少しだけミステリアス。 | Find the dragon; discover the lie; help the dragon.<br>ドラゴンを見つけ、うそを見破り、ドラゴンを助ける。 | Immediately after the river-crossing scene.<br>川渡りの場面の直後から始まります。 |
 
 This booklet is for the GM. Keep the “GM only” sections secret, and read aloud only the passages marked for players. The forest encounters are optional and can happen in any order. It contains only the story: for the rules, and for advice on running the game, see the rulebook, especially section 8, “For the Game Master”.
 
@@ -30,9 +30,9 @@ These times are only a rough guide. They depend on how many players there are an
 
 | PART<br>場面 | TIME<br>時間 |
 |---|---|
-| Each part: the village, each forest encounter, the dragon’s nest, the antidote, the ending<br>場面ごと：村、森のイベント1つずつ、ドラゴンの巣、解毒剤作り、エンディング | 10–15 minutes<br>10～15分 |
-| **Total with two encounters**<br>**イベント2つの場合の合計** | **60–90 minutes**<br>**60～90分** |
-| **Total with all four encounters**<br>**イベント4つ全部の場合の合計** | **80–120 minutes**<br>**80～120分** |
+| Each part: the village, each forest encounter, the dragon’s nest, the ending<br>場面ごと：村、森のイベント1つずつ、ドラゴンの巣、エンディング | About 20 minutes<br>約20分 |
+| **Main adventure: goblins, unicorn and Spider Queen**<br>**基本の冒険：ゴブリン、ユニコーン、クモの女王** | **About 2 hours**<br>**約2時間** |
+| Optional extras: the ghost (section 7), making the antidote (section 9)<br>追加の場面：幽霊（7章）、解毒剤作り（9章） | About 20 minutes each<br>それぞれ約20分 |
 
 - **Short of time?** Simplify the quests: use fewer encounters, or let a good idea solve a problem without a roll.<br>**時間が足りないときは、** クエストを簡単にしましょう。イベントを減らしたり、よいアイデアが出たら判定なしで解決したりします。
 - **Two sessions?** A good place to stop is after the forest, when the adventurers first see the waterfall.<br>**2回に分けるなら、** 森の探索が終わり、滝が見えたところで区切るのがおすすめです。
@@ -70,7 +70,7 @@ Mossback is gentle, lonely, and a little embarrassed by his illness. His “trea
 |---|---|
 | Find Mossback’s nest.<br>モスバックの巣を見つける。 | Reach the waterfall cave and meet the dragon.<br>滝の洞窟にたどり着き、ドラゴンに会う。 |
 | Discover Alder’s lie.<br>オルダーのうそを見破る。 | Understand that the dragon is peaceful and that the chief poisoned him.<br>ドラゴンがおとなしく、村長が毒を盛ったと気づく。 |
-| Help Mossback recover.<br>モスバックを助ける。 | Find the antidote ingredients and help the dragon regain his strength.<br>解毒剤の材料を集め、ドラゴンが元気を取り戻すのを助ける。 |
+| Help Mossback recover.<br>モスバックを助ける。 | Bring him an antidote, or make one, and help him regain his strength.<br>解毒剤を届けるか作るかして、ドラゴンが元気を取り戻すのを助ける。 |
 
 ## 2. Adjustable clues / 2. 手がかりの調整
 
@@ -82,7 +82,7 @@ The forest subquests are optional. The players may miss one, several, or all of 
 
 | FACT<br>事実 | POSSIBLE SOURCES<br>手がかりの場所 |
 |---|---|
-| The dragon lives near the old waterfall.<br>ドラゴンは古い滝の近くに住んでいる。 | Goblins; ghost; tracks beside the stream; a villager’s directions.<br>ゴブリン、幽霊、小川沿いの足跡、村人の道案内。 |
+| The dragon lives near the old waterfall.<br>ドラゴンは古い滝の近くに住んでいる。 | The goblins’ map, once the unicorn has read it; ghost; tracks beside the stream; a villager’s directions.<br>ゴブリンの地図（ユニコーンに読んでもらう）、幽霊、小川沿いの足跡、村人の道案内。 |
 | The chief brought poisoned honey cakes.<br>村長は毒入りのハチミツケーキを持ってきた。 | Unicorn; ghost; the bottle in the nest; Mossback’s memory.<br>ユニコーン、幽霊、巣にある小瓶、モスバックの記憶。 |
 | The dragon is peaceful and has harmed nobody.<br>ドラゴンはおとなしく、誰も傷つけていない。 | Farmer; child; goblins; unicorn; Mossback; his collection.<br>農夫、子ども、ゴブリン、ユニコーン、モスバック、彼のコレクション。 |
 
@@ -136,15 +136,15 @@ Alder is charming but controlling. He wants the party to hurry to the forest and
 
 ## 4. The Whispering Wood / 4. ささやきの森
 
-The forest is mysterious, beautiful, and a little strange - not truly frightening. Use glowing mushrooms, whispering leaves, odd bird calls, old paths, and unusual tracks. The party can explore freely. Place the encounters wherever they fit; there is no required order.
+The forest is mysterious, beautiful, and a little strange - not truly frightening. Use glowing mushrooms, whispering leaves, odd bird calls, old paths, and unusual tracks. The party can explore freely. Place the encounters wherever they fit; there is no required order. A good order is goblins, unicorn, Spider Queen: the goblins give a map, the unicorn can read it, and Webella gives the antidote.
 
-森は不思議で美しく、少し変わっています。本当に恐ろしい場所ではありません。光るキノコ、ささやく葉、不思議な鳥の声、古い小道、見慣れない足跡などを描写しましょう。プレイヤーは自由に探索できます。イベントは都合のよい場所に配置し、決まった順番にする必要はありません。
+森は不思議で美しく、少し変わっています。本当に恐ろしい場所ではありません。光るキノコ、ささやく葉、不思議な鳥の声、古い小道、見慣れない足跡などを描写しましょう。プレイヤーは自由に探索できます。イベントは都合のよい場所に配置し、決まった順番にする必要はありません。おすすめはゴブリン、ユニコーン、クモの女王の順です。ゴブリンが地図をくれ、ユニコーンが地図を読み、ウェベラが解毒剤をくれます。
 
 ### Possible places in the forest / 森の中の場所
 
-Explore five optional locations in any order: the goblins’ camp, a flower meadow, the Spider Queen’s web hollow, the old castle ruins, and the stream leading to the waterfall. The paths can loop back together, so the party never needs to visit every place.
+Explore five optional locations in any order: the goblins’ camp, a flower meadow, the Spider Queen’s web hollow, the old castle ruins (an optional extra), and the stream leading to the waterfall. The paths can loop back together, so the party never needs to visit every place.
 
-任意で探索できる場所は5つあります。ゴブリンの野営地、花畑、クモの女王の巣、古城の廃墟、そして滝へ続く小川です。道は再び合流するため、すべての場所を訪れる必要はありません。
+任意で探索できる場所は5つあります。ゴブリンの野営地、花畑、クモの女王の巣、古城の廃墟（追加の場面）、そして滝へ続く小川です。道は再び合流するため、すべての場所を訪れる必要はありません。
 
 ### Encounter A: The Bragging Goblins / イベントA：ほら吹きゴブリン
 
@@ -154,7 +154,11 @@ Explore five optional locations in any order: the goblins’ camp, a flower mead
 >
 > Three scruffy goblins leap from behind some bushes. “STOP! Nobody passes through the territory of the TERRIBLE GOBLIN GANG! We are the most dangerous goblins in the whole forest! Give us your gold! And your sandwiches!”
 >
+> **“Oh, and one more thing. Our magnificent banner is stuck at the top of that tree. Will you help us get it down?”**
+>
 > ぼろぼろの服を着たゴブリンが3匹、茂みの陰から飛び出します。「止まれ！ 恐ろしいゴブリン団の縄張りを通すわけにはいかないぞ！ 俺たちは森で一番危険なゴブリンだ！ 金をよこせ！ サンドイッチもだ！」
+>
+> **「あ、それからもう一つ。俺たちのりっぱな旗が、あの木のてっぺんに引っかかっているんだ。下ろすのを手伝ってくれないか？」**
 
 They are actually friendly and only pretend to be villains because they want to become famous. They are a little disappointed if nobody is frightened.
 
@@ -168,17 +172,17 @@ Their magnificent black banner is stuck high in a tree. They need help getting i
 
 - The thief climbs the tree; the elf shoots or throws a line; the troll shakes the trunk; the dwarf cuts a safe branch; the wizard uses a spell.<br>盗賊が木に登る、エルフがロープを投げる、トロールが幹を揺らす、ドワーフが安全な枝を切る、魔法使いが呪文を使うなど。
 
-#### REWARD: GOBLIN THUNDERCRACKER / 報酬：ゴブリンの大音響クラッカー
+#### REWARD: THE DRAGON MAP / 報酬：ドラゴンの地図
 
-A little paper-and-brass device that makes a huge bang and a cloud of coloured smoke. It can distract someone or cover a quick escape. It is noisy, but harmless.
+An old map that shows the dragon’s nest. There is one problem: nothing on it says where you are now, so the party cannot use it yet. The goblins could never read it either. Someone who knows the forest well, such as the unicorn, can help.
 
-大きな音と色つきの煙を出す、紙と真ちゅうでできた小さな道具です。誰かの注意をそらしたり、素早く逃げたりするのに使えます。うるさいですが、危険はありません。
+ドラゴンの巣がかいてある古い地図です。ただし、今いる場所がどこなのか書かれていないので、まだ使えません。ゴブリンたちにも読めませんでした。ユニコーンのように森にくわしい者なら、助けてくれます。
 
 #### WHAT THEY KNOW / 知っていること
 
-They saw Mossback heading towards the old waterfall. He was not attacking anyone. They also saw Chief Alder carrying a basket into the forest. It smelled strongly of honey.
+They have seen Mossback in the forest, and he never attacked anyone. They also saw Chief Alder carrying a basket into the forest. It smelled strongly of honey.
 
-モスバックが古い滝の方へ向かうのを見ました。誰も襲っていませんでした。また、オルダー村長がかごを持って森へ入るのも見ました。かごからは強いハチミツの匂いがしました。
+森でモスバックを見かけたことがありますが、誰も襲っていませんでした。また、オルダー村長がかごを持って森へ入るのも見ました。かごからは強いハチミツの匂いがしました。
 
 For new players, let the goblins say plainly: “The chief took honey cakes to the dragon, and then the dragon got sick!”
 
@@ -190,7 +194,11 @@ For new players, let the goblins say plainly: “The chief took honey cakes to t
 >
 > In a sunny meadow, a beautiful white unicorn with a rainbow mane is admiring his reflection in a pond. “Ah! At last, someone who can appreciate beauty. I am Lord Sparklehoof, the most magnificent creature in this forest.”
 >
+> **“But what a disaster! My magic silver comb has fallen into the mud, and I cannot get my hooves dirty. Would you fetch it for me?”**
+>
 > 日当たりのよい花畑で、虹色のたてがみを持つ美しい白いユニコーンが池に映る自分の姿を眺めています。「ああ！ ようやく美しさが分かる者が来た。私はスパークルフーフ卿。この森で最も見事な生き物だ。」
+>
+> **「ところが、大変なのだ！ 魔法の銀のくしが泥の中に落ちてしまった。ひづめを汚すわけにはいかない。取ってきてくれないか？」**
 
 Sparklehoof is not evil. He is simply vain and self-centred. He talks about his mane, his horn, and his reflection even when nobody asks. He does know useful things, but he likes to be admired first.
 
@@ -204,17 +212,23 @@ His favourite magic silver comb has fallen into the muddy edge of the pond. He r
 
 - The thief can reach it carefully; the troll can retrieve it without minding the mud; the elf can balance on a branch; the wizard can sense where the magic comb is.<br>盗賊が慎重に手を伸ばす、トロールが泥を気にせず取る、エルフが枝の上でバランスを取る、魔法使いが魔法のくしの場所を感じ取るなど。
 
-### Reward: Rainbow Prism / 報酬：虹色のプリズム
+### His glamour / ユニコーンの魅力
 
-A small crystal that casts coloured reflections when brought near magical traces. It can reveal the purple residue of the poison or show that a bottle contains magic. It does not identify every spell automatically.
+Sparklehoof’s glamour is magical: anyone who looks at him wants to stop and admire him. A Willpower roll helps an adventurer to look away. It does not work on the Rock Troll, who has Illusion Sense and just sees a horse with a horn.
 
-魔法の痕跡に近づけると、色とりどりの光を反射する小さな水晶です。毒の紫色の残りかすや、小瓶に魔法がかかっていることを見つけられます。どんな呪文でも自動的に見破れるわけではありません。
+スパークルフーフの魅力には魔法の力があり、見た者は立ち止まってうっとりしてしまいます。意志の力の判定で、目をそらせます。岩トロールには効きません。「幻術を見破る」があるので、角のはえた馬にしか見えないのです。
+
+### Reward: he reads the map / 報酬：地図を読んでくれる
+
+Sparklehoof looks at the goblins’ map and shows the party where they are now. The nest is behind the old waterfall, at the end of the stream. If they do not have the map yet, he points out the way himself.
+
+スパークルフーフはゴブリンの地図を見て、今いる場所を教えてくれます。巣は、小川の先にある古い滝の裏です。まだ地図を持っていなければ、ユニコーンが道を教えてくれます。
 
 ### What he knows / 知っていること
 
-Sparklehoof saw Chief Alder visit Mossback with honey cakes. Soon afterwards the dragon became ill and stopped flying. Sparklehoof also knows that the dragon lives near the waterfall.
+Sparklehoof saw Chief Alder visit Mossback with honey cakes. Soon afterwards the dragon became ill and stopped flying. He also knows the forest well enough to read the goblins’ map.
 
-スパークルフーフは、オルダー村長がハチミツケーキを持ってモスバックを訪ねるのを見ました。そのすぐ後、ドラゴンは病気になり、飛べなくなりました。ドラゴンが滝の近くに住んでいることも知っています。
+スパークルフーフは、オルダー村長がハチミツケーキを持ってモスバックを訪ねるのを見ました。そのすぐ後、ドラゴンは病気になり、飛べなくなりました。森にくわしいので、ゴブリンの地図も読めます。
 
 If the group needs a stronger hint, Sparklehoof says: “The chief brought the cakes. I saw the dragon eat one. The chief is the only visitor who came just before Mossback fell ill.”
 
@@ -224,9 +238,13 @@ If the group needs a stronger hint, Sparklehoof says: “The chief brought the c
 
 > **READ ALOUD / 読み上げ**
 >
-> A huge web stretches between ancient trees. A large spider with a silver crown lowers herself from the branches. “Good afternoon. I am Queen Webella, ruler of the spiders of this forest. Please mind the silk; it has only just been repaired.”
+> A huge web stretches between ancient trees. A large spider with a silver crown lowers herself from the branches. “Good afternoon. I am Queen Webella, ruler of the spiders of this forest. Please mind the silk.”
 >
-> 古い木々の間に、大きなクモの巣が張り巡らされています。銀の冠をかぶった大きなクモが枝から降りてきます。「こんにちは。私はこの森のクモたちを治めるウェベラ女王です。糸に気をつけてくださいね。修理したばかりですから。」
+> **“A branch has fallen on my silk bridge, and one of my little spiders is stuck on the other side. Will you help us?”**
+>
+> 古い木々の間に、大きなクモの巣が張り巡らされています。銀の冠をかぶった大きなクモが枝から降りてきます。「こんにちは。私はこの森のクモたちを治めるウェベラ女王です。糸に気をつけてくださいね。」
+>
+> **「枝が落ちて、糸の橋が壊れてしまいました。小さなクモが一匹、向こう側に取り残されています。助けていただけませんか？」**
 
 Webella is polite, clever, and a little formal. She is not interested in eating adventurers. She cares about her web bridges and the small spiders who live with her.
 
@@ -240,29 +258,37 @@ A fallen branch has broken her favourite silk bridge. One spiderling is stranded
 
 - The dwarf can cut the branch; the troll can lift it; the elf can help weave the silk; the thief can climb around the web; the wizard can hold a loose strand with magic.<br>ドワーフが枝を切る、トロールが持ち上げる、エルフが糸を編む、盗賊が巣の周りを登る、魔法使いが魔法で糸を支えるなど。
 
-### Reward: Magical Spider Silk / 報酬：魔法のクモ糸
+### Reward: the antidote / 報酬：解毒剤
 
-A small coil of incredibly strong silk. It can be used as a rope, a bandage, a filter for a potion, or a way to secure a slippery path. It is useful, but it is not required to cure the dragon.
+A small glass bottle that glows pale blue. It is the antidote for Mossback, with enough for one dragon.
 
-とても丈夫な糸を巻いた小さな束です。ロープ、包帯、薬をこすための布、滑りやすい道を固定する道具などに使えます。便利ですが、ドラゴンを治すために必ず必要な物ではありません。
+淡い青色に光る小さなガラスびんです。モスバックのための解毒剤で、ちょうどドラゴン1頭分あります。
 
 ### What she knows / 知っていること
 
-Webella smelled a bitter magical scent on Mossback when he passed her web. She believes he was poisoned. She knows Moonbell flowers grow beside the spring behind the waterfall.
+Webella smelled a bitter magical scent on Mossback when he passed her web. She believes he was poisoned. She made the antidote from Moonbell flowers, which grow beside the spring behind the waterfall, but she is too big to leave her web and bring it to him.
 
-ウェベラは、モスバックが巣のそばを通った時、苦くて魔法のような匂いがするのに気づきました。毒を盛られたのだと思っています。滝の裏にある泉のそばに、月鈴花が咲くことも知っています。
+ウェベラは、モスバックが巣のそばを通った時、苦くて魔法のような匂いがするのに気づきました。毒を盛られたのだと思っています。滝の裏の泉のそばに咲く月鈴花から解毒剤を作りましたが、体が大きくて巣を離れられず、届けられません。
 
-For a stronger clue, she says: “The poison came from outside the forest. I saw a human carrying a basket to the dragon’s cave. The antidote begins with Moonbell flowers at the spring.”
+For a stronger clue, she says: “The poison came from outside the forest. I saw a human carrying a basket to the dragon’s cave. Take this antidote to him.”
 
-もっと強い手がかりが必要なら、こう言わせます。「毒は森の外から来たものです。人間がかごを持ってドラゴンの洞窟へ向かうのを見ました。解毒剤には、泉のそばの月鈴花が必要です。」
+もっと強い手がかりが必要なら、こう言わせます。「毒は森の外から来たものです。人間がかごを持ってドラゴンの洞窟へ向かうのを見ました。この解毒剤を届けてあげてください。」
 
-## 7. Encounter D: The Ghost / 7. イベントD：落ち込んだ幽霊
+## 7. Optional encounter D: The Ghost / 7. 追加イベントD：落ち込んだ幽霊
+
+An extra scene for groups with more time. The adventure works without it.
+
+時間に余裕があるときの追加の場面です。なくても冒険は進みます。
 
 > **READ ALOUD / 読み上げ**
 >
 > Among the trees stand the ruins of an old stone castle. A cold breeze moves through the empty hall. A transparent knight sits on a broken step, staring at the floor. “Oh. Visitors. I suppose you are here to see the ruins. There is not much left to see.”
 >
+> **“A stone with my name once stood here. Now it lies under the rubble, and nobody remembers me. Could you find it and set it up again?”**
+>
 > 木々の間に、古い石造りの城の廃墟があります。誰もいない広間を冷たい風が吹き抜けます。半透明の騎士が壊れた階段に座り、床を見つめています。「おや、お客さんか。廃墟を見に来たのだろう。見せられるものは、もうほとんど残っていないがね。」
+>
+> **「ここには、私の名を刻んだ石があった。今は瓦礫の下だ。もう誰も私を覚えていない。見つけて、元の場所に立ててもらえないだろうか？」**
 
 ### Sir Rowan, the forgotten keeper / 忘れられた番人、ローワン卿
 
@@ -336,35 +362,11 @@ If the party has not understood the mystery, Mossback can explain it plainly: �
 
 まだ謎が分かっていない場合、モスバックに率直に説明させてかまいません。「村長がケーキを持ってきた。それを食べてすぐに病気になった。村長が毒を盛ったのだと思う。」この話を聞くために判定を要求しないでください。
 
-## 9. Making the antidote / 9. 解毒剤を作る
+## 9. Curing Mossback / 9. モスバックを治す
 
-The Spider Queen knows the first ingredient, but the party does not need to meet her. Moonbell flowers grow beside the clear spring behind the waterfall. Their pale blue-white petals glow softly in the shade. This is the main ingredient.
+If the party has Webella’s antidote, Mossback can drink it now. If not, let a small spider arrive with a bottle from the Queen, or let the party make one (see below).
 
-クモの女王は最初の材料を知っていますが、必ず会う必要はありません。月鈴花は滝の裏にある澄んだ泉のそばに咲いています。淡い青白い花びらは、日陰でほのかに光ります。これが主な材料です。
-
-### The simple antidote / 簡単な解毒剤
-
-| INGREDIENT<br>材料 | PURPOSE<br>役割 | WHERE TO FIND IT<br>入手場所 |
-|---|---|---|
-| Moonbell flowers<br>月鈴花 | The active magical ingredient.<br>魔法の毒に効く主な材料。 | Beside the spring behind the waterfall.<br>滝の裏の泉のそば。 |
-| Clean spring water<br>澄んだ泉の水 | A safe base for the mixture.<br>混ぜるためのきれいな水。 | The same spring behind the waterfall.<br>同じ、滝の裏の泉。 |
-| A filter or binding material<br>こす・混ぜるためのもの | Helps remove the magical residue.<br>魔法の毒の残りを取り除く助けになる。 | Spider silk, clean cloth, or strong plant fibre.<br>クモ糸、清潔な布、丈夫な植物の繊維。 |
-
-### Let the players invent the method / 作り方はプレイヤーに考えてもらう
-
-The wizard may remember an old recipe. The dwarf can find a stone bowl. The troll can crush the flowers. The thief can measure and mix. The elf can identify the right plant. The Hero can encourage Mossback to drink. Any sensible method can work.
-
-魔法使いが古いレシピを思い出すかもしれません。ドワーフは石の器を見つけ、トロールは花をすりつぶし、盗賊は量を測って混ぜ、エルフは正しい植物を見分け、勇者はモスバックに飲むよう励ますかもしれません。納得できる方法なら、どんなやり方でも成功してかまいません。
-
-Spider silk is useful but optional. If the party did not meet Webella, a clean piece of cloth, a fine plant fibre, or a suitable item from their equipment can work. The antidote must never be blocked because the group missed a sidequest.
-
-クモ糸は便利ですが、必須ではありません。ウェベラに会っていない場合は、清潔な布、細い植物の繊維、持ち物の中の適当な物で代用できます。サブクエストを見逃したせいで、解毒剤が作れなくなることはありません。
-
-### If a roll is needed / 判定が必要な場合
-
-A Knowledge roll may help, and a fitting skill makes the outcome better. On a failure, the mixture may take longer, make a harmless puff of smoke, or need one more ingredient. Do not destroy the only Moonbell flowers or make the cure impossible.
-
-知識や関係する特技が役立つでしょう。失敗したら、完成まで時間がかかる、無害な煙が出る、材料がもう1つ必要になる、といった展開にします。月鈴花を全部だめにしたり、治療を不可能にしたりしないでください。
+ウェベラの解毒剤があれば、モスバックはすぐに飲めます。なければ、小さなクモに女王からのびんを届けさせるか、下のように自分たちで作ってもらいましょう。
 
 ### If the elf uses Healing Magic / エルフが「いやしの魔法」を使ったら
 
@@ -377,6 +379,34 @@ Healing Magic is not enough for a dragon: Mossback is too big, and the poison is
 > Mossback drinks the antidote. At first nothing happens. Then his wings twitch. He takes a deep breath, and a tiny green puff of smoke comes out of his nose. “Oh! That feels better.” After a little rest, he can stretch his wings and fly again.
 >
 > モスバックは解毒剤を飲みます。最初は何も起きません。やがて翼がぴくりと動きます。深く息を吸うと、鼻から小さな緑色の煙が出ました。「おお！ 体が楽になったぞ。」少し休むと、翼を広げて、また飛べるようになります。
+
+### Optional extra: making the antidote / 追加：解毒剤を作る
+
+Use this if the party has no antidote from the Spider Queen, or if you have time for an extra quest. Moonbell flowers grow beside the clear spring behind the waterfall. Their pale blue-white petals glow softly in the shade. This is the main ingredient.
+
+クモの女王から解毒剤をもらっていないときや、時間に余裕があるときに使ってください。月鈴花は滝の裏にある澄んだ泉のそばに咲いています。淡い青白い花びらは、日陰でほのかに光ります。これが主な材料です。
+
+| INGREDIENT<br>材料 | PURPOSE<br>役割 | WHERE TO FIND IT<br>入手場所 |
+|---|---|---|
+| Moonbell flowers<br>月鈴花 | The active magical ingredient.<br>魔法の毒に効く主な材料。 | Beside the spring behind the waterfall.<br>滝の裏の泉のそば。 |
+| Clean spring water<br>澄んだ泉の水 | A safe base for the mixture.<br>混ぜるためのきれいな水。 | The same spring behind the waterfall.<br>同じ、滝の裏の泉。 |
+| A filter or binding material<br>こす・混ぜるためのもの | Helps remove the magical residue.<br>魔法の毒の残りを取り除く助けになる。 | Clean cloth, strong plant fibre, or an item from their equipment.<br>清潔な布、丈夫な植物の繊維、持ち物の中の適当な物。 |
+
+### Let the players invent the method / 作り方はプレイヤーに考えてもらう
+
+The wizard may remember an old recipe. The dwarf can find a stone bowl. The troll can crush the flowers. The thief can measure and mix. The elf can identify the right plant. The Hero can encourage Mossback to drink. Any sensible method can work.
+
+魔法使いが古いレシピを思い出すかもしれません。ドワーフは石の器を見つけ、トロールは花をすりつぶし、盗賊は量を測って混ぜ、エルフは正しい植物を見分け、勇者はモスバックに飲むよう励ますかもしれません。納得できる方法なら、どんなやり方でも成功してかまいません。
+
+The adventure must never be blocked because the group missed a sidequest: there is always a way to get an antidote.
+
+サブクエストを見逃したせいで、冒険が止まってしまうことのないようにしましょう。解毒剤を手に入れる方法は、必ずあります。
+
+### If a roll is needed / 判定が必要な場合
+
+A Knowledge roll may help, and a fitting skill makes the outcome better. On a failure, the mixture may take longer, make a harmless puff of smoke, or need one more ingredient. Do not destroy the only Moonbell flowers or make the cure impossible.
+
+知識や関係する特技が役立つでしょう。失敗したら、完成まで時間がかかる、無害な煙が出る、材料がもう1つ必要になる、といった展開にします。月鈴花を全部だめにしたり、治療を不可能にしたりしないでください。
 
 ## 10. Back to Greenbell / 10. グリーンベル村へ
 

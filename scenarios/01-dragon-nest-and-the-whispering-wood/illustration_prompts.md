@@ -6,9 +6,9 @@ Copy one block per card. The GM reads only the English or Japanese passage. Keep
 
 カードごとにブロックをコピーしてください。GMは英語または日本語の本文だけを読み上げます。絵の指示には後で明かされる名前が含まれるため、プレイヤーには見せないでください。
 
-Cards 1 and 2 split the arrival passage. Card 2 continues with Alder’s offer. Card 3 adapts the forest notes. Cards 4–9 use the full read-aloud passages. Choose forest encounters in any order.
+Cards 1 and 2 split the arrival passage. Card 2 continues with Alder’s offer. Card 3 adapts the forest notes. Cards 4–9 use the full read-aloud passages. On cards 4–7, the text in **bold** is the request: what the characters want the party to do. Choose forest encounters in any order.
 
-到着時の読み上げ文は最初の2枚に分け、2枚目には村長の依頼も収録しました。森の紹介は舞台説明をもとにしています。4〜9枚目には冊子の読み上げ文を全文掲載しています。森での出会いの順番は自由です。
+到着時の読み上げ文は最初の2枚に分け、2枚目には村長の依頼も収録しました。森の紹介は舞台説明をもとにしています。4〜9枚目には冊子の読み上げ文を全文掲載しています。4〜7枚目の**太字**は、冒険者へのお願いです。森での出会いの順番は自由です。
 
 ## 1. Greenbell Village / グリーンベル村
 
@@ -74,8 +74,12 @@ Below the illustration, print both passages verbatim in separate paragraphs, Eng
 GM read-aloud — English
 Three scruffy goblins leap from behind some bushes. “STOP! Nobody passes through the territory of the TERRIBLE GOBLIN GANG! We are the most dangerous goblins in the whole forest! Give us your gold! And your sandwiches!”
 
+**“Oh, and one more thing. Our magnificent banner is stuck at the top of that tree. Will you help us get it down?”**
+
 GM読み上げ文 — 日本語
 ぼろぼろの服を着たゴブリンが3匹、茂みの陰から飛び出します。「止まれ！ 恐ろしいゴブリン団の縄張りを通すわけにはいかないぞ！ 俺たちは森で一番危険なゴブリンだ！ 金をよこせ！ サンドイッチもだ！」
+
+**「あ、それからもう一つ。俺たちのりっぱな旗が、あの木のてっぺんに引っかかっているんだ。下ろすのを手伝ってくれないか？」**
 ```
 
 ## 5. Lord Sparklehoof in the flower meadow / 花畑のスパークルフーフ卿
@@ -90,8 +94,12 @@ Below the illustration, print both passages verbatim in separate paragraphs, Eng
 GM read-aloud — English
 In a sunny meadow, a beautiful white unicorn with a rainbow mane is admiring his reflection in a pond. “Ah! At last, someone who can appreciate beauty. I am Lord Sparklehoof, the most magnificent creature in this forest.”
 
+**“But what a disaster! My magic silver comb has fallen into the mud, and I cannot get my hooves dirty. Would you fetch it for me?”**
+
 GM読み上げ文 — 日本語
 日当たりのよい花畑で、虹色のたてがみを持つ美しい白いユニコーンが池に映る自分の姿を眺めています。「ああ！ ようやく美しさが分かる者が来た。私はスパークルフーフ卿。この森で最も見事な生き物だ。」
+
+**「ところが、大変なのだ！ 魔法の銀のくしが泥の中に落ちてしまった。ひづめを汚すわけにはいかない。取ってきてくれないか？」**
 ```
 
 ## 6. Queen Webella in the web hollow / クモの巣のあるくぼ地とウェベラ女王
@@ -104,10 +112,14 @@ Queen Webella is a large forest spider with a velvety plum-brown abdomen, eight 
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
-A huge web stretches between ancient trees. A large spider with a silver crown lowers herself from the branches. “Good afternoon. I am Queen Webella, ruler of the spiders of this forest. Please mind the silk; it has only just been repaired.”
+A huge web stretches between ancient trees. A large spider with a silver crown lowers herself from the branches. “Good afternoon. I am Queen Webella, ruler of the spiders of this forest. Please mind the silk.”
+
+**“A branch has fallen on my silk bridge, and one of my little spiders is stuck on the other side. Will you help us?”**
 
 GM読み上げ文 — 日本語
-古い木々の間に、大きなクモの巣が張り巡らされています。銀の冠をかぶった大きなクモが枝から降りてきます。「こんにちは。私はこの森のクモたちを治めるウェベラ女王です。糸に気をつけてくださいね。修理したばかりですから。」
+古い木々の間に、大きなクモの巣が張り巡らされています。銀の冠をかぶった大きなクモが枝から降りてきます。「こんにちは。私はこの森のクモたちを治めるウェベラ女王です。糸に気をつけてくださいね。」
+
+**「枝が落ちて、糸の橋が壊れてしまいました。小さなクモが一匹、向こう側に取り残されています。助けていただけませんか？」**
 ```
 
 ## 7. The ghost knight in the castle ruins / 古城の廃墟と幽霊騎士
@@ -122,8 +134,12 @@ Below the illustration, print both passages verbatim in separate paragraphs, Eng
 GM read-aloud — English
 Among the trees stand the ruins of an old stone castle. A cold breeze moves through the empty hall. A transparent knight sits on a broken step, staring at the floor. “Oh. Visitors. I suppose you are here to see the ruins. There is not much left to see.”
 
+**“A stone with my name once stood here. Now it lies under the rubble, and nobody remembers me. Could you find it and set it up again?”**
+
 GM読み上げ文 — 日本語
 木々の間に、古い石造りの城の廃墟があります。誰もいない広間を冷たい風が吹き抜けます。半透明の騎士が壊れた階段に座り、床を見つめています。「おや、お客さんか。廃墟を見に来たのだろう。見せられるものは、もうほとんど残っていないがね。」
+
+**「ここには、私の名を刻んだ石があった。今は瓦礫の下だ。もう誰も私を覚えていない。見つけて、元の場所に立ててもらえないだろうか？」**
 ```
 
 ## 8. The stream and waterfall / 小川と滝

@@ -1,6 +1,6 @@
 {
 "common_items": [
-  ["Rope", "ロープ", 2], ["Torch", "たいまつ", 1], ["Healing potion", "{回復|かいふく}の薬", 1], ["Snacks", "おやつ", 1], ["Tent", "テント", 3]
+  ["Rope", "ロープ", 2], ["Torch", "たいまつ", 1], ["Healing potion", "{回復|かいふく}の薬", 1], ["Snacks", "おやつ", 1]
 ],
 "characters": [
   {"en": "THE THIEF", "ja": "{盗賊|とうぞく}",
@@ -14,7 +14,8 @@
      ["Invisibility", "{透明|とうめい}になる", "Nobody can see you for a short while.", "少しの間、だれにも見えなくなる。"],
      ["Hypnosis", "さいみん{術|じゅつ}", "One person obeys a simple order, but tells no secrets.", "相手一人が、かんたんな命令を聞く。ひみつは話さない。"],
      ["Magic Key", "{魔法|まほう}のかぎ", "Any lock opens when you touch it.", "さわるだけで、どんなかぎも開く。"]],
-   "items": [["Lock picks", "かぎ開けの道具", 1], ["Smoke bomb", "けむり玉", 1], ["Grappling hook", "かぎづめロープ", 2], ["Disguise kit", "{変装|へんそう}セット", 2]],
+   "max_weight": 4,
+   "items": [["Lock picks", "かぎ開けの道具", 1], ["Smoke bomb", "けむり玉", 1], ["Grappling hook", "かぎづめロープ", 2], ["Disguise kit", "{変装|へんそう}セット", 2], ["Tent", "テント", 3]],
    "weapon": ["Throwing daggers", "投げナイフ"], "weakness": ["Greedy", "{欲|よく}ばり"]},
   {"en": "THE HERO", "ja": "勇者",
    "intro_en": "A bold beginner with more enthusiasm than experience - still learning the trade!", "intro_ja": "{経験|けいけん}よりもやる気が先走る、{勇敢|ゆうかん}な見習い勇者！",
@@ -27,7 +28,8 @@
      ["Excalibur", "エクスカリバー", "A magic sword that cannot be beaten.", "だれにも負けない{魔法|まほう}の{剣|けん}。"],
      ["Beast Rider", "どんな生き物にも乗る", "You can ride any beast, even a dragon.", "どんな生き物にも、ドラゴンにも乗れる。"],
      ["Super Strength", "{怪力|かいりき}", "You are as strong as ten people.", "十人分の力が出る。"]],
-   "items": [["Trumpet", "ラッパ", 1], ["Banner", "旗", 1], ["Shield", "{盾|たて}", 2], ["Heavy armour", "重いよろい", 3]],
+   "max_weight": 6,
+   "items": [["Trumpet", "ラッパ", 1], ["Banner", "旗", 1], ["Shield", "{盾|たて}", 2], ["Heavy armour", "重いよろい", 3], ["Tent", "テント", 3]],
    "weapon": ["Sword", "{剣|けん}"], "weakness": ["Reckless and proud", "{無鉄砲|むてっぽう}でプライドが高い"]},
   {"en": "THE DWARF", "ja": "ドワーフ",
    "intro_en": "A sturdy beginner who knows stone and tunnels - still learning the trade!", "intro_ja": "石やトンネルにくわしい、がんじょうな見習い！",
@@ -40,7 +42,8 @@
      ["Dwarf Bread", "ドワーフのパン", "It never goes stale, and it feeds everyone.", "ずっと古くならず、みんなが{満腹|まんぷく}になる。"],
      ["Stone Skin", "石の体", "You turn as hard as rock for a short while.", "少しの間、体が岩のようにかたくなる。"],
      ["Treasure Nose", "お{宝|たから}の鼻", "You smell metal, gems and secret doors.", "{金属|きんぞく}や{宝石|ほうせき}、かくしとびらをかぎ当てる。"]],
-   "items": [["Fireworks", "花火", 1], ["Pickaxe", "つるはし", 2], ["Hammer and nails", "かなづちとくぎ", 2], ["Wheelbarrow", "{手押|てお}し車", 3]],
+   "max_weight": 6,
+   "items": [["Fireworks", "花火", 1], ["Pickaxe", "つるはし", 2], ["Hammer and nails", "かなづちとくぎ", 2], ["Wheelbarrow", "{手押|てお}し車", 3], ["Tent", "テント", 3]],
    "weapon": ["Axe", "オノ"], "weakness": ["Slow", "動きが{遅|おそ}い"]},
   {"en": "THE FOREST ELF", "ja": "森のエルフ",
    "intro_en": "A nimble beginner who knows the forest - still learning the trade!", "intro_ja": "森にくわしく、身軽な見習いエルフ！",
@@ -53,7 +56,8 @@
      ["Animal Talk", "動物と話す", "You can speak with any animal.", "どんな動物とも話せる。"],
      ["Healing Magic", "いやしの{魔法|まほう}", "You can heal anyone and anything.", "だれでも、何でも治せる。"],
      ["Feather Step", "羽の足", "You are so light that you can run on water.", "羽のように軽くなり、水面を走れる。"]],
-   "items": [["Herb pouch", "薬草のふくろ", 1], ["Flute", "笛", 1], ["Arrow with a line", "ひもつきの矢", 1], ["Net", "あみ", 2]],
+   "max_weight": 4,
+   "items": [["Herb pouch", "薬草のふくろ", 1], ["Flute", "笛", 1], ["Arrow with a line", "ひもつきの矢", 1], ["Net", "あみ", 2], ["Tent", "テント", 3]],
    "weapon": ["Bow", "弓"], "weakness": ["Physically weak", "力が弱い"]},
   {"en": "THE ROCK TROLL", "ja": "岩トロール",
    "intro_en": "A very strong beginner who is easily confused - still learning the trade!", "intro_ja": "とても力持ちだけど、すぐに{混乱|こんらん}する見習い！",
@@ -66,7 +70,8 @@
      ["Cooling Helmet", "冷えるヘルメット", "It makes you a genius for a few minutes.", "頭が冷えて、数分だけ天才になる。"],
      ["Boulder Disguise", "岩に変身", "Curl up, and you look just like a rock.", "丸くなると、ただの岩にしか見えない。"],
      ["Rebuild", "元にもどる", "If you break into pieces, you come back together.", "ばらばらになっても、元の体にもどる。"]],
-   "items": [["Big sack", "大きなふくろ", 1], ["Pet rock", "ペットの石", 1], ["Cooking pot", "大きななべ", 2], ["Iron chain", "鉄のくさり", 3]],
+   "max_weight": 8,
+   "items": [["Big sack", "大きなふくろ", 1], ["Pet rock", "ペットの石", 1], ["Cooking pot", "大きななべ", 2], ["Iron chain", "鉄のくさり", 3], ["Big tent", "大きなテント", 4]],
    "weapon": ["Big club", "大きなこん{棒|ぼう}"], "weakness": ["Stupid", "おばか"]},
   {"en": "THE WIZARD", "ja": "{魔法使|まほうつか}い",
    "intro_en": "A book-smart beginner who is afraid of danger - still learning the trade!", "intro_ja": "本でいろいろ学んだけど、{危険|きけん}がこわい見習い{魔法使|まほうつか}い！",
@@ -79,7 +84,8 @@
      ["Ice Magic", "氷の{魔法|まほう}", "You freeze water and make things out of ice.", "水をこおらせ、氷でいろいろな物を作る。"],
      ["Time Stop", "時間を止める", "Everything but you stops for a few seconds.", "自分以外のすべてが、数秒止まる。"],
      ["Light Shield", "光の{盾|たて}", "A wall of light protects everyone.", "光のかべが、みんなを守る。"]],
-   "items": [["Magnifying glass", "虫めがね", 1], ["Magic chalk", "{魔法|まほう}のチョーク", 1], ["Scrolls and ingredients", "{巻物|まきもの}と材料", 2], ["Crystal ball", "{水晶玉|すいしょうだま}", 3]],
+   "max_weight": 4,
+   "items": [["Magnifying glass", "虫めがね", 1], ["Magic chalk", "{魔法|まほう}のチョーク", 1], ["Scrolls and ingredients", "{巻物|まきもの}と材料", 2], ["Crystal ball", "{水晶玉|すいしょうだま}", 3], ["Tent", "テント", 3]],
    "weapon": ["Magic wand", "{魔法|まほう}の{杖|つえ}"], "weakness": ["Cowardly", "こわがり"]}
 ]
 }

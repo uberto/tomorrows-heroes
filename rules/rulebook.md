@@ -67,9 +67,13 @@ All characters start with a total of 10 stat points. No starting stat is higher 
 
 全キャラクターの能力値の合計は、最初は10です。開始時に3を超える能力値はありません。あとから4まで上げることができますが、4より上にはなりません。薬、魔法、訓練、ごほうびなどで能力値が上がることがあります。一時的な効果か、ずっと続く成長かはGMが決めます。
 
-**New characters.** An experienced GM can create new ones: 10 stat points with no stat above 3, three skills, three special skills to choose from, a weapon, a weakness, and some items with weights.
+**Playing the same character again.** If you choose the same character for a new adventure, improve one stat by one level before you start (never above 4). Your special skill stays the same: you cannot change it. You keep your rewards, and your stress goes back to 0.
 
-**新しいキャラクター。** 慣れたGMは、新しいキャラクターを作れます。能力値は合計10で、3を超えるものはなし。特技を3つ、特別な力の候補を3つ、武器、弱点、重さのついた持ち物を決めます。
+**同じキャラクターでまた遊ぶとき。** 新しい冒険で同じキャラクターを選んだら、始める前に、能力値を1つだけ1レベル上げられます（4まで）。特別な力は前と同じで、変えられません。ごほうびはそのまま持っていて、ストレスは0にもどります。
+
+**New characters.** An experienced GM can create new ones: 10 stat points with no stat above 3, three skills, three special skills to choose from, a weapon, a weakness, a weight limit, and some items with weights.
+
+**新しいキャラクター。** 慣れたGMは、新しいキャラクターを作れます。能力値は合計10で、3を超えるものはなし。特技を3つ、特別な力の候補を3つ、武器、弱点、持てる重さ、重さのついた持ち物を決めます。
 
 ### THE ADVENTURERS / 冒険者たち
 
@@ -108,6 +112,10 @@ The result is read the same way for every roll.
 | 4–5 | Partial success: the character gets what they want, but there is a cost or complication.<br>部分成功：目的は達成しますが、代わりに代償や問題が起きます。 |
 | 1–3 | Failure: the character does not achieve the goal, and a complication makes the situation change.<br>失敗：目的は達成できず、何か問題が起きて状況が変わります。 |
 
+**Two partial successes make a full success.** If two players each get a partial success on the same problem, together they succeed fully. The wizard’s Ice Magic only cracks a fallen tree (a 4 on the D12); then the troll pushes it, gets another partial success, and the path is clear.
+
+**部分成功が2つで成功になります。** 同じ問題に二人が挑戦して、どちらも部分成功なら、合わせて成功です。魔法使いの「氷の魔法」では、倒れた木にひびが入っただけ（D12で4）。次にトロールが押して、これも部分成功。二人の力で、道が開きました。
+
 **A success is the best that is really possible.** The character’s stat decides the die, and the die says how well it goes. The GM decides what actually happens, considering what is possible. If an adventurer fights a dragon alone, even a full success is only a small cut. To do more, the adventurers need a better plan and each other.
 
 **成功とは、その場で本当にできることの中で、いちばんよい結果です。** キャラクターの能力値でダイスが決まり、どれだけうまくいくかはダイスが決めます。実際に何が起きるかは、何が可能かを考えてGMが決めます。ひとりでドラゴンと戦ったら、完全に成功しても小さな傷をつけるのがやっとです。もっと大きなことをするには、よい作戦と仲間の力が必要です。
@@ -118,9 +126,9 @@ The result is read the same way for every roll.
 
 **特技。** それぞれのキャラクターには3つの特技があります。3つとも、いつでも使えて、いつでも役に立ちます。ダイスがいらないこともよくあります。たとえば盗賊は、いつも安く買えます。判定が必要なとき、ダイスは能力値だけで決まります。特技でダイスは変わりません。その代わり、合う特技があると、起きることが変わります。成功すればおまけがつき、失敗しても被害が小さくなります。どう変わるかはGMが決めます。
 
-**Special skills.** A special skill goes beyond what a normal thief or wizard can do. Each character has three to choose from, but can have only one. Choose it at any time, even in the middle of the adventure, and tick it on the sheet. After that you can use it as often as you like, but you cannot change it. The GM may ask for a roll when the result is uncertain.
+**Special skills.** A special skill goes beyond what a normal thief or wizard can do. Each character has three to choose from, but can have only one. Choose it at any time, even in the middle of the adventure, and tick it on the sheet. After that you can use it as often as you like, but you cannot change it, even in later adventures. Each time you use it, roll a D12 instead of the stat die, and read the result in the usual way (section 2).
 
-**特別な力。** ふつうの盗賊や魔法使いにはできない、すごい力です。3つの中から、1つだけ選べます。冒険の途中でも、いつでも選べます。選んだらシートにチェックを入れます。そのあとは何度でも使えますが、ほかの力には変えられません。結果がわからないときは、GMが判定を求めることもあります。
+**特別な力。** ふつうの盗賊や魔法使いにはできない、すごい力です。3つの中から、1つだけ選べます。冒険の途中でも、いつでも選べます。選んだらシートにチェックを入れます。そのあとは何度でも使えますが、次の冒険でも、ほかの力には変えられません。使うたびに、能力値のダイスの代わりにD12を振ります。結果の読み方は、いつもと同じです（2章）。
 
 | CHARACTER / キャラクター | CHOOSE ONE / 一つ選ぶ |
 |---|---|
@@ -196,9 +204,9 @@ A weakness is a role-playing prompt, not an automatic dice penalty. The greedy t
 
 弱点は、演技や物語のきっかけであり、自動的にダイスが不利になるルールではありません。欲ばりな盗賊は宝に目がくらむかもしれません。プライドの高い勇者は無謀な挑戦をするかもしれません。動きの遅いドワーフは反応が遅れるかもしれません。力の弱いエルフは重労働が苦手かもしれません。おばかなトロールは勘違いをするかもしれません。こわがりな魔法使いはためらうかもしれません。プレイヤーは弱点に反して行動することもできます。
 
-The character sheet lists items, each with a weight. Tick them at any time, even when you suddenly need one, up to a total weight of 4. After that, you can swap items only at a shop. Your weapon weighs nothing. Rewards from an adventure are kept apart from normal items: write them in the Rewards box; they do not count towards the weight. Use items creatively. An item may make an action possible, easier, or safer; the GM decides whether a roll is needed.
+The character sheet lists items, each with a weight. Tick them at any time, even when you suddenly need one, up to the total weight on the sheet: 4 for the thief, the elf and the wizard, 6 for the Hero and the dwarf, and 8 for the troll. After that, you can swap items only at a shop. Your weapon weighs nothing. Rewards from an adventure are kept apart from normal items: write them in the Rewards box; they do not count towards the weight. Use items creatively. An item may make an action possible, easier, or safer; the GM decides whether a roll is needed.
 
-キャラクターシートには、重さのついた持ち物がのっています。急に必要になったときでも、いつでも選べます。重さは合計4までです。選んだ物は、お店でだけ交換できます。武器の重さは数えません。冒険でもらったごほうびは、ふつうの持ち物とは別です。「ごほうび」の欄に書き、重さは数えません。自由な発想で使ってください。道具によって、できるようになったり、簡単になったり、安全になったりします。ダイスを振る必要があるかはGMが決めます。
+キャラクターシートには、重さのついた持ち物がのっています。急に必要になったときでも、いつでも選べます。重さの合計は、盗賊・エルフ・魔法使いが4、勇者・ドワーフが6、トロールが8までです。選んだ物は、お店でだけ交換できます。武器の重さは数えません。冒険でもらったごほうびは、ふつうの持ち物とは別です。「ごほうび」の欄に書き、重さは数えません。自由な発想で使ってください。道具によって、できるようになったり、簡単になったり、安全になったりします。ダイスを振る必要があるかはGMが決めます。
 
 ## 8. For the Game Master / 8. ゲームマスターへ
 
@@ -209,7 +217,7 @@ The character sheet lists items, each with a weight. Tick them at any time, even
 - **Say yes, then add a consequence.** “Yes, you can take the boat, but its owner is running after you!”
 - **Too easy? Complicate things.** The weather changes, a rival arrives, or the plan works a little too well.
 - **Stuck? Send help from outside.** A friendly creature, a new clue, or a lucky find gets the story moving again. Do not make the players guess your answer.
-- **A failure is not the end.** Encourage the adventurers to try a different approach, and let them try again if it makes sense. Give a hint on how to do better: “You missed, but you noticed that the wind blows from the east.”
+- **A failure is not the end.** Encourage the adventurers to try a different approach, let another player have a turn, and let them try again if it makes sense. Give a hint on how to do better: “You missed, but you noticed that the wind blows from the east.”
 - **Let luck help.** Roll the D20 (section 5) to see if something unexpected saves the adventurers: “You are discovered, but a rabbit runs away and the guards follow it!”
 - **Give everyone a moment.** Ask the quieter players what their adventurer does, and use their ideas in the story.
 - **Keep it kind.** Characters do not die. When a roll fails, use slips, mud, tangled ropes, lost time, noisy distractions, or getting separated for a while.
@@ -220,13 +228,64 @@ The character sheet lists items, each with a weight. Tick them at any time, even
 - **まず「いいよ」と言い、それから結果をつける。** 「いいよ、その舟に乗れるよ。でも、持ち主が追いかけてきた！」
 - **簡単すぎるときは、ややこしくする。** 天気が変わる、ライバルが現れる、作戦がうまくいきすぎる、など。
 - **行き詰まったら、外から助けを出す。** 親切な生き物、新しい手がかり、幸運な発見などで、物語をまた動かします。GMの考えた答えを当てさせないでください。
-- **失敗しても終わりではない。** 別の方法を試すようにはげまし、無理がなければ、もう一度挑戦させてあげます。次にうまくいくヒントも出しましょう。「外れた！でも、東から風が吹いていることに気づいたよ。」
+- **失敗しても終わりではない。** 別の方法を試すようにはげまし、ほかのプレイヤーにも番を回しましょう。無理がなければ、もう一度挑戦させてあげます。次にうまくいくヒントも出しましょう。「外れた！でも、東から風が吹いていることに気づいたよ。」
 - **運に助けてもらう。** D20（5章）を振り、思いがけない出来事が冒険者を助けてくれるか決めます。「見つかった！でも、ウサギが飛び出して、見張りはそれを追いかけていったよ！」
 - **全員に見せ場を作る。** おとなしいプレイヤーにも「きみの冒険者はどうする？」と聞き、そのアイデアを物語に取り入れます。
 - **やさしい冒険にする。** キャラクターは死にません。判定に失敗したら、滑る、泥だらけになる、ロープが絡まる、時間を失う、大きな音で注意を引く、しばらくはぐれる、といった結果にします。
 - 協力、好奇心、親切、想像力のある計画を**ほめて、ごほうびをあげる**。
 
-## 9. Example scene: crossing the river / 9. 例：川を渡ろう
+## 9. Fighting / 9. 戦い
+
+A fight works like any other action. There is no turn order, and there are no hit points. The GM says what the enemy is doing and asks: “What do you do?” Anybody can jump in when it makes sense. The GM makes sure that everybody gets a chance.
+
+戦いも、ほかの行動と同じように進めます。決まった順番も、HPもありません。GMは敵が何をしているかを話し、「どうする？」と聞きます。誰でも、合うタイミングで行動できます。全員に出番が回るように、GMが気をつけましょう。
+
+1. **Say your plan.** Hit, shoot, trip, trick, scare, protect a friend: anything goes.<br>**作戦を言う。** なぐる、撃つ、転ばせる、だます、おどかす、仲間を守る。何でもかまいません。
+2. **The GM warns you.** “If it goes wrong, it may grab your axe!” You can still change your mind.<br>**GMが危険を伝える。** 「失敗したら、オノを取られるかも！」聞いてから、作戦を変えてもかまいません。
+3. **Roll the stat die,** or a D12 for your special skill.<br>**能力値のダイスを振る。** 特別な力ならD12です。
+
+| ROLL / 出目 | WHAT HAPPENS / 結果 | BIG ENEMY / 大きな敵 |
+|---|---|---|
+| 6 or more<br>6以上 | You do it, and nothing goes wrong.<br>うまくいく。困ったことも起きない。 | Fill 2 slices<br>2切れぬる |
+| 4–5 | You do it, but the enemy does something too.<br>うまくいくが、敵にも何かされる。 | Fill 1 slice<br>1切れぬる |
+| 1–3 | You do not do it, and the enemy does something.<br>うまくいかず、敵に何かされる。 | – |
+
+The enemy never rolls. It only acts when a player rolls 5 or less. You can improve a bad result with a stress throw, as always (section 4).
+
+敵はダイスを振りません。プレイヤーの出目が5以下のときだけ、敵が何かします。いつものように、ストレス判定で結果をよくできます（4章）。
+
+### SMALL AND BIG ENEMIES / 小さな敵と大きな敵
+
+- **Small enemies,** like a goblin or a guard, are out of the fight after one success, even a partial one.<br>**小さな敵**（ゴブリンや兵士など）は、1回の成功で倒せます。部分成功でもかまいません。
+- **Big enemies** get a circle, cut into slices like a pizza. When all the slices are full, the enemy is beaten. Use 4 slices for a tough enemy and 6 for a dangerous one. For the main villain, use 2 slices for each player, and at least 6.<br>**大きな敵**には、ピザのように切り分けた円をかきます。全部ぬったら勝ちです。手ごわい敵は4切れ、危険な敵は6切れ。一番の悪役は、プレイヤー1人につき2切れ（最低6切れ）です。
+- **A really clever idea** fills 1 extra slice.<br>**とてもよいアイデア**なら、1切れ多くぬれます。
+- **Beaten does not mean dead.** The enemy runs away, falls asleep, gives up, or says sorry. The players decide how it ends.<br>**勝っても、殺すわけではありません。** 敵は逃げる、眠る、降参する、あやまるなど。どう終わるかは、プレイヤーが決めます。
+
+### WHAT THE ENEMY CAN DO / 敵がすること
+
+The GM chooses one thing that fits the story:
+
+GMは、話に合うものを1つ選びます。
+
+- **Trouble:** you fall over, lose your weapon, get trapped, or the enemy calls a friend.<br>**困ったこと：** 転ぶ、武器を落とす、つかまる、敵が仲間を呼ぶ。
+- **Hurt:** write what happened in the Damage box on your sheet, like “twisted ankle”. You cannot do things that need it: no running!<br>**けが：** 「足をひねった」のように、シートの「けが」の欄に書きます。そのけがで無理なことはできません。走るのはなし！
+- **A second hurt:** you are out of the fight until a friend helps you. Nobody dies.<br>**2つ目のけが：** 仲間が助けてくれるまで、戦いを休みます。誰も死にません。
+
+A shield or heavy armour stops one hurt in each fight. Rest or a healing potion takes a hurt away.
+
+盾か重いよろいがあれば、1回の戦いで1度だけ、けがを防げます。けがは、休むか、回復の薬で治ります。
+
+### EXAMPLE: THE GIANT CRAB / 例：巨大ガニ
+
+A giant crab blocks the bridge. It is tough, so the GM draws a circle with 4 slices.
+
+巨大なカニが橋をふさいでいます。手ごわいので、GMは4切れの円をかきます。
+
+- **Dwarf:** “I hit it with my axe!” Strength 3 = D8. A 4: 1 slice, but the crab grabs the axe.<br>**ドワーフ：** 「オノでなぐる！」力3＝D8。出目は4。1切れぬるが、カニにオノをつかまれる。
+- **Elf:** “I shoot the claw, so it lets go!” Dexterity 3 = D8. A 7: 2 slices, and the dwarf gets the axe back.<br>**エルフ：** 「はさみを撃って、放させる！」器用さ3＝D8。出目は7。2切れぬり、ドワーフはオノを取り返す。
+- **Thief:** “I tickle it under the shell!” Dexterity 3 = D8. A 5: the last slice! The crab runs away giggling, but the thief falls into the water.<br>**盗賊：** 「こうらの下をくすぐる！」器用さ3＝D8。出目は5。最後の1切れ！ カニは笑いながら逃げるが、盗賊は水に落ちる。
+
+## 10. Example scene: crossing the river / 10. 例：川を渡ろう
 
 The company reaches a wide river. The current is strong, and the old bridge has collapsed. Everyone - including their equipment - must get to the other bank. The GM describes the situation, but does not decide how the party must solve it. Let the players invent a plan. This river is so wide and fast that even the experts must roll. It is an ordinary day: no special skills and no stress.
 
