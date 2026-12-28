@@ -67,19 +67,19 @@ GM読み上げ文 — 日本語
 ```text
 Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
 
-A long underground hall with stone pillars. Rows of empty medieval suits of armour stand along both walls. In a few of them, a soft violet light glows inside the open helmet, and one is just stepping down from its stand. At the far end, behind the armour, dark stone steps lead down, beside an empty wooden weapon rack. Exciting but not frightening; the armour is clearly empty.
+A long underground hall with stone pillars. Rows of empty medieval suits of armour stand along both walls. A soft violet light glows inside every open helmet, and several suits are stepping down from their stands. Far away in the shadows, one taller suit stands perfectly still. At the far end, behind the armour, dark stone steps lead down, beside an empty wooden weapon rack. Exciting but not frightening; the armour is clearly empty.
 
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
-A long hall, full of empty suits of armour. At the far end, steps lead down into the dark. You take one step. Then a purple light glows inside a helmet. Clank. Clank. CLANK. The armour is walking, and there is nobody inside.
+A long hall, with twenty empty suits of armour along the walls. At the far end, steps lead down into the dark. You take one step. A purple light glows inside a helmet. Then in another. Then in all of them! Clank. Clank. CLANK. The whole room is walking, and there is nobody inside.
 
-**“IN-TRU-DERS,” say the empty helmets. They stand between you and the steps. What do you do?**
+**“IN-TRU-DERS,” say twenty empty helmets. They stand between you and the steps. What do you do?**
 
 GM読み上げ文 — 日本語
-長い広間に、からっぽの鎧がずらりと並んでいます。奥には、暗闇へ下りる階段が見えます。一歩ふみ出したとたん、兜の中に紫色の光がともります。ガシャン。ガシャン。ガシャン！ 鎧が歩きだしました。中には誰もいません。
+長い広間の壁ぞいに、からっぽの鎧が20体並んでいます。奥には、暗闇へ下りる階段が見えます。一歩ふみ出すと、兜の中に紫色の光がともります。となりの兜にも。そして、全部の兜に！ ガシャン。ガシャン。ガシャン！ 部屋中の鎧が歩きだしました。中には誰もいません。
 
-**「シン・ニュウ・シャ」と、からっぽの兜が言います。鎧は、階段の前に立ちふさがっています。どうしますか？**
+**「シン・ニュウ・シャ」と、20個のからっぽの兜が言います。鎧は、階段の前に立ちふさがっています。どうしますか？**
 ```
 
 ## 5. The lake monster / 湖の怪物

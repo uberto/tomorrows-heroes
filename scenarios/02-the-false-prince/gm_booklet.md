@@ -32,7 +32,7 @@ This booklet is for the GM. Read aloud only the marked passages. It stands alone
 |---|---|---|
 | 1. The cell<br>牢屋 | Trick the guard and find the secret passage.<br>見張りをだまし、秘密の通路を見つける。 | A way down<br>下への道 |
 | 2. The skeleton guard<br>骸骨の番兵 | Find someone to take his place, or fight him.<br>代わりの番兵を見つける。または戦う。 | A hundred keys, or a sword and a helmet<br>100本のかぎ、または剣と兜 |
-| 3. The armour hall<br>鎧の広間 | Fight the walking armour.<br>歩く鎧と戦う。 | The way down to the lake<br>湖へ下りる道 |
+| 3. The armour hall<br>鎧の広間 | Switch off a room full of walking armour.<br>部屋いっぱいの歩く鎧を止める。 | The way down to the lake<br>湖へ下りる道 |
 | 4. The black lake<br>黒い湖 | Free Tiny from the chain.<br>タイニーを鎖から助ける。 | A ride, and a golden ring<br>湖を渡る手段と、金の輪 |
 | 5. The deepest cell<br>一番深い牢屋 | Meet the real prince.<br>本物の王子に会う。 | The truth about the crown, and their weapons<br>冠の秘密と、自分たちの武器 |
 | 6. The throne room<br>玉座の間 | Unmask the wizard and defeat him.<br>魔法使いの正体をあばき、倒す。 | Freedom<br>自由 |
@@ -205,33 +205,45 @@ The troll or the Hero can beat him, even without a weapon. He is a tough enemy: 
 
 > **READ ALOUD / 読み上げ** · **SHOW CARD 4 / カード4を見せる**
 >
-> A long hall, full of empty suits of armour. At the far end, steps lead down into the dark. You take one step. Then a purple light glows inside a helmet. Clank. Clank. CLANK. The armour is walking, and there is nobody inside.
+> A long hall, with twenty empty suits of armour along the walls. At the far end, steps lead down into the dark. You take one step. A purple light glows inside a helmet. Then in another. Then in all of them! Clank. Clank. CLANK. The whole room is walking, and there is nobody inside.
 >
-> **“IN-TRU-DERS,” say the empty helmets. They stand between you and the steps. What do you do?**
+> **“IN-TRU-DERS,” say twenty empty helmets. They stand between you and the steps. What do you do?**
 >
-> 長い広間に、からっぽの鎧がずらりと並んでいます。奥には、暗闇へ下りる階段が見えます。一歩ふみ出したとたん、兜の中に紫色の光がともります。ガシャン。ガシャン。ガシャン！ 鎧が歩きだしました。中には誰もいません。
+> 長い広間の壁ぞいに、からっぽの鎧が20体並んでいます。奥には、暗闇へ下りる階段が見えます。一歩ふみ出すと、兜の中に紫色の光がともります。となりの兜にも。そして、全部の兜に！ ガシャン。ガシャン。ガシャン！ 部屋中の鎧が歩きだしました。中には誰もいません。
 >
-> **「シン・ニュウ・シャ」と、からっぽの兜が言います。鎧は、階段の前に立ちふさがっています。どうしますか？**
+> **「シン・ニュウ・シャ」と、20個のからっぽの兜が言います。鎧は、階段の前に立ちふさがっています。どうしますか？**
 
-This fight should be fast, noisy and a little silly. The armour is empty, so nobody gets hurt when it falls to pieces. The adventurers have no weapons, except perhaps Clatterby’s sword, so they need tricks, and the things they have found.
+This fight should be fast, noisy and a little silly. There are far too many suits to beat one by one, and each one that falls puts itself together again. **The only way to win is to switch them all off.** The adventurers have no weapons, except perhaps Clatterby’s sword, so they need tricks, and the things they have found.
 
-この戦いは、速く、にぎやかに、少しおかしく進めましょう。鎧の中はからっぽなので、ばらばらになっても誰もけがをしません。冒険者には武器がない（あってもクラタビーの剣だけな）ので、工夫と、見つけた物で戦います。
+この戦いは、速く、にぎやかに、少しおかしく進めましょう。鎧は多すぎて、1体ずつ倒すことはできません。倒しても、すぐ元にもどります。**勝つには、全部をいっぺんに止めるしかありません。** 冒険者には武器がない（あってもクラタビーの剣だけな）ので、工夫と、見つけた物で戦います。
+
+### The purple crystal / 紫の水晶
+
+One tall suit at the far end never moves. Inside its helmet is a big purple crystal: Malvane’s magic, which moves all the others. Do not tell the players. Let them find out:
+
+奥にある背の高い鎧だけは、まったく動きません。その兜の中に、大きな紫の水晶があります。マルベインの魔法で、ほかの鎧を全部動かしているのです。すぐに教えないで、プレイヤーに見つけてもらいましょう。
+
+- **Everybody** sees a flash at the far end each time a suit gets up again.<br>**全員：** 鎧が起き上がるたびに、奥で何かが光る。
+- **The wizard** feels that all the magic comes from one place. **The elf** sees the one suit that stands still.<br>**魔法使い**は、魔法が全部1つの場所から来ていると感じる。**エルフ**は、1体だけ動かない鎧に気づく。
+
+To switch the armour off, they need two successes: one to **get past the suits**, and one to **stop the crystal**. They can pull it out, break it, or cover it with a bucket or a blanket. Then all the suits fall down at once. CRASH!
+
+鎧を止めるには、成功が2回必要です。1回は**鎧の間を通り抜ける**ため、もう1回は**水晶を止める**ためです。引きぬいても、こわしても、バケツや毛布をかぶせてもかまいません。すると、鎧は全部いっぺんにくずれ落ちます。ガッシャーン！
 
 | WALKING ARMOUR / 歩く鎧 | |
 |---|---|
-| **Size**<br>**大きさ** | Small: one success each. There is one suit of armour for each player.<br>小さな敵。1体につき1回の成功で倒せる。鎧の数はプレイヤーの人数と同じ。 |
-| **Weak point**<br>**弱点** | Without its helmet, the purple light goes out. It is also very bad at turning round.<br>兜を取ると、紫色の光が消える。後ろを向くのもとても苦手。 |
-| **What it can do**<br>**敵がすること** | It pushes you over. / It sits on you: lose a turn. / It puts a helmet on your head, back to front. / It clangs so loudly that you take 1 stress.<br>つき飛ばされる。／上にすわられて1回休み。／兜を後ろ前にかぶせられる。／ものすごい音で、ストレスが1増える。 |
+| **One suit**<br>**1体の鎧** | One success knocks it down, but it gets up again on the next turn. It is very bad at turning round.<br>1回の成功で倒れるが、次の番には起き上がる。後ろを向くのがとても苦手。 |
+| **What they can do**<br>**敵がすること** | They push you over. / One sits on you: lose a turn. / They put a helmet on your head, back to front. / They clang so loudly that you take 1 stress.<br>つき飛ばされる。／上にすわられて1回休み。／兜を後ろ前にかぶせられる。／ものすごい音で、ストレスが1増える。 |
 
 ### Possible ideas / 考えられる方法
 
-- Trip them with a blanket or a chain; push one so that they all fall like dominoes; put a bucket over a helmet; stand still and pretend to be armour; slide under their legs to reach the steps.<br>毛布や鎖で転ばせる。1体を押してドミノのように倒す。兜にバケツをかぶせる。じっとして鎧のふりをする。足の間をすべって階段へ行く。
+- Push one so that they all fall like dominoes, and run before they get up; hold them back with a chain while the thief climbs along the wall; put on a helmet and walk with them; slide under their legs; throw a stone at the crystal.<br>1体を押してドミノのように倒し、起き上がる前に走る。鎖で押さえている間に、盗賊が壁を伝って行く。兜をかぶって、いっしょに歩く。足の間をすべって通る。水晶に石を投げる。
 
 ### Reward: the way down / 報酬：下への道
 
-The steps to the black lake are free. If the players look for their weapons, they are not here: there is only an empty weapon rack, with a note. “All weapons moved to the armoury. Locked! By order of Prince Leo.”
+The steps to the black lake are free. The crystal goes dark. Remind the players of it in the final fight: Malvane’s staff has a purple stone, too. If the players look for their weapons, they are not here: there is only an empty weapon rack, with a note. “All weapons moved to the armoury. Locked! By order of Prince Leo.”
 
-黒い湖へ下りる階段が通れるようになります。武器を探しても、ここにはありません。からっぽの武器かけに、紙がはってあるだけです。「武器はすべて武器庫へ移した。かぎをかけた！ レオ王子の命令」
+黒い湖へ下りる階段が通れるようになります。水晶の光は消えます。最後の戦いで、思い出させてあげましょう。マルベインの杖にも、紫の石があります。武器を探しても、ここにはありません。からっぽの武器かけに、紙がはってあるだけです。「武器はすべて武器庫へ移した。かぎをかけた！ レオ王子の命令」
 
 **Things to find:** an iron glove (1), a rusty chain (2), a tin of oil (1), a torch (1), a few silver coins hidden in an iron boot (0).
 
