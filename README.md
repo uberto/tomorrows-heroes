@@ -29,7 +29,7 @@ What to expect:
 | [Rulebook](rules/rulebook_en_ja.pdf) | Everyone | 9, A4 |
 | [Character sheets](characters/character_sheets_en_ja.pdf) | One page per player | 6, A4 |
 | [Adventure 1: The Dragon Nest and the Whispering Wood](scenarios/01-dragon-nest-and-the-whispering-wood/gm_booklet_en_ja.pdf) | **Game Master only: spoilers!** | 12, A4 |
-| [Adventure 2: The False Prince](scenarios/02-the-false-prince/gm_booklet_en_ja.pdf) | **Game Master only: spoilers!** | 11, A4 |
+| [Adventure 2: The False Prince](scenarios/02-the-false-prince/gm_booklet_en_ja.pdf) | **Game Master only: spoilers!** | 12, A4 |
 | [Adventure 2: GM maps](scenarios/02-the-false-prince/gm_maps_en_ja.pdf) | **Game Master only: spoilers!** | 4, A4 |
 
 [Adventure 1 player cards / 冒険1のプレイヤー用カード](scenarios/01-dragon-nest-and-the-whispering-wood/player_cards.md) — The GM can show one bilingual card at a time or print the nine-page set.

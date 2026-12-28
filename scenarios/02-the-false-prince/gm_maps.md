@@ -44,7 +44,7 @@ The traps are old and more embarrassing than dangerous. Nobody gets hurt.
 #*....####.......###############
 #..1..####.....*.#######.......#
 #.....####...7...#######.%...%.#
-#....@####.......#######.......#
+#....?####.......#######.......#
 #####>####.......#######.%...%.#
 #####.#######?##########.......#
 #####A####.......#######.%...%.#
@@ -63,7 +63,7 @@ The traps are old and more embarrassing than dangerous. Nobody gets hurt.
 
 | DRAW IT WHEN… / かくタイミング | WHAT TO DRAW / かく物 |
 |---|---|
-| The game starts<br>ゲームの始まり | Room 1. Add the grate when they move the straw.<br>部屋1。わらをどけたら、鉄格子をかき足す。 |
+| The game starts<br>ゲームの始まり | Room 1. Add the secret passage when they pull out the stone.<br>部屋1。石を引きぬいたら、秘密の通路をかき足す。 |
 | They go down the steps<br>階段を下りる | The steps and the door, then room 2.<br>階段と扉、次に部屋2。 |
 | Clatterby lets them pass<br>クラタビーが通してくれる | The corridor. They can go straight on, or turn down to room 8.<br>通路。まっすぐ進むか、曲がって部屋8へ行くか選べる。 |
 | They open the big door<br>大きな扉を開ける | The whole armour hall, 3, with the armour and the steps down.<br>鎧の広間3の全体と、鎧、下りる階段。 |
@@ -75,9 +75,9 @@ The traps are old and more embarrassing than dangerous. Nobody gets hurt.
 | **C. The punching chest**<br>**パンチの宝箱** | The dust around the chest has a round clean spot.<br>宝箱の前だけ、丸くほこりがない。 | A boxing glove on a spring! Lose a turn. Under it there is a small bag of old coins (0).<br>ばねつきのグローブが飛び出す！ 1回休み。その下に、古い硬貨の小さなふくろ（0）がある。 |
 | **D. The net**<br>**網** | A thin rope goes up the wall.<br>細いロープが壁を上へのびている。 | A net falls on two characters. A bell rings, and the armour is ready for them.<br>網が二人の上に落ちてくる。鈴が鳴り、鎧たちが待ちかまえる。 |
 
-**Secret doors.** The one between 2 and 7 leads to the mouse library: tiny footprints go under the wall. The one between 8 and 3 opens near the steps down, behind the armour. The dwarf notices it, because the stones are newer.
+**Secret doors.** The one in room 1 is the loose stone in the cell. The one between 2 and 7 leads to the mouse library: tiny footprints go under the wall. The one between 8 and 3 opens near the steps down, behind the armour. The dwarf notices it, because the stones are newer.
 
-**秘密の扉。** 2と7の間の扉は、ネズミの図書館へ続きます。小さな足跡が壁の下へ消えています。8と3の間の扉は、鎧たちの後ろ、下りる階段の近くに出ます。石が新しいので、ドワーフなら気づきます。
+**秘密の扉。** 部屋1の扉は、牢屋のゆるんだ石です。2と7の間の扉は、ネズミの図書館へ続きます。小さな足跡が壁の下へ消えています。8と3の間の扉は、鎧たちの後ろ、下りる階段の近くに出ます。石が新しいので、ドワーフなら気づきます。
 
 ## Map 2. The black lake / 地図2. 黒い湖
 

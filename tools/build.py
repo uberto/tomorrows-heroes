@@ -104,6 +104,8 @@ def markdown(text, before_first_section=True):
             else:
                 before_first_section = False
             out.append(f"<h{level}>{title}</h{level}>")
+        elif first == "---":
+            out.append('<div class="newpage"></div>')
         elif first == "```map":
             out.append(map_svg(lines[1:-1]))
         elif first.startswith(">"):

@@ -30,7 +30,7 @@ This booklet is for the GM. Read aloud only the marked passages. It stands alone
 
 | PART / 場面 | WHAT HAPPENS / できごと | WHAT THEY GAIN / 手に入るもの |
 |---|---|---|
-| 1. The cell<br>牢屋 | Escape through the grate.<br>鉄格子から抜け出す。 | A way down<br>下への道 |
+| 1. The cell<br>牢屋 | Trick the guard and find the secret passage.<br>見張りをだまし、秘密の通路を見つける。 | A way down<br>下への道 |
 | 2. The skeleton guard<br>骸骨の番兵 | Find someone to take his place.<br>代わりの番兵を見つける。 | A hundred keys<br>100本のかぎ |
 | 3. The armour hall<br>鎧の広間 | Fight the walking armour.<br>歩く鎧と戦う。 | The way down to the lake<br>湖へ下りる道 |
 | 4. The black lake<br>黒い湖 | Free Tiny from the chain.<br>タイニーを鎖から助ける。 | A ride, and a golden ring<br>湖を渡る手段と、金の輪 |
@@ -109,11 +109,11 @@ There are two fights in this adventure. They use the fighting rules in the ruleb
 >
 > The heavy door slams shut. You are in a cold cell under Highmoor Castle. The guards have taken everything: your weapons, your bags, even your sandwiches. “The royal crown is gone,” says the captain, “and you were the last people to see it!”
 >
-> **But you did not do it! In the corner, cold air blows up through an old grate under the straw. Can you get out before sunrise?**
+> **But you did not do it! The walls are thick, the door is locked, and a guard is sitting outside. Can you get out before sunrise?**
 >
 > 重い扉がガシャンと閉まります。ここはハイムーア城の地下にある、寒い牢屋です。武器も、かばんも、サンドイッチまで、全部兵士に取り上げられてしまいました。「王家の冠が消えた。最後に見たのはお前たちだ！」と隊長が言います。
 >
-> **でも、あなたたちはやっていません！ すみのわらの下に古い鉄格子があり、冷たい風が吹き上げてきます。日の出までに抜け出せるでしょうか？**
+> **でも、あなたたちはやっていません！ 壁は厚く、扉にはかぎがかかり、外には見張りがすわっています。日の出までに抜け出せるでしょうか？**
 
 Let them look around for a moment. Then the false prince arrives.
 
@@ -129,13 +129,27 @@ If they invent a confession, he only laughs: he knows that it is not true. How c
 
 うその白状をしても、王子は笑うだけです。本当ではないと知っているからです。なぜ、そんなにはっきりわかるのでしょう？ これは手がかりです。よく見ると、壁にうつった王子の影がおかしいことに気づきます。背が高くてやせていて、とがった帽子をかぶっています。
 
+---
+
 ### Getting out / 抜け出す方法
 
-The grate is old and rusty, and steps lead down into the dark. The door leads up to twenty guards playing cards, so down is the better way. If the party tries the door anyway, let them hear the guards laughing before anybody is caught.
+One big stone in the back wall hides a secret passage, with steps going down. The players have no clue about it: let them search. A guard sits outside the door, and twenty more play cards upstairs. **If they try anything while he is listening, he comes to look:** “Hey! What are you doing in there?” They must stop, and find a way to keep him busy.
 
-鉄格子は古くてさびています。その下には、暗闇へ続く階段があります。扉の先は上へ続きますが、兵士が20人もトランプをしているので、下へ行くほうがよさそうです。それでも扉から出ようとしたら、つかまる前に兵士たちの笑い声を聞かせてあげましょう。
+奥の壁の大きな石の後ろに、下りの階段がある秘密の通路が隠されています。プレイヤーには手がかりがありません。自分たちで探してもらいましょう。扉の外には見張りが一人、上の階にはトランプをしている兵士が20人います。**見張りに聞こえるときに何かしようとすると、見に来ます。** 「おい！ 中で何をしている？」すぐにやめて、見張りの気をそらす方法を考えなければなりません。
 
-- The troll can pull the grate; the dwarf knows which stone is loose; the thief can open the lock with a bent spoon; the elf can slip through the gap; the wizard can heat the rust; the Hero can distract the guard.<br>トロールは鉄格子を引っぱり、ドワーフはゆるんだ石を見つけ、盗賊は曲がったスプーンで錠を開け、エルフはすき間を通り抜け、魔法使いはさびた所を熱し、勇者は見張りの気を引くなど。
+It takes teamwork. Tell each player only what their own character notices:
+
+チームワークが必要です。それぞれのキャラクターが気づいたことだけを、そのプレイヤーに伝えましょう。
+
+- **Elf:** smells mushrooms and lake water. The smell comes from a thin crack in the back wall.<br>**エルフ：** キノコと湖の水のにおいに気づく。奥の壁の細い割れ目からにおってくる。
+- **Dwarf:** feels a weakness in the stones around the crack. One of them is loose.<br>**ドワーフ：** 割れ目のまわりの石をさわると、弱い所がわかる。1つだけゆるんでいる。
+- **Thief:** distracts the guard, because moving the stone is very noisy. The Hero can help with a loud, boring story.<br>**盗賊：** 石を動かすと大きな音がするので、見張りの気をそらす。勇者も、長くてたいくつな話を大声でして手伝える。
+- **Troll:** pulls out the stone, and there is the secret passage!<br>**トロール：** 石を引きぬくと、秘密の通路が現れる！
+- **Wizard:** makes a light to show the way down. It is completely dark in there.<br>**魔法使い：** 光を出して道を照らす。中はまっ暗だ。
+
+If a character is not in the game, another one can do that part with a good idea. If a roll fails, the guard comes back. If the players are stuck, he falls asleep, or a mouse runs out of the crack.
+
+いないキャラクターの役は、ほかのキャラクターがよいアイデアで代わりにできます。判定に失敗したら、見張りが戻ってきます。行き詰まったら、見張りが居眠りを始めるか、割れ目からネズミが飛び出します。
 
 **Things to find:** a bent spoon (0), a wooden bucket (1), an old blanket (1), a loose stone (1), a candle end (0), a dead mouse (0).
 

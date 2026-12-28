@@ -79,5 +79,6 @@ body { margin: 0; color: #222; font: 10pt/1.5 "Noto Sans CJK JP", "Noto Sans JP"
 .sheet .stress { float: right; display: flex; gap: 1.6mm; }
 .sheet .stress i { background: #fff; width: 6.5mm; height: 4.8mm; border: 1pt solid #222; border-radius: 1.6mm; }
 .sheet footer { font-size: 6.5pt; color: #666; text-align: center; }
+.doc .newpage { break-after: page; }
 .doc svg.map { display: block; width: 100%; max-height: 104mm; margin: 2mm 0 3mm; font-family: "Noto Sans CJK JP", sans-serif; }
 .sheet .damage h2 { height: 7mm; }

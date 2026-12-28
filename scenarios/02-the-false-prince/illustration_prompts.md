@@ -11,19 +11,19 @@ One block per card. The pictures do not exist yet: save each one as `player_card
 ```text
 Create a bilingual card with a wide 2:1 illustration above a cream text panel. Use a realistic storybook fantasy style. Use lifelike proportions, natural textures, warm lantern light against cool stone, and rich, believable colors. The mood is adventurous and a little spooky, but always safe for children. Avoid cartoon features, blood and horror. Keep the illustration itself free of text, borders and adventurers.
 
-A low stone cell under a castle at night. A single barred window high in the wall lets in a thin beam of moonlight. Clean straw covers the floor, with a wooden bucket, a bent spoon and a folded blanket. In the corner, half hidden by straw, is an old iron grate in the floor, and a faint draught lifts a few straws above it. Through the bars of the door, a warm lantern glows in the corridor. Show no people.
+A low stone cell under a castle at night. A single barred window high in the wall lets in a thin beam of moonlight. Clean straw covers the floor, with a wooden bucket, a bent spoon and a folded blanket. The walls are made of big, old, uneven stones, and there is no visible way out. Through the bars of the door, a warm lantern glows in the corridor beside the guard’s empty stool. Show no people, and no sign of a secret passage.
 
 Below the illustration, print both passages verbatim in separate paragraphs, English first and Japanese second. Use large, dark, readable type and a Japanese font with full kanji support. Expand the panel to fit all text. Omit instructions, headings and language labels from the finished card.
 
 GM read-aloud — English
 The heavy door slams shut. You are in a cold cell under Highmoor Castle. The guards have taken everything: your weapons, your bags, even your sandwiches. “The royal crown is gone,” says the captain, “and you were the last people to see it!”
 
-**But you did not do it! In the corner, cold air blows up through an old grate under the straw. Can you get out before sunrise?**
+**But you did not do it! The walls are thick, the door is locked, and a guard is sitting outside. Can you get out before sunrise?**
 
 GM読み上げ文 — 日本語
 重い扉がガシャンと閉まります。ここはハイムーア城の地下にある、寒い牢屋です。武器も、かばんも、サンドイッチまで、全部兵士に取り上げられてしまいました。「王家の冠が消えた。最後に見たのはお前たちだ！」と隊長が言います。
 
-**でも、あなたたちはやっていません！ すみのわらの下に古い鉄格子があり、冷たい風が吹き上げてきます。日の出までに抜け出せるでしょうか？**
+**でも、あなたたちはやっていません！ 壁は厚く、扉にはかぎがかかり、外には見張りがすわっています。日の出までに抜け出せるでしょうか？**
 ```
 
 ## 2. The prince at the bars / 牢屋に来た王子
