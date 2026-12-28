@@ -230,7 +230,7 @@ Traps can hurt. The first character rolls Dexterity:
 
 わなでけがをすることもあります。先頭のキャラクターが、器用さで判定します。
 
-- **6 or more:** they jump away. **4–5:** they get away, but they drop something. **1–3:** they are hurt. Write it in the Damage box.<br>**6以上：** よける。**4〜5：** よけるが、何かを落とす。**1〜3：** けがをする。シートの「けが」の欄に書く。
+- **6 or more:** they jump away. **4–5:** the trap gets them, but it does not hurt. **1–3:** it gets them, and they are hurt. Write it in the Damage box.<br>**6以上：** よける。**4〜5：** わなにかかるが、けがはしない。**1〜3：** わなにかかって、けがをする。シートの「けが」の欄に書く。
 - **Nobody dies.** After a second hurt, the character must rest until a friend helps. If the party is having a hard time, leave the other traps out.<br>**誰も死にません。** 2つ目のけがをしたら、仲間が助けてくれるまで休みます。大変そうなら、残りのわなは省きましょう。
 
 **Things to find:** an old bell rope (2), a torch (1), a wooden spoon (0), one odd sock (0), a three-legged chair (2), an iron helmet (1), a dead mouse (0), a silver coin (0).

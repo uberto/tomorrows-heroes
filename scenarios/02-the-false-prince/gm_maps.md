@@ -30,7 +30,7 @@
 ### How traps work / わなのルール
 
 - **Only the wizard, the elf and the thief** can find a trap, and only if they say that they are looking. Then read them the clue: no roll.<br>**魔法使い、エルフ、盗賊だけ**が、わなを見つけられます。「探す」と言ったときだけです。そのときは手がかりを読みます。判定はいりません。
-- **Nobody is looking?** Say nothing. The first character rolls Dexterity. 6 or more: they jump away. 4–5: they get away, but drop something. 1–3: they are hurt, as the table says.<br>**誰も探していなければ、** 何も言いません。先頭のキャラクターが器用さで判定します。6以上ならよけます。4〜5なら、よけるが何かを落とします。1〜3なら、表のけがをします。
+- **Nobody is looking?** Say nothing. The first character rolls Dexterity. 6 or more: they jump away. 4–5: the trap gets them, but it does not hurt. 1–3: it gets them, and they are hurt.<br>**誰も探していなければ、** 何も言いません。先頭のキャラクターが器用さで判定します。6以上ならよけます。4〜5なら、わなにかかるが、けがはしません。1〜3なら、わなにかかって、けがをします。
 - **Write the hurt in the Damage box.** Rest or a friend’s help takes it away. Nobody dies: after a second hurt, the character rests until a friend helps.<br>**けがは「けが」の欄に書きます。** 休むか、仲間に助けてもらうと治ります。誰も死にません。2つ目のけがをしたら、仲間が助けてくれるまで休みます。
 - **Too hard, or short of time?** Two or three traps are enough. Leave out the others.<br>**大変なとき、時間が足りないときは、** 2つか3つで十分です。残りは省きましょう。
 
@@ -84,14 +84,29 @@ Draw the cell first, and the secret passage when they pull out the stone. After 
 
 ### Traps on map 1 / 地図1のわな
 
-| TRAP / わな | CLUE / 手がかり | HURT / けが |
+Every trap is different for every character, so have fun with it. **Hurt** is only for a roll of 1–3.
+
+わなの結果は、キャラクターによって変わります。楽しんでください。**けが**をするのは、出目が1〜3のときだけです。
+
+| TRAP / わな | CLUE / 手がかり | WHAT HAPPENS / どうなる |
 |---|---|---|
-| **A. The slide**<br>**すべり台** | One step is much shinier than the others.<br>1段だけ、やけにぴかぴかしている。 | The steps fold flat. Wheee! A sore knee: no running.<br>階段が平らになる。ヒューッ！ ひざを打った。走れない。 |
-| **B. The pit**<br>**落とし穴** | The floor sounds hollow.<br>床をたたくと、下がからっぽの音がする。 | You fall into a hole. A twisted ankle: no climbing.<br>穴に落ちる。足をひねった。登れない。 |
-| **C. The punching chest**<br>**パンチの宝箱** | The dust around the chest has a round clean spot.<br>宝箱の前だけ、丸くほこりがない。 | A boxing glove on a spring! A black eye: no shooting or reading.<br>ばねつきのグローブ！ 目のまわりが青くなる。弓も読書もむり。 |
-| **D. The net**<br>**網** | A thin rope goes up the wall.<br>細いロープが壁を上へのびている。 | A net full of old pots. A bump on the head: you forget your friends’ names.<br>古いなべの入った網が落ちてくる。頭にこぶ。仲間の名前を忘れる。 |
-| **E. The star floor**<br>**星の床** | Some floor stones have stars, some have moons. Only the stars are safe.<br>床石には星と月の模様。安全なのは星だけ。 | Ice-cold water! A terrible cold, ATCHOO: no sneaking.<br>氷のように冷たい水！ ひどいかぜをひいた。ハクション！ しのび足はむり。 |
-| **F. The big mousetrap**<br>**大きなネズミ取り** | It smells of cheese, but there is no cheese.<br>チーズのにおいがするのに、チーズがない。 | SNAP! A squashed finger: you can use only one hand.<br>バチン！ 指をはさまれた。片手しか使えない。 |
+| **A. The slide**<br>**すべり台** | One step is much shinier than the others.<br>1段だけ、やけにぴかぴかしている。 | The stairs become a slide. Wheee! Everybody lands in a heap. Let the troll go first, or he lands on top! **Hurt:** a sore knee, no running.<br>階段がすべり台になる。ヒューッ！ 全員、下で山積みに。トロールは先に行かせよう。最後だと、みんなの上に落ちてくる！ **けが：** ひざを打った。走れない。 |
+| **B. The hole**<br>**落とし穴** | The floor sounds hollow.<br>床をたたくと、下がからっぽの音がする。 | The floor opens. The elf just jumps out again. The dwarf says that it is a very well made hole. The troll gets stuck, and needs help from everybody: one, two, three, PULL! **Hurt:** a twisted ankle, no climbing.<br>床が開く。エルフは、ぴょんと跳んで出てくる。ドワーフは「よくできた穴だ」と感心する。トロールははさまって、全員の助けがいる。せーの、それ！ **けが：** 足をひねった。登れない。 |
+| **C. The punching chest**<br>**パンチの宝箱** | The dust around the chest has a round clean spot.<br>宝箱の前だけ、丸くほこりがない。 | A boxing glove on a spring! BOING! The greedy thief wants to open it again. If it hits the troll, the glove breaks. **Hurt:** a black eye, no shooting or reading.<br>ばねつきのグローブが飛び出す！ ボヨーン！ 欲ばりな盗賊は、もう一度開けたくなる。トロールに当たると、グローブのほうがこわれる。 **けが：** 目のまわりが青くなる。弓も読書もむり。 |
+| **D. The upside-down rope**<br>**逆さづりのロープ** | A loop of rope lies on the floor.<br>床に、ロープの輪が落ちている。 | WHOOSH! You hang upside down by one foot, and everybody can see your pants. What is on them? The player must say! The troll does not move at all: the rope pulls, and pulls, and breaks. **Hurt:** a bump on the head, you forget your friends’ names.<br>ビューン！ 片足で逆さづりになり、パンツがみんなに丸見え。どんながら？ プレイヤーが答えること！ トロールはびくともしない。ロープが引っぱって、引っぱって、切れてしまう。 **けが：** 頭にこぶ。仲間の名前を忘れる。 |
+| **E. The star floor**<br>**星の床** | Some floor stones have stars, some have moons. Only the stars are safe.<br>床石には星と月の模様。安全なのは星だけ。 | Step on a moon, and ice-cold water sprays up. The wizard’s hat fills up like a bucket. **Hurt:** a terrible cold, ATCHOO, no sneaking.<br>月をふむと、氷のように冷たい水がふき出す。魔法使いの帽子は、バケツのように水でいっぱい。 **けが：** ひどいかぜをひいた。ハクション！ しのび足はむり。 |
+| **F. The darts**<br>**かべの矢** | There are small holes in the wall.<br>壁に小さな穴がならんでいる。 | Pff! Pff! Pff! Tiny darts fly out. They are three hundred years old, and most of them miss, or fall down after one step. They bounce off the troll. **Hurt:** a dart in the bottom, no sitting down.<br>プッ！ プッ！ プッ！ 小さな矢が飛び出す。300年前の矢なので、ほとんど外れるか、すぐに落ちてしまう。トロールに当たると、はね返る。 **けが：** おしりにささった。すわれない。 |
+
+### More traps / わなをもっと
+
+Put these anywhere you like. They hurt nobody. / 好きな場所に置いてください。けがはしません。
+
+| TRAP / わな | CLUE / 手がかり | WHAT HAPPENS / どうなる |
+|---|---|---|
+| **The tickling wall**<br>**くすぐるかべ** | Feathers stick out of the wall.<br>壁から羽が出ている。 | They tickle you until you say “please”. The troll feels nothing. Why is everybody laughing?<br>「お願いします」と言うまでくすぐる。トロールは何も感じない。みんな、なぜ笑っているの？ |
+| **The sticky floor**<br>**べたべたの床** | The floor smells of honey.<br>床からハチミツのにおいがする。 | Your boots stick. Walk on in your socks, or let the troll pull you out like a carrot.<br>靴がくっつく。くつ下で歩くか、トロールにニンジンのように引きぬいてもらう。 |
+| **The flour bomb**<br>**小麦粉ばくだん** | There is white dust on the floor.<br>床に白い粉が落ちている。 | PUFF! You are all as white as ghosts, and the next creature you meet is afraid of you!<br>ボフッ！ 全員、おばけのようにまっ白。次に会う生き物が、こっちをこわがる！ |
+| **The rude echo**<br>**失礼なこだま** | It is much too quiet here.<br>ここは静かすぎる。 | Everything you say comes back, louder and ruder. “Hello?” – “HELLO, STINKY FEET!”<br>何を言っても、大きな声で、失礼になって返ってくる。「こんにちは」「こんにちは、足のくさい人！」 |
 
 ## Map 2. The armour hall / 地図2. 鎧の広間
 
