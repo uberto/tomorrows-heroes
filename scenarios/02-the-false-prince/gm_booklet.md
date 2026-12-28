@@ -20,7 +20,11 @@
 
 This booklet is for the GM. Read aloud only the marked passages. It stands alone: players do not need Adventure 1. For the rules, see the rulebook. The dungeon maps, with traps and secret doors, are in a separate file: gm_maps_en_ja.pdf.
 
+**Cards.** “SHOW CARD” next to a passage means that there is a card for that scene or character, in player_cards_en_ja.pdf. Show it while you read.
+
 この冊子はGM用です。「読み上げ」の文章だけをプレイヤーに読んでください。冒険1を遊んでいなくても楽しめます。ルールはルールブックを見てください。わなや秘密の扉がのった地図は、別のファイルgm_maps_en_ja.pdfにあります。
+
+**カード。** 文章の横に「カードを見せる」とあれば、その場面や人物のカードがあります（player_cards_en_ja.pdf）。読みながら見せましょう。
 
 ### The way down, and up / 下へ、そして上へ
 
@@ -28,9 +32,9 @@ This booklet is for the GM. Read aloud only the marked passages. It stands alone
 |---|---|---|
 | 1. The cell<br>牢屋 | Escape through the grate.<br>鉄格子から抜け出す。 | A way down<br>下への道 |
 | 2. The skeleton guard<br>骸骨の番兵 | Find someone to take his place.<br>代わりの番兵を見つける。 | A hundred keys<br>100本のかぎ |
-| 3. The armour hall<br>鎧の広間 | Fight the walking armour.<br>歩く鎧と戦う。 | Their weapons<br>自分たちの武器 |
+| 3. The armour hall<br>鎧の広間 | Fight the walking armour.<br>歩く鎧と戦う。 | The way down to the lake<br>湖へ下りる道 |
 | 4. The black lake<br>黒い湖 | Free Tiny from the chain.<br>タイニーを鎖から助ける。 | A ride, and a golden ring<br>湖を渡る手段と、金の輪 |
-| 5. The deepest cell<br>一番深い牢屋 | Meet the real prince.<br>本物の王子に会う。 | The truth about the crown<br>冠の秘密 |
+| 5. The deepest cell<br>一番深い牢屋 | Meet the real prince.<br>本物の王子に会う。 | The truth about the crown, and their weapons<br>冠の秘密と、自分たちの武器 |
 | 6. The throne room<br>玉座の間 | Unmask the wizard and defeat him.<br>魔法使いの正体をあばき、倒す。 | Freedom<br>自由 |
 
 Each part takes about 20 minutes, depending on the players. The mouse library (section 9) is an optional extra. For two sessions, stop after the armour hall.
@@ -49,9 +53,9 @@ Each part takes about 20 minutes, depending on the players. The mouse library (s
 
 ### Who is who / 登場人物
 
-- **King Osric:** kind, old, and very short-sighted. He loves his son and has not noticed anything strange.<br>**オズリック王：** 優しい年老いた王。目がとても悪い。息子を愛していて、何も気づいていません。
-- **Prince Leo:** brave and cheerful. He sings very badly, and everybody in the castle knows it.<br>**レオ王子：** 勇敢で明るい若者。歌がとても下手で、城の人はみんな知っています。
-- **Malvane:** proud and vain. He loves long speeches, and purple light follows his magic.<br>**マルベイン：** いばりやで見えっぱり。長い演説が大好き。魔法を使うと紫色に光ります。
+- **King Assad (card 7):** kind, old, and very short-sighted. He loves his son and has not noticed anything strange.<br>**アサド王（カード7）：** 優しい年老いた王。目がとても悪い。息子を愛していて、何も気づいていません。
+- **Prince Leo (card 6; the false one is on card 2):** brave and cheerful. He sings very badly, and everybody in the castle knows it.<br>**レオ王子（カード6。にせものはカード2）：** 勇敢で明るい若者。歌がとても下手で、城の人はみんな知っています。
+- **Malvane (card 8):** proud and vain. He loves long speeches, and purple light follows his magic.<br>**マルベイン（カード8）：** いばりやで見えっぱり。長い演説が大好き。魔法を使うと紫色に光ります。
 
 ### Three facts the party should learn / 一行が知るべき3つの事実
 
@@ -73,13 +77,13 @@ If the party misses a clue, let the next character say it plainly. A failed roll
 
 ### Finding items / 持ち物を見つける
 
-The adventurers start with no weapons and no items: nobody ticks anything on the sheet yet. They find things as they go. The guards took any rewards from earlier adventures too: they are in the armour hall.
+The adventurers have no weapons and no items, and nobody ticks anything on the sheet in this adventure. They can only use what they find in the dungeon. Their weapons, and any rewards from earlier adventures, are in the locked armoury (section 7): they get them back just before the final fight.
 
-冒険者は、武器も持ち物もない状態で始めます。シートの持ち物には、まだチェックを入れません。進みながら見つけていきます。前の冒険でもらったごほうびも取り上げられました。鎧の広間にあります。
+冒険者には、武器も持ち物もありません。この冒険では、シートの持ち物にチェックを入れません。使えるのは、地下で見つけた物だけです。武器と、前の冒険でもらったごほうびは、かぎのかかった武器庫（7章）にあります。最後の戦いの直前に取り戻せます。
 
-- In each part, every player who searches finds **one** thing without a roll: something from the list for that part, or an item from their own sheet.<br>場面ごとに、探したプレイヤーは判定なしで**1つ**見つけられます。その場面のリストの物か、自分のシートの持ち物から選びます。
-- Tick items from the sheet. Write other things on the empty lines under the items. The weight limit still counts.<br>シートの持ち物にはチェックを入れます。ほかの物は、持ち物の下の空いた線に書きます。重さの上限はいつもと同じです。
-- Special skills always work, even in the cell. Excalibur comes when its owner calls.<br>特別な力は、牢屋の中でもいつでも使えます。エクスカリバーは、呼べば飛んできます。
+- In each part, every player who searches finds **one** thing without a roll: something from the list for that part, or another thing that makes sense in an old dungeon, like a torch, a stone or a dead mouse.<br>場面ごとに、探したプレイヤーは判定なしで**1つ**見つけられます。その場面のリストの物か、たいまつ、石、死んだネズミなど、古い地下牢にありそうな物です。
+- Write what you find on the empty lines under the items. The weight limit still counts.<br>見つけた物は、持ち物の下の空いた線に書きます。重さの上限はいつもと同じです。
+- Special skills work even in the cell, except Excalibur: it is locked in the armoury with the other weapons, and it does not come when its owner calls.<br>特別な力は、牢屋の中でも使えます。ただし、エクスカリバーは別です。ほかの武器といっしょに武器庫にあり、呼んでも飛んできません。
 
 ### Fighting / 戦い
 
@@ -94,7 +98,7 @@ There are two fights in this adventure. They use the fighting rules in the ruleb
 
 ## 3. The cell / 3. 牢屋
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 1 / カード1を見せる**
 >
 > The heavy door slams shut. You are in a cold cell under Highmoor Castle. The guards have taken everything: your weapons, your bags, even your sandwiches. “The royal crown is gone,” says the captain, “and you were the last visitors. Your trial is at sunrise.”
 >
@@ -108,7 +112,7 @@ Let them look around for a moment. Then the false prince arrives.
 
 少しのあいだ、まわりを調べてもらいます。そのあと、にせものの王子がやって来ます。
 
-> **THE PRINCE VISITS / 王子が来る**
+> **THE PRINCE VISITS / 王子が来る** · **SHOW CARD 2 / カード2を見せる**
 >
 > Footsteps. A young man in white and gold stops outside your cell and smiles. “I am Prince Leo. How sad! You came all this way for my coronation. Do not worry, my father has ordered a new crown. At sunrise there will be a very short trial, and then I will be king.” He walks away, humming.
 >
@@ -126,13 +130,13 @@ The grate is old and rusty, and steps lead down into the dark. The door leads up
 
 - The troll can pull the grate; the dwarf knows which stone is loose; the thief can open the lock with a bent spoon; the elf can slip through the gap; the wizard can heat the rust; the Hero can distract the guard.<br>トロールは鉄格子を引っぱり、ドワーフはゆるんだ石を見つけ、盗賊は曲がったスプーンで錠を開け、エルフはすき間を通り抜け、魔法使いはさびた所を熱し、勇者は見張りの気を引くなど。
 
-**Things to find:** a bent spoon (0), a wooden bucket (1), a blanket (1), a candle end (0), a very old sandwich (0).
+**Things to find:** a bent spoon (0), a wooden bucket (1), an old blanket (1), a loose stone (1), a candle end (0), a dead mouse (0).
 
-**見つかる物：** 曲がったスプーン（0）、木のバケツ（1）、毛布（1）、ろうそく（0）、とても古いサンドイッチ（0）。
+**見つかる物：** 曲がったスプーン（0）、木のバケツ（1）、古い毛布（1）、はずれた石（1）、短いろうそく（0）、死んだネズミ（0）。
 
 ## 4. The skeleton guard / 4. 骸骨の番兵
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 3 / カード3を見せる**
 >
 > At the bottom of the steps, a skeleton in a rusty helmet jumps to attention. His bones rattle. “Halt! Who goes there? Sergeant Clatterby, on duty! I have guarded this door for three hundred years. Nobody ever told me to stop.”
 >
@@ -162,25 +166,25 @@ Clatterby gives them his huge ring of keys (weight 1). There are a hundred, they
 
 「先週、レオ王子が二人、この階段を下りていきました。上がってきたのは一人だけ。変だと思ったのですが、誰にも聞かれなかったもので。」初心者のグループなら、「もう一人は、まだ下にいますよ！」と続けましょう。
 
-**Things to find:** an old helmet (1), a lantern (1), a broom (1), a chess piece (0), a postcard from a green dragon called Mossback (0).
+**Things to find:** an old helmet (1), a torch (1), a broom (1), a chess piece (0), three coins hidden under the table (0), a postcard from a green dragon called Mossback (0).
 
-**見つかる物：** 古い兜（1）、ランタン（1）、ほうき（1）、チェスのこま（0）、モスバックという緑のドラゴンからの絵はがき（0）。
+**見つかる物：** 古い兜（1）、たいまつ（1）、ほうき（1）、チェスのこま（0）、テーブルの下に隠された硬貨3枚（0）、モスバックという緑のドラゴンからの絵はがき（0）。
 
 ## 5. The armour hall / 5. 鎧の広間
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 4 / カード4を見せる**
 >
-> A long hall, full of empty suits of armour. At the far end, on a table, you see your weapons! You take one step. Then a purple light glows inside a helmet. Clank. Clank. CLANK. The armour is walking, and there is nobody inside.
+> A long hall, full of empty suits of armour. At the far end, steps lead down into the dark. You take one step. Then a purple light glows inside a helmet. Clank. Clank. CLANK. The armour is walking, and there is nobody inside.
 >
-> **“IN-TRU-DERS,” say the empty helmets. They stand between you and your weapons. What do you do?**
+> **“IN-TRU-DERS,” say the empty helmets. They stand between you and the steps, and you have no weapons. What do you do?**
 >
-> 長い広間に、からっぽの鎧がずらりと並んでいます。奥のテーブルの上に、あなたたちの武器が見えます！ 一歩ふみ出したとたん、兜の中に紫色の光がともります。ガシャン。ガシャン。ガシャン！ 鎧が歩きだしました。中には誰もいません。
+> 長い広間に、からっぽの鎧がずらりと並んでいます。奥には、暗闇へ下りる階段が見えます。一歩ふみ出したとたん、兜の中に紫色の光がともります。ガシャン。ガシャン。ガシャン！ 鎧が歩きだしました。中には誰もいません。
 >
-> **「シン・ニュウ・シャ」と、からっぽの兜が言います。鎧は、あなたたちと武器の間に立ちふさがっています。どうしますか？**
+> **「シン・ニュウ・シャ」と、からっぽの兜が言います。鎧は、階段の前に立ちふさがっています。あなたたちには武器がありません。どうしますか？**
 
-This is the first fight. It should be fast, noisy and a little silly. The armour is empty, so nobody gets hurt when it falls to pieces.
+This is the first fight. It should be fast, noisy and a little silly. The armour is empty, so nobody gets hurt when it falls to pieces. The adventurers have no weapons, so they need tricks, and the things they have found.
 
-最初の戦いです。速く、にぎやかに、少しおかしく進めましょう。鎧の中はからっぽなので、ばらばらになっても誰もけがをしません。
+最初の戦いです。速く、にぎやかに、少しおかしく進めましょう。鎧の中はからっぽなので、ばらばらになっても誰もけがをしません。冒険者には武器がないので、工夫と、見つけた物で戦います。
 
 | WALKING ARMOUR / 歩く鎧 | |
 |---|---|
@@ -190,21 +194,21 @@ This is the first fight. It should be fast, noisy and a little silly. The armour
 
 ### Possible ideas / 考えられる方法
 
-- Trip them with a rope; push one so that they all fall like dominoes; stand still and pretend to be armour; slide under their legs to reach the weapons.<br>ロープで転ばせる。1体を押してドミノのように倒す。じっとして鎧のふりをする。足の間をすべって武器を取りに行く。
+- Trip them with a blanket or a chain; push one so that they all fall like dominoes; put a bucket over a helmet; stand still and pretend to be armour; slide under their legs to reach the steps.<br>毛布や鎖で転ばせる。1体を押してドミノのように倒す。兜にバケツをかぶせる。じっとして鎧のふりをする。足の間をすべって階段へ行く。
 
-### Reward: their weapons / 報酬：自分たちの武器
+### Reward: the way down / 報酬：下への道
 
-Everybody gets their own weapon back, and any rewards from earlier adventures. Weapons and rewards weigh nothing, as always.
+The steps to the black lake are free. If the players look for their weapons, they are not here: there is only an empty weapon rack, with a note. “All weapons moved to the armoury. Locked! By order of Prince Leo.”
 
-全員が自分の武器と、前の冒険でもらったごほうびを取り戻します。いつものように、武器とごほうびの重さは数えません。
+黒い湖へ下りる階段が通れるようになります。武器を探しても、ここにはありません。からっぽの武器かけに、紙がはってあるだけです。「武器はすべて武器庫へ移した。かぎをかけた！ レオ王子の命令」
 
-**Things to find:** a shield (2), a rope (2), a tin of oil (1), a trumpet (1). Their own bags are here too: this time, each player can tick **two** items from the sheet.
+**Things to find:** an iron glove (1), a rusty chain (2), a tin of oil (1), a torch (1), a few silver coins hidden in an iron boot (0).
 
-**見つかる物：** 盾（2）、ロープ（2）、油の缶（1）、ラッパ（1）。自分たちのかばんもここにあるので、この場面だけ、シートの持ち物を**2つ**選べます。
+**見つかる物：** 鉄の手袋（1）、さびた鎖（2）、油の缶（1）、たいまつ（1）、鉄の靴の中に隠された銀貨（0）。
 
 ## 6. The black lake / 6. 黒い湖
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 5 / カード5を見せる**
 >
 > The steps end at a black lake under the ground. Something enormous rises from the water: a long neck, two huge eyes. Then it tries to hide behind a very small rock. “P-please do not shout,” it whispers. “I am Tiny.”
 >
@@ -238,13 +242,13 @@ Tiny carries everybody across the lake. As a thank-you, Tiny also gives them the
 
 「紫の人は、歌うお兄ちゃんにそっくり。でも、歌うお兄ちゃんは優しいよ。」向こう岸から、とても下手な歌が聞こえてきます。
 
-**Things to find:** a glowing crystal (1), an old oar (2), a fishing net (2), a very surprised fish (0).
+**Things to find:** a glowing crystal (1), an old oar (2), a torn fishing net (2), a smooth stone (1), a very surprised fish (0).
 
-**見つかる物：** 光る水晶（1）、古いオール（2）、魚とりの網（2）、とてもびっくりした魚（0）。
+**見つかる物：** 光る水晶（1）、古いオール（2）、破れた魚とりの網（2）、つるつるの石（1）、とてもびっくりした魚（0）。
 
 ## 7. The deepest cell / 7. 一番深い牢屋
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 6 / カード6を見せる**
 >
 > On the far shore there is one last door, with a small crown scratched into the iron. Behind it, somebody is singing very badly. The singing stops. “Hello? Is somebody there?” You look inside. It is Prince Leo! But his clothes are torn, and he is thin and tired.
 >
@@ -272,13 +276,23 @@ Leo knows a secret stair from here to a curtain behind the throne. Give the play
 
 レオは、ここから玉座の後ろのカーテンまで続く秘密の階段を知っています。プレイヤーに数分間、作戦を考えてもらいましょう。冠は誰が持つ？ レオは誰が守る？ よい作戦にはごほうびを。うまい工夫1つにつき、戦いの前にマルベインの円を1切れぬれます（2切れまで）。
 
-**Things to find:** Leo’s blanket (1), a royal handkerchief (0), a piece of chalk (0), a healing potion hidden behind a stone (1).
+**Things to find:** Leo’s blanket (1), a royal handkerchief (0), a piece of chalk (0), an old bone (0), a gold coin hidden behind a stone (0).
 
-**見つかる物：** レオの毛布（1）、王家のハンカチ（0）、チョーク（0）、石の後ろに隠された回復の薬（1）。
+**見つかる物：** レオの毛布（1）、王家のハンカチ（0）、チョーク（0）、古い骨（0）、石の後ろに隠された金貨（0）。
+
+### The locked armoury / かぎのかかった武器庫
+
+Halfway up the secret stair there is a heavy iron door. Behind it are all their weapons, Excalibur too, and any rewards from earlier adventures. One of the hundred keys has a small sword on it, and it opens the door. If the party has no keys, use strength, a special skill or a good idea. A failed roll makes a noise or costs time, but the door opens in the end: nobody goes to the final fight without a weapon.
+
+秘密の階段の途中に、重い鉄の扉があります。中には、エクスカリバーもふくめて全員の武器と、前の冒険でもらったごほうびがあります。100本のかぎのうち、小さな剣の模様があるかぎで開きます。かぎがなければ、力や特別な力、よいアイデアで開けましょう。判定に失敗すると、音を立てたり時間がかかったりしますが、扉は最後には開きます。武器なしで最後の戦いに行くことはありません。
+
+Their bags are not here: the guards took them upstairs.
+
+かばんはここにはありません。兵士たちが上の階へ持っていきました。
 
 ## 8. The throne room / 8. 玉座の間
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 7 / カード7を見せる**
 >
 > A secret stair, a dusty curtain, and suddenly, light! The throne room is full of people. The first sun shines through the windows. The false prince kneels in front of the old king, who lifts a shiny new crown.
 >
@@ -302,7 +316,7 @@ If a roll fails, the guards run at the party, and another player gets a turn to 
 
 判定に失敗したら、兵士たちが向かってきます。その間に、別のプレイヤーが何かを試せます。
 
-> **HIS TRUE FACE / 本当の姿**
+> **HIS TRUE FACE / 本当の姿** · **SHOW CARD 8 / カード8を見せる**
 >
 > Purple smoke fills the room. The prince’s face melts away like candle wax. In his place stands a tall wizard with a crooked hat. “FOOLS!” he shouts. “I am MALVANE THE MAGNIFICENT! This kingdom is MINE!”
 >
@@ -329,7 +343,7 @@ Use this extra scene between the skeleton guard and the armour hall, if you have
 
 あと20分ほど余裕があれば、骸骨の番兵と鎧の広間の間に入れてください。
 
-> **READ ALOUD / 読み上げ**
+> **READ ALOUD / 読み上げ** · **SHOW CARD 9 / カード9を見せる**
 >
 > Drip. Drip. Drip. Behind a broken wall you find a library, but every book is as small as your thumb. A mouse with round glasses is standing on the highest shelf, under a tiny umbrella. “Shhh! This is a library!” says Madam Pip.
 >
@@ -359,11 +373,12 @@ Madam Pip lends them a book called “Secrets of the Royal Crown” (weight 0). 
 
 > **THE KING SPEAKS / 王の言葉**
 >
-> King Osric puts on his glasses and looks at his son for a long time. Then he hugs him. He turns to you. “I put you in gaol, and you saved my kingdom. I am sorry. I should have listened.”
+> King Assad puts on his glasses and looks at his son for a long time. Then he hugs him. He turns to you. “I put you in gaol, and you saved my kingdom. I am sorry. I should have listened.”
 >
-> オズリック王は眼鏡をかけ、息子の顔を長い間見つめます。そして、しっかり抱きしめます。それから、あなたたちの方を向きます。「わしはそなたたちを牢屋に入れたのに、そなたたちは国を救ってくれた。すまなかった。話を聞くべきだった。」
+> アサド王は眼鏡をかけ、息子の顔を長い間見つめます。そして、しっかり抱きしめます。それから、あなたたちの方を向きます。「わしはそなたたちを牢屋に入れたのに、そなたたちは国を救ってくれた。すまなかった。話を聞くべきだった。」
 
 - Each adventurer can ask for one royal reward: a medal, a horse, a book of spells, a big cake, or another good idea. Write it in the Rewards box.<br>冒険者は一人一つずつ、王様からごほうびをもらえます。勲章、馬、呪文の本、大きなケーキなど、よいアイデアなら何でもかまいません。「ごほうび」の欄に書きましょう。
+- The guards give back their bags. The sandwiches are missing.<br>兵士たちがかばんを返してくれます。サンドイッチだけ、なくなっています。
 - The king asks the adventurers what should happen to Malvane. Gaol? Washing every plate in the castle? Working for Madam Pip? Let the players decide.<br>マルベインをどうするか、王が冒険者にたずねます。牢屋？ 城中の皿洗い？ ピップ夫人のお手伝い？ プレイヤーに決めてもらいましょう。
 - Clatterby gets a comfortable chair and a holiday. Tiny can visit the river, and the mice get a new roof.<br>クラタビーは、すわり心地のよい椅子と休暇をもらいます。タイニーは川へ遊びに行けるようになり、ネズミたちには新しい屋根ができます。
 

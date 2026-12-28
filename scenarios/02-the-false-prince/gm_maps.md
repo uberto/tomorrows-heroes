@@ -21,7 +21,7 @@
 
 | SYMBOL / 記号 | MEANING / 意味 |
 |---|---|
-| 1–8 in a dark circle<br>黒い丸の数字 | A place. 1–6 are the parts of the adventure, 7 is the mouse library, 8 is the storeroom.<br>場所。1〜6は冒険の場面、7はネズミの図書館、8は物置。 |
+| 1–9 in a dark circle<br>黒い丸の数字 | A place. 1–6 are the parts of the adventure, 7 is the mouse library, 8 is the storeroom, 9 is the locked armoury.<br>場所。1〜6は冒険の場面、7はネズミの図書館、8は物置、9はかぎのかかった武器庫。 |
 | A–H in a red circle<br>赤い丸の文字 | A trap<br>わな |
 | a–d in a grey square<br>灰色の四角の文字 | A person or a thing, explained under the map<br>人や物。地図の下に説明があります。 |
 | Small bar, or a bar with S<br>短い棒、Sのついた棒 | A door; a secret door<br>扉、秘密の扉 |
@@ -66,42 +66,42 @@ The traps are old and more embarrassing than dangerous. Nobody gets hurt.
 | The game starts<br>ゲームの始まり | Room 1. Add the grate when they move the straw.<br>部屋1。わらをどけたら、鉄格子をかき足す。 |
 | They go down the steps<br>階段を下りる | The steps and the door, then room 2.<br>階段と扉、次に部屋2。 |
 | Clatterby lets them pass<br>クラタビーが通してくれる | The corridor. They can go straight on, or turn down to room 8.<br>通路。まっすぐ進むか、曲がって部屋8へ行くか選べる。 |
-| They open the big door<br>大きな扉を開ける | The whole armour hall, 3, with the armour and the weapons (star).<br>鎧の広間3の全体と、鎧、武器（星）。 |
+| They open the big door<br>大きな扉を開ける | The whole armour hall, 3, with the armour and the steps down.<br>鎧の広間3の全体と、鎧、下りる階段。 |
 
 | TRAP / わな | CLUE / 手がかり | WHAT HAPPENS / どうなる |
 |---|---|---|
 | **A. The slide**<br>**すべり台** | One step is much shinier than the others.<br>1段だけ、やけにぴかぴかしている。 | All the steps fold flat. Wheee! Everybody lands in a heap at the bottom.<br>階段が平らになる。ヒューッ！ 全員、下で山積みになる。 |
 | **B. The feather pit**<br>**羽毛の落とし穴** | A small white feather lies on the floor.<br>床に白い羽が1枚落ちている。 | You fall into a deep pile of feathers. You sneeze for the rest of the scene.<br>羽毛の山に落ちる。この場面が終わるまで、くしゃみが止まらない。 |
-| **C. The punching chest**<br>**パンチの宝箱** | The dust around the chest has a round clean spot.<br>宝箱の前だけ、丸くほこりがない。 | A boxing glove on a spring! Lose a turn. Under it there is a real healing potion (1).<br>ばねつきのグローブが飛び出す！ 1回休み。その下に、本物の回復の薬（1）がある。 |
+| **C. The punching chest**<br>**パンチの宝箱** | The dust around the chest has a round clean spot.<br>宝箱の前だけ、丸くほこりがない。 | A boxing glove on a spring! Lose a turn. Under it there is a small bag of old coins (0).<br>ばねつきのグローブが飛び出す！ 1回休み。その下に、古い硬貨の小さなふくろ（0）がある。 |
 | **D. The net**<br>**網** | A thin rope goes up the wall.<br>細いロープが壁を上へのびている。 | A net falls on two characters. A bell rings, and the armour is ready for them.<br>網が二人の上に落ちてくる。鈴が鳴り、鎧たちが待ちかまえる。 |
 
-**Secret doors.** The one between 2 and 7 leads to the mouse library: tiny footprints go under the wall. The one between 8 and 3 opens right beside the weapons, behind the armour. The dwarf notices it, because the stones are newer.
+**Secret doors.** The one between 2 and 7 leads to the mouse library: tiny footprints go under the wall. The one between 8 and 3 opens near the steps down, behind the armour. The dwarf notices it, because the stones are newer.
 
-**秘密の扉。** 2と7の間の扉は、ネズミの図書館へ続きます。小さな足跡が壁の下へ消えています。8と3の間の扉は、鎧たちの後ろ、武器のすぐ横に出ます。石が新しいので、ドワーフなら気づきます。
+**秘密の扉。** 2と7の間の扉は、ネズミの図書館へ続きます。小さな足跡が壁の下へ消えています。8と3の間の扉は、鎧たちの後ろ、下りる階段の近くに出ます。石が新しいので、ドワーフなら気づきます。
 
 ## Map 2. The black lake / 地図2. 黒い湖
 
 ```map
-###>##############################
-###>########~~~~~~~~~~~~##########
-###>########~~~~~~~~~~~~##########
-###>####....~~~~~~~~~~~~##########
-#......#....~~~~~~~~~~~~....######
-#......#....~~~~~~~~~~~~....#....#
-#..E...+.4..~~~~~~~~~~~~....#....#
-#......#....~~~~~~~~~~~~..F.+.5..#
-#......#....~a~~~~~~~~~~....#....#
-########....~~~~~~~~~~~~....#...*#
-########....~~~~~~~~~~~~....###?##
-########..*.~~~~~~~~~~~~....###<##
-########....~~~~~.*~~~~~....###<##
-########....~~~~~..~~~~~....###<##
-#########.##~~~~~~~~~~~~##.####<##
-#########.##~~~~~~~~~~~~##.#######
-#########.################.#######
-#########.################.#######
-#########........G.........#######
-##################################
+###>####################################
+###>########~~~~~~~~~~~~################
+###>########~~~~~~~~~~~~################
+###>####....~~~~~~~~~~~~################
+#......#....~~~~~~~~~~~~....############
+#......#....~~~~~~~~~~~~....#....#######
+#..E...+.4..~~~~~~~~~~~~....#....#######
+#......#....~~~~~~~~~~~~..F.+.5..#######
+#......#....~a~~~~~~~~~~....#....#######
+########....~~~~~~~~~~~~....#...*#######
+########....~~~~~~~~~~~~....###?########
+########..*.~~~~~~~~~~~~....###<########
+########....~~~~~.*~~~~~....###<#....###
+########....~~~~~..~~~~~....###<+.9.*###
+#########.##~~~~~~~~~~~~##.####<#....###
+#########.##~~~~~~~~~~~~##.#############
+#########.################.#############
+#########.################.#############
+#########........G.........#############
+########################################
 ```
 
 **a** is Tiny, chained to the shore. / **a**は、岸につながれているタイニーです。
@@ -112,6 +112,7 @@ The traps are old and more embarrassing than dangerous. Nobody gets hurt.
 | They open the door<br>扉を開ける | The near shore, 4, and the edge of the water. It is too dark to see more!<br>手前の岸4と水ぎわだけ。暗くて、その先は見えない！ |
 | They have a light, or they ride on Tiny<br>明かりがある、またはタイニーに乗る | The lake, the little island with its glowing crystal (star), and the far shore.<br>湖、光る水晶（星）のある小島、向こう岸。 |
 | They open the last door<br>最後の扉を開ける | The deepest cell, 5. Leo shows them the secret stair.<br>一番深い牢屋5。秘密の階段は、レオが教えてくれる。 |
+| They climb the secret stair<br>秘密の階段を上る | The locked door and the armoury, 9, with their weapons (star).<br>かぎのかかった扉と武器庫9。武器（星）がある。 |
 
 | TRAP / わな | CLUE / 手がかり | WHAT HAPPENS / どうなる |
 |---|---|---|
